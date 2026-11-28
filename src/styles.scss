@@ -1,0 +1,135 @@
+
+// Custom Theming for Angular Material
+// For more information: https://material.angular.io/guide/theming
+@use '@angular/material' as mat;
+// Plus imports for other components in your app.
+
+// Include the common styles for Angular Material. We include this here so that you only
+// have to load a single css file for Angular Material in your app.
+// Be sure that you only ever include this mixin once!
+@include mat.core();
+
+// Define the palettes for your theme using the Material Design palettes available in palette.scss
+// (imported above). For each palette, you can optionally specify a default, lighter, and darker
+// hue. Available color palettes: https://material.io/design/color/
+$cursos-titulacion-primary: mat.define-palette(mat.$indigo-palette);
+$cursos-titulacion-accent: mat.define-palette(mat.$pink-palette, A200, A100, A400);
+
+// The warn palette is optional (defaults to red).
+$cursos-titulacion-warn: mat.define-palette(mat.$red-palette);
+
+// Create the theme object. A theme consists of configurations for individual
+// theming systems such as "color" or "typography".
+$cursos-titulacion-theme: mat.define-light-theme((
+  color: (
+    primary: $cursos-titulacion-primary,
+    accent: $cursos-titulacion-accent,
+    warn: $cursos-titulacion-warn,
+  )
+));
+
+// Include theme styles for core and each component used in your app.
+// Alternatively, you can import and @include the theme mixins for each component
+// that you are using.
+@include mat.all-component-themes($cursos-titulacion-theme);
+
+@import '/src/assets/variables';
+h1{
+    font-size: 25pt;
+}
+
+@font-face {
+    font-family: 'Ancizar';
+    src: url('assets/fonts/AncizarSans-Regular_02042016.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+hr{
+    border: none;
+    height: 2px;
+    background-color: $primary_color;
+    width: 80%;
+}
+html, body {
+  height: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: 'Ancizar', sans-serif !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, a, option, select, button{
+  font-family: 'Ancizar', sans-serif !important;
+}
+
+.disabled {
+  pointer-events: none;
+  color: grey;
+  cursor: not-allowed;
+  text-decoration: none;
+  opacity: 0.6;
+}
+
+.reduced-padding-dialog .mat-dialog-container {
+  padding: 16px;  // o el valor que quieras
+  max-width: 96vw;
+  overflow-x: hidden;
+}
+
+.pulse {
+  animation: pulse-animation 3s infinite;
+}
+
+@keyframes pulse-animation {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.13); } /* se agranda un 20% */
+  100% { transform: scale(1); }
+}
+
+.pulse-suave {
+  animation: pulse-animation2 3s infinite;
+}
+
+@keyframes pulse-animation2 {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); } /* se agranda un 20% */
+  100% { transform: scale(1); }
+}
+
+.img-zoom {
+  transition: transform 0.3s ease-in-out; /* suaviza la animación */
+}
+
+.img-zoom:hover {
+  transform: scale(1.05); /* aumenta la imagen un 20% */
+}
+
+.mat-tooltip {
+  font-size: 16px;
+  padding: 10px 15px;
+  max-width: 300px;
+  background-color: #333;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.15;
+  }
+
+  .mat-dialog-container {
+    padding: 12px !important;
+  }
+
+  .reduced-padding-dialog .mat-dialog-container {
+    padding: 10px !important;
+  }
+}

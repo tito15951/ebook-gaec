@@ -1,0 +1,226 @@
+<div class="reader-shell" [class.menu-open]="menuOpen">
+  <header class="topbar">
+    <div class="brand">
+      <button class="icon-button menu-button" type="button" (click)="toggleMenu()" aria-label="Abrir índice">☰</button>
+      <img src="assets/images/logo_unal.png" alt="Universidad Nacional de Colombia">
+      <div class="brand-copy">
+        <strong>Guía de adaptación al entorno clínico</strong>
+        <span>Maestría en Física Médica · Lector digital</span>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button class="icon-button bookmark" type="button" (click)="toggleBookmark()" [attr.aria-label]="bookmarked ? 'Quitar marcador' : 'Guardar marcador'" [title]="bookmarked ? 'Marcador guardado' : 'Guardar marcador'">
+        {{ bookmarked ? '♥' : '♡' }}
+      </button>
+      <div class="mode-switch" aria-label="Modo de visualización">
+        <button type="button" [class.active]="readerMode === 'both'" (click)="setReaderMode('both')" title="Video y texto">▦ <span>Ambos</span></button>
+        <button type="button" [class.active]="readerMode === 'text'" (click)="setReaderMode('text')" title="Solo texto">¶ <span>Texto</span></button>
+        <button type="button" [class.active]="readerMode === 'video'" (click)="setReaderMode('video')" title="Solo multimedia">▶ <span>Multimedia</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Índice del e-book">
+      <div class="sidebar-heading">
+        <p>Contenido del e-book</p>
+        <button type="button" (click)="toggleMenu()" aria-label="Cerrar índice">×</button>
+      </div>
+
+      <section class="progress-card" aria-label="Progreso del curso">
+        <div><span>Tu progreso</span><strong>{{ progress }}%</strong></div>
+        <div class="progress-track"><span [style.width.%]="progress"></span></div>
+      </section>
+
+      <nav class="toc">
+        <section class="toc-section" *ngFor="let module of modules">
+          <div class="chapter-row" [class.active]="isModuleActive(module)" [class.in-chapter]="selectedModule?.id === module.id">
+            <a [routerLink]="['/capitulo', module.id]" (click)="menuOpen = false">
+              <span class="chapter-number">{{ moduleShortLabel(module) }}</span>
+              <span>{{ module.titleNavbar }}</span>
+            </a>
+            <button *ngIf="module.childrens.length" type="button" (click)="toggleModule(module, $event)" [attr.aria-label]="isExpanded(module) ? 'Ocultar lecciones' : 'Mostrar lecciones'">
+              <span [class.rotated]="isExpanded(module)">⌄</span>
+            </button>
+          </div>
+
+          <div class="lesson-list" *ngIf="module.childrens.length && isExpanded(module)">
+            <ng-container *ngFor="let submodule of module.childrens; let lessonIndex = index">
+              <a [routerLink]="isSubmoduleAvailable(submodule) ? ['/detalles', submodule.id] : null"
+                 [class.active]="isSubmoduleActive(submodule)"
+                 [class.locked]="!isSubmoduleAvailable(submodule)"
+                 (click)="closeMenuIfAvailable(submodule, $event)">
+                <span class="lesson-status">{{ submodule.finished ? '✓' : (isSubmoduleAvailable(submodule) ? lessonIndex + 1 : '•') }}</span>
+                <span>{{ submodule.name }}</span>
+              </a>
+              <div class="nested-lesson-list" *ngIf="submodule.childrens?.length">
+                <button type="button" *ngFor="let child of submodule.childrens; let childIndex = index"
+                        [class.active]="selectedSubmodule === submodule && selectedNestedChild === child"
+                        [disabled]="!isNestedChildAvailable(submodule, childIndex)"
+                        (click)="openNestedFromIndex(submodule, child, childIndex, $event)">
+                  <span>{{ childIndex + 1 }}</span><span>{{ child.name }}</span>
+                </button>
+              </div>
+            </ng-container>
+          </div>
+        </section>
+      </nav>
+    </aside>
+
+    <button class="overlay" type="button" (click)="toggleMenu()" aria-label="Cerrar índice"></button>
+
+    <main class="workspace">
+      <header class="chapter-header">
+        <div class="eyebrow">{{ chapterLabel }} <span>·</span> {{ lessonLabel }}</div>
+        <h1>{{ title }}</h1>
+        <p>Contenido integrado en una experiencia de lectura, consulta audiovisual y aprendizaje progresivo.</p>
+      </header>
+
+      <ng-container *ngIf="!selectedModule?.isCertificate; else certificateView">
+        <div class="reading-layout" [class.text-only]="readerMode === 'text'" [class.video-only]="readerMode === 'video'">
+          <section class="media-column" aria-label="Contenido multimedia">
+            <article class="media-card">
+              <div class="media-stage">
+                <iframe *ngIf="mediaKind === 'embed'" [src]="safeMediaUrl" [title]="title" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+                <img *ngIf="mediaKind === 'image'" [src]="mediaSource" [alt]="'Imagen de ' + title">
+
+                <div class="audio-stage" *ngIf="mediaKind === 'audio'">
+                  <span class="media-symbol">♫</span>
+                  <h2>Escuche esta lección</h2>
+                  <p>Puede seguir la lectura mientras reproduce el audio.</p>
+                  <app-audio-reproducer [audioSrc]="mediaSource" [color]="'#2f6fa3'"></app-audio-reproducer>
+                </div>
+
+                <div class="activity-stage" *ngIf="mediaKind === 'activity'">
+                  <span class="media-symbol">✓</span>
+                  <h2>Actividad de verificación</h2>
+                  <p>Compruebe lo aprendido antes de continuar con la siguiente lección.</p>
+                  <button type="button" class="primary-action" (click)="showQuestionary()">Iniciar cuestionario</button>
+                </div>
+
+                <div class="placeholder-stage" *ngIf="mediaKind === 'placeholder'">
+                  <span class="media-symbol">▧</span>
+                  <h2>Contenido multimedia</h2>
+                  <p>Este espacio está preparado para agregar video, audio o una imagen principal.</p>
+                </div>
+              </div>
+
+              <footer class="media-caption">
+                <div>
+                  <strong>{{ title }}</strong>
+                  <span>{{ mediaKind === 'embed' ? 'Video o presentación de la lección' : mediaKind === 'audio' ? 'Narración del contenido' : mediaKind === 'activity' ? 'Evaluación interactiva' : 'Recurso visual del capítulo' }}</span>
+                </div>
+                <span class="media-badge">{{ chapterLabel }}</span>
+              </footer>
+            </article>
+
+            <div class="media-actions" *ngIf="selectedSubmodule">
+              <button type="button" *ngIf="selectedSubmodule.slides?.length" (click)="openSlides()">
+                <b>⛶ Abrir recurso</b><span>Ver en una ventana amplia</span>
+              </button>
+              <button type="button" *ngIf="selectedSubmodule.questionary?.length" (click)="showQuestionary()">
+                <b>✓ Resolver actividad</b><span>{{ selectedSubmodule.questionary?.length }} preguntas</span>
+              </button>
+              <button type="button" *ngIf="!selectedSubmodule.finished" (click)="markCurrentAsComplete()">
+                <b>○ Marcar como leído</b><span>Guardar el avance</span>
+              </button>
+              <div class="completed-chip" *ngIf="selectedSubmodule.finished">✓ Lección completada</div>
+            </div>
+
+            <section class="nested-resources" *ngIf="selectedSubmodule?.childrens?.length">
+              <div class="nested-heading">
+                <span>Recursos de la lección</span>
+                <small>{{ selectedSubmodule?.childrens?.length }} actividades</small>
+              </div>
+              <button type="button"
+                      *ngFor="let child of selectedSubmodule?.childrens; let childIndex = index"
+                      [disabled]="!isNestedAvailable(childIndex)"
+                      (click)="openNestedContent(child, childIndex)">
+                <span class="nested-status">{{ child.finished ? '✓' : (isNestedAvailable(childIndex) ? childIndex + 1 : '•') }}</span>
+                <span><b>{{ child.name }}</b><small>{{ child.type === 'questionary' ? 'Cuestionario' : 'Recurso interactivo' }}</small></span>
+                <span class="nested-arrow">→</span>
+              </button>
+            </section>
+          </section>
+
+          <article class="book-page" [style.--reader-size]="fontSize + 'px'">
+            <div class="reading-tools">
+              <span>Lectura estimada: {{ readingTime }} min</span>
+              <div>
+                <button type="button" (click)="changeFontSize(-1)" aria-label="Reducir tamaño de letra">A−</button>
+                <button type="button" (click)="changeFontSize(1)" aria-label="Aumentar tamaño de letra">A+</button>
+              </div>
+            </div>
+
+            <ng-container *ngIf="contentBlocks.length; else legacyContent">
+              <div class="content-blocks">
+                <ng-container *ngFor="let block of contentBlocks" [ngSwitch]="block.type">
+                  <h2 *ngSwitchCase="'heading'">{{ block.content || block.text }}</h2>
+                  <div *ngSwitchCase="'text'" class="prose" [innerHTML]="safeBlockHtml(block.content)"></div>
+                  <p *ngSwitchCase="'paragraph'" class="prose">{{ block.text || block.content }}</p>
+                  <ul *ngSwitchCase="'list'" class="prose content-list"><li *ngFor="let item of block.items">{{ item }}</li></ul>
+                  <aside *ngSwitchCase="'callout'" class="callout" [innerHTML]="safeBlockHtml(block.content)"></aside>
+                  <figure *ngSwitchCase="'image'" class="editorial-image" [class.pending]="!block.src">
+                    <img *ngIf="block.src" [src]="normalizeAssetPath(block.src || '')" [alt]="block.alt || block.caption || 'Imagen complementaria'">
+                    <div *ngIf="!block.src" class="image-placeholder"><span>▧</span><b>{{ block.placeholderLabel || 'Imagen complementaria pendiente' }}</b><small>Espacio preparado para incorporar la imagen posteriormente</small></div>
+                    <figcaption *ngIf="block.caption">{{ block.caption }}</figcaption>
+                  </figure>
+                </ng-container>
+              </div>
+            </ng-container>
+
+            <ng-template #legacyContent>
+              <div class="prose legacy-prose" [innerHTML]="safeText"></div>
+              <figure class="editorial-image pending future-image-slot">
+                <div class="image-placeholder">
+                  <span>▧</span>
+                  <b>Espacio para imagen complementaria</b>
+                  <small>Este bloque podrá ubicarse entre los textos cuando recibamos las imágenes definitivas.</small>
+                </div>
+                <figcaption>Pie de imagen opcional · fuente o descripción</figcaption>
+              </figure>
+            </ng-template>
+
+            <div class="page-number">— {{ selectedItem?.id || 1 }} —</div>
+          </article>
+        </div>
+      </ng-container>
+
+      <ng-template #certificateView>
+        <section class="certificate-page">
+          <app-certificate [module]="selectedModule"></app-certificate>
+        </section>
+      </ng-template>
+
+      <nav class="page-navigation" aria-label="Navegación de lectura">
+        <button type="button" (click)="goAdjacent(-1)" [disabled]="!hasAdjacent(-1)">
+          <span>←</span><span><small>Anterior</small><b>Volver en el e-book</b></span>
+        </button>
+        <button type="button" (click)="goAdjacent(1)" [disabled]="!hasAdjacent(1)">
+          <span><small>Siguiente</small><b>Continuar la lectura</b></span><span>→</span>
+        </button>
+      </nav>
+    </main>
+  </div>
+</div>
+
+<div class="hidden-pdf-backdrop" *ngIf="pdfPanelOpen" (click)="closePdfPanel()" aria-hidden="true"></div>
+<section class="hidden-pdf-panel" *ngIf="pdfPanelOpen" role="dialog" aria-modal="true" aria-labelledby="hidden-pdf-title">
+  <button class="hidden-pdf-close" type="button" (click)="closePdfPanel()" [disabled]="pdfExporting" aria-label="Cerrar">×</button>
+  <span class="hidden-pdf-icon">PDF</span>
+  <p class="hidden-pdf-kicker">Exportación privada</p>
+  <h2 id="hidden-pdf-title">Generar el e-book completo</h2>
+  <p>Se incluirán módulos, submódulos, textos, actividades e imágenes disponibles. Los espacios sin imagen se conservarán como pendientes.</p>
+  <div class="hidden-pdf-status" *ngIf="pdfExportStatus">
+    <span class="hidden-pdf-spinner" *ngIf="pdfExporting"></span>{{ pdfExportStatus }}
+  </div>
+  <p class="hidden-pdf-error" *ngIf="pdfExportError">{{ pdfExportError }}</p>
+  <div class="hidden-pdf-actions">
+    <button type="button" class="hidden-pdf-cancel" (click)="closePdfPanel()" [disabled]="pdfExporting">Cancelar</button>
+    <button type="button" class="hidden-pdf-generate" (click)="generateCompletePdf()" [disabled]="pdfExporting">
+      {{ pdfExporting ? 'Generando…' : 'Generar y descargar PDF' }}
+    </button>
+  </div>
+</section>

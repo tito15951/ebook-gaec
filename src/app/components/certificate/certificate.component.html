@@ -1,0 +1,56 @@
+<div class="center-div">
+  <button type="button" class="btn-generar" (click)="abrirModalYGenerarPdf()">
+    Generar certificado
+  </button>
+</div>
+
+<div class="contenedor-certificado">
+  <div #certificado class="certificado">
+    <div class="contenido">
+      <div class="encabezado">
+        <h2>UNIVERSIDAD NACIONAL DE COLOMBIA</h2>
+        <p>FACULTAD DE CIENCIAS</p>
+        <p>DEPARTAMENTO DE FÍSICA</p>
+        <p>SEDE BOGOTÁ</p>
+      </div>
+      <img
+        src="assets\images\logo_unal.png"
+        class="logo-derecha"
+        alt="Logo Universidad Nacional de Colombia"
+      />
+
+      <h1>CERTIFICADO</h1>
+
+      <p class="texto-principal">
+        La Universidad Nacional de Colombia certifica que:
+      </p>
+
+      <h2 class="nombre">
+        {{ nombreParticipante }}
+      </h2>
+
+      <p class="descripcion">
+        Completó exitosamente el E-book:
+      </p>
+
+      <h2 class="evento">
+        “GUÍA DE ADAPTACIÓN AL ENTORNO CLÍNICO” 
+      </h2>
+
+
+      <p class="fecha">
+        Generado el día {{ fechaGeneracion  }}.
+      </p>
+
+      <div class="firmas">
+        <div class="firma">
+          <div class="linea"></div>
+          <p>
+            <strong>MARIA CRISTINA PLAZAS</strong><br>
+            Profesora Asociada<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

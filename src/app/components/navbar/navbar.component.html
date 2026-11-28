@@ -1,0 +1,38 @@
+<nav class="navbar" [ngClass]="{'navbar-open': isNavbarOpen}">
+    <button class="btn-reset" (click)="borrar()" *ngIf="moduleService.developerMode">Borrar Progreso</button>
+    <ul class="module-list">
+      <li *ngFor="let module of modules; let i = index" class="module-item" >
+        <div 
+          class="module-header"
+          [routerLink]="'/capitulo/' + module.id"
+          (click)="irArriba()"
+          [ngClass]="{'module-active': isActivateModule(module.id, 'capitulo')}" >
+          <!--<i class="fa-solid fa-circle"
+             [ngClass]="{
+               'icon-module-available': moduleService.isPreviusModuleFinished(module.id),
+               'icon-module-blocked': !moduleService.isPreviusModuleFinished(module.id)
+             }"></i>-->
+          <a>{{module.titleNavbar}}</a>
+          <i class="fa-solid fa-chevron-down toggle-icon" [style.color]="module.color" (click)="toggleCollapse(i)" *ngIf="!module.mainModule && !module.isCertificate" [ngClass]="{'rotated': !collapsedModules[i]}"></i>
+        </div>
+  
+        <ul [ngClass]="{'open': !collapsedModules[i]}" class="sub-modules" *ngIf="!module.mainModule">
+          <li *ngFor="let submodule of module.childrens"
+            class="submodule-item"
+            (click)="irArriba()"
+            [ngClass]="{'submodule-active': isActivateModule(submodule.id, 'detalles')}"
+            [routerLink]="moduleService.isPreviusSubmoduleFinished(submodule.id) ? '/detalles/' + submodule.id : null">
+            <!--<i class="fa-solid fa-lock locked-sub-module" *ngIf="!moduleService.isPreviusSubmoduleFinished(submodule.id)"></i>-->
+            <i class="fa-solid fa-circle" [style.color]="submodule.color" *ngIf="moduleService.isPreviusSubmoduleFinished(submodule.id)"></i>
+            <i class="fa-regular fa-circle" [style.color]="submodule.color" *ngIf="!moduleService.isPreviusSubmoduleFinished(submodule.id)"></i>
+            <a
+              [ngClass]="{ 'disabled': !moduleService.isPreviusSubmoduleFinished(submodule.id) }">
+            {{submodule.name}}</a>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+  <button class="menu-toggle" (click)="toggleNavbar()">
+    <i class="fa-solid fa-bars"></i>
+  </button>

@@ -1,0 +1,179 @@
+{
+  "moduleId": 1,
+  "moduleTitle": "Entorno clínico en prácticas hospitalarias",
+  "sourceType": "youtube-visible-slide-text",
+  "extractionPolicy": "Se registra íntegramente el texto visible de todas las diapositivas y rótulos del video; no se transcribe el audio.",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Introducción",
+      "videoUrl": "https://www.youtube.com/embed/iphiYqYTtQM",
+      "duration": "00:01:43",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-01-pregunta-introductoria.png", "description": "Composición de la pregunta introductoria y personaje de la diapositiva." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "index", "text": ["Introducción", "Fundamentos de la creación de la guía", "¿Qué es un entorno clínico?", "Procesos de aprendizaje en el entorno hospitalario", "Importancia de la comunicación interpersonal", "Integración vs. adaptación", "Estrategias", "Testimonios"] },
+        { "time": "00:04", "type": "guiding-question", "text": ["¿Cómo facilita la GUÍA la inmersión inicial del Físico Médico Clínico en el entorno hospitalario?", "Capítulo 1 | Inmersión del Estudiante de Física Médica en el Entorno Clínico"] },
+        { "time": "00:28", "type": "index-repeat", "text": ["Introducción", "Fundamentos de la creación de la guía", "¿Qué es un entorno clínico?", "Procesos de aprendizaje en el entorno hospitalario", "Importancia de la comunicación interpersonal", "Integración vs. Adaptación", "Estrategias", "Testimonios"] },
+        { "time": "00:40", "type": "section-title", "text": ["Introducción", "01"] },
+        { "time": "01:05", "type": "institutional-context", "text": ["La Maestría en Física Médica creada por el acuerdo 039 del Consejo Superior Universitario del año 2006 en la Universidad Nacional de Colombia, Sede Bogotá.", "UNIVERSIDAD NACIONAL DE COLOMBIA", "International Organization for Medical Physics (IOMP)", "CERTIFICATE OF ACCREDITATION", "Master in Medical Physics (MSc-MP)", "Universidad Nacional de Colombia, Bogotá, Colombia", "The IOMP accreditation board certifies that the Master in Medical Physics (MSc-MP) at Universidad Nacional de Colombia, Bogotá, Colombia having met its requirements is granted accreditation commencing 1st November 2024 until 31st October 2029.", "Master Level Program", "ACCREDITED", "Tiene un carácter profesional y su misión es lograr en los egresados una capacitación integral que le permita dar solución a problemas en el uso y manejo de las radiaciones ionizantes y no ionizantes en el campo médico; así como el formular planteamientos teóricos que logren la optimización de procedimientos y técnicas para el diagnóstico y tratamiento de las enfermedades."] },
+        { "time": "01:25", "type": "objective", "text": ["La GUÍA busca que el estudiante adquiera las herramientas necesarias para su desempeño en las prácticas clínicas."] },
+        { "time": "01:37", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "illegibleText": [
+        { "time": "01:05", "slide": "Certificado de acreditación IOMP", "fragment": "Nombres manuscritos y cargos impresos bajo las firmas; el tamaño no permitió confirmarlos literalmente." }
+      ],
+      "editorialContent": {
+        "heading": "Inmersión inicial en el entorno clínico",
+        "summary": "La guía acompaña la inmersión inicial del estudiante de Física Médica en el entorno hospitalario y lo prepara para sus prácticas clínicas.",
+        "keyIdea": "Adquirir herramientas para el desempeño en las prácticas clínicas."
+      },
+      "status": "visually-reviewed-full-playback-pending-illegible-details"
+    },
+    {
+      "order": 2,
+      "title": "Fundamentos de la creación de la Guía",
+      "videoUrl": "https://www.youtube.com/embed/Z5tbo4T-Zy8",
+      "duration": "00:01:37",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-02-fundamentos-guia.png", "description": "Composición de los fundamentos, citas y elementos gráficos de las diapositivas." },
+      "visibleSlides": [
+        { "time": "00:01", "type": "section-title", "text": ["Fundamentos para la creación de la Guía de Adaptación al Entorno Clínico", "02", "GUÍA DE ADAPTACIÓN AL ENTORNO CLÍNICO", "MAESTRÍA EN FÍSICA MÉDICA"] },
+        { "time": "00:16", "type": "foundation", "text": ["Fundamentos de la creación de la Guía", "La integración al entorno clínico es crucial, pues la mayoría de estudiantes provienen de distintas áreas de la física y el ambiente hospitalario suele ser completamente NUEVO para ellos.", "De acuerdo con Galicia Ayala et al*:", "“El alumno a partir de la integración encontrará en sus prácticas clínicas un espacio rico en interacciones donde entran en juego sus motivaciones, expectativas, temores y experiencias, las cuales conforman un saber válido que le puede aportar innumerables posibilidades de aprendizaje”.", "*Leo Cesar Galicia Ayala, Sofía Rodríguez Jiménez M.Sc, Margarita Cárdenas Jiménez. “El proceso de integración del alumno al entorno clínico para el aprendizaje reflexivo”. Revista Enfermería Universitaria. ENEO-UNAM, Vol. 7, Número 4, 201[último dígito ilegible]."] },
+        { "time": "00:24", "type": "professional-practice", "text": ["Fundamentos de la creación de la Guía", "Teresa Eudaldo* (profesional en Física Médica de España):", "“Respecto a las prácticas hospitalarias, creo que son imprescindibles si se quiere conseguir profesionales implicados en el trabajo hospitalario, en donde el paciente es el objeto fundamental de dedicación y en donde una buena práctica profesional es el único medio de garantizar la seguridad del paciente...”.", "*Eudaldo T., Huizenga H., Lamm I.L., Mackenzie A., Milano F., Schlegel W., Thwaites D., Heeren G. “Guidelines for education and training of medical physicists in radiotherapy”, Radiotherapy and Oncology. ESTRO, Vol. 70, Número 2, Pag: 125-135."] },
+        { "time": "00:44", "type": "competencies", "text": ["SABER", "Sobre la aplicación de la física de las radiaciones ionizantes y no ionizantes", "SABER HACER", "En el correcto uso y manejo de éstas para que en forma interdisciplinaria colabore en el diagnóstico y tratamiento de los pacientes.", "DEBER SER", "Que garantice que su parte ética y humana, sean vitales en el ámbito clínico."] },
+        { "time": "00:56", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "illegibleText": [
+        { "time": "00:16", "slide": "Cita de Galicia Ayala et al.", "fragment": "Último dígito del año en la referencia bibliográfica." }
+      ],
+      "editorialContent": {
+        "heading": "Fundamentos para la creación de la guía",
+        "summary": "La integración transforma la práctica clínica en un espacio de aprendizaje y exige articular conocimiento, desempeño y ética.",
+        "keyIdea": "El saber, el saber hacer y el deber ser deben orientarse a la atención y seguridad del paciente."
+      },
+      "status": "visually-reviewed-full-playback-pending-illegible-details"
+    },
+    {
+      "order": 3,
+      "title": "¿Qué es un entorno clínico?",
+      "videoUrl": "https://www.youtube.com/embed/1pV-LB-E4zs",
+      "duration": "00:01:14",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-03-entorno-clinico.png", "description": "Título y composiciones visuales de las dos diapositivas de desarrollo." },
+      "visibleSlides": [
+        { "time": "00:01", "type": "section-title", "text": ["¿Qué es un entorno clínico?", "03"] },
+        { "time": "00:08", "type": "definition", "text": ["Entorno clínico", "El entorno clínico es un espacio complejo y multifactorial donde influyen factores físicos, psicológicos, sociales y culturales que condicionan la práctica profesional.", "Al ingresar a la práctica hospitalaria, el estudiante se enfrenta a un escenario distinto al aula o al laboratorio, con equipos de alta tecnología, pacientes y profesionales de la salud.", "Este contexto exige reconfigurar el rol profesional, asumir responsabilidades reales y abrirse a experiencias que potencien el aprendizaje significativo."] },
+        { "time": "00:24", "type": "interaction-system", "text": ["Entorno clínico", "El entorno clínico no es solo un espacio físico, sino un sistema de interacción, en el que integrarse implica establecer vínculos, participar activamente y adaptarse a dinámicas nuevas.", "A través de esta experiencia, el estudiante consolida su identidad profesional al enfrentarse a la incertidumbre, aplicar conocimientos en situaciones reales y transformar la teoría en práctica auténtica."] },
+        { "time": "00:40", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": {
+        "heading": "El entorno clínico como sistema de interacción",
+        "summary": "El hospital combina factores físicos, psicológicos, sociales y culturales, y exige aplicar la teoría en situaciones reales.",
+        "keyIdea": "Integrarse implica vincularse, participar y adaptarse a nuevas dinámicas."
+      },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 4,
+      "title": "Procesos de aprendizaje en el entorno hospitalario",
+      "videoUrl": "https://www.youtube.com/embed/cCZLSBPV6go",
+      "duration": "00:01:22",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-04-aprendizaje-hospitalario.png", "description": "Comparación Aula/Hospital, iceberg de complejidad y escala de competencias." },
+      "visibleSlides": [
+        { "time": "00:01", "type": "section-title", "text": ["Procesos de aprendizaje en el entorno hospitalario", "04"] },
+        { "time": "00:12", "type": "theory-practice", "text": ["Procesos de aprendizaje en el entorno hospitalario", "Equilibrando la teoría y la práctica en la educación médica", "Enfoque en el aprendizaje teórico", "Entorno de aprendizaje estructurado", "Aula", "Aplicación práctica del conocimiento", "Entorno de aprendizaje dinámico", "Hospital", "Lo aprendido en la teoría debe ponerse en acción en situaciones concretas, imprevistas y de alta responsabilidad"] },
+        { "time": "00:24", "type": "hidden-complexity", "text": ["COMPLEJIDAD OCULTA EN EL ENTORNO HOSPITALARIO", "La primera aproximación del estudiante al hospital suele ser más amplia y desafiante de lo imaginado en la universidad.", "No se trata solo de aplicar protocolos, sino de aprender a desenvolverse en un ambiente donde convergen factores técnicos, humanos y organizativos.", "Desafíos iniciales", "La primera aproximación del estudiante es desafiante.", "Factores técnicos", "Aplicación de protocolos y habilidades técnicas.", "Factores humanos", "Interacción con pacientes y personal.", "Factores organizativos", "Navegación de la estructura y cultura hospitalaria.", "Galicia Ayala, L. C., Rodríguez Jiménez, S., & Cárdenas Jiménez, M. (2010). El proceso de integración del alumno al entorno clínico para el aprendizaje reflexivo. Enfermería Universitaria, 7(4), 187–193."] },
+        { "time": "00:40", "type": "competencies", "text": ["Interpersonales", "Habilidades Blandas", "Se comunica efectivamente, gestiona el tiempo", "Protección Radiológica", "Implementa protocolos de seguridad, minimiza la exposición", "Radiología", "Adquiere imágenes, realiza intervenciones", "Radioterapia", "Planifica tratamientos, asegura la precisión", "Medicina Nuclear", "Maneja equipos, interpreta imágenes", "Competencias en Física Médica", "Desde lo técnico hasta lo interpersonal", "IMPORTANTE", "Aprendizaje significativo e identidad profesional", "Este aprendizaje conecta experiencias con conocimientos previos y los transforma en aprendizaje significativo.", "El estudiante no solo aplica teoría, sino que construye su identidad profesional, comprendiendo cómo su rol se inserta en el sistema de salud."] },
+        { "time": "00:48", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": {
+        "heading": "Aprender en un entorno dinámico",
+        "summary": "La práctica hospitalaria transforma la teoría en acción y exige responder a factores técnicos, humanos y organizativos.",
+        "keyIdea": "El aprendizaje significativo contribuye a construir la identidad profesional."
+      },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 5,
+      "title": "Importancia de la comunicación interpersonal",
+      "videoUrl": "https://www.youtube.com/embed/4IeBzU8Hf3Y",
+      "duration": "00:01:08",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-05-comunicacion-interpersonal.png", "description": "Diagrama del tutor clínico y secuencia 1–2–3 de comunicación." },
+      "visibleSlides": [
+        { "time": "00:01", "type": "section-title", "text": ["Importancia de la comunicación interpersonal", "05"] },
+        { "time": "00:16", "type": "clinical-tutor", "text": ["El tutor clínico facilita la integración del estudiante", "Integración", "Establece relaciones con profesionales", "Seguridad", "Reduce la inseguridad del estudiante", "Tutor clínico", "Mediador entre estudiante y hospital"] },
+        { "time": "00:24", "type": "social-climate", "text": ["Vizcaya Moreno et al. (2005) subrayan que la calidad del clima social dentro del entorno clínico afecta directamente el aprendizaje.", "Actitudes autoritarias, rígidas o paternalistas pueden generar barreras y obstaculizar la integración, mientras que un ambiente abierto, colaborativo y de confianza favorece la participación activa del estudiante.", "Conocimiento académico", "Estudiante con conocimiento teórico", "1", "Comunicación interpersonal", "Establecer relaciones de respeto", "2", "Participación activa", "Participar en el trabajo interdisciplinar", "3", "La comunicación, en este sentido, no es solo un medio para transmitir información, sino una herramienta para construir confianza y sentido de pertenencia.", "Vizcaya Moreno, M. F., Juan, H. J., & Pérez Cañaveras, R. M. (2005). El clima social: valoración del entorno de aprendizaje clínico desde la perspectiva de los estudiantes de enfermería. En Premios nacionales de investigación educativa 2004 (pp. 293–306). Ministerio de Educación, Cultura y Deporte."] },
+        { "time": "00:40", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": {
+        "heading": "Comunicación, confianza e integración",
+        "summary": "El tutor clínico media entre el estudiante y el hospital, y el clima social influye directamente en el aprendizaje.",
+        "keyIdea": "La comunicación construye confianza y sentido de pertenencia."
+      },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 6,
+      "title": "Integración vs. Adaptación",
+      "videoUrl": "https://www.youtube.com/embed/Tgq6r4_stKw",
+      "duration": "00:01:07",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-06-integracion-adaptacion.png", "description": "Ruta de integración al entorno clínico y ciclo de adaptación del estudiante." },
+      "visibleSlides": [
+        { "time": "00:01", "type": "section-title", "text": ["Integración vs. Adaptación", "06"] },
+        { "time": "00:12", "type": "integration-path", "text": ["Integración vs. Adaptación", "Estudiante no integrado", "Falta de comprensión del entorno clínico", "Participación activa", "Vinculación con las dinámicas del entorno", "Comprensión de reglas", "Entendiendo reglas implícitas y explícitas", "Interacciones interdisciplinarias", "Participación en interacciones interdisciplinarias", "Estudiante integrado", "Identidad profesional sólida y significativa", "INTEGRACIÓN AL ENTORNO CLÍNICO", "Galicia Ayala, L. C., Rodríguez Jiménez, S., & Cárdenas Jiménez, M. (2010). El proceso de integración del alumno al entorno clínico para el aprendizaje reflexivo. Enfermería Universitaria, 7(4), 187–193."] },
+        { "time": "00:24", "type": "adaptation-cycle", "text": ["CICLO DE ADAPTACIÓN DEL ESTUDIANTE", "1", "Integración", "El estudiante se involucra con el nuevo entorno.", "2", "Asimilación", "Los nuevos datos se integran en los esquemas existentes.", "3", "Acomodación", "Los nuevos datos transforman los esquemas previos.", "4", "Modificación", "Ajustes a las prácticas académicas y profesionales.", "Córdova-León, K., & Fernández-Huerta, L. (2019). Percepción del estudiante sobre el entorno educativo clínico en asignaturas prácticas en programas. Revista Educación las Américas, 8, 1–12.", "https://doi.org/10.35811/rea.v8i0.8"] },
+        { "time": "00:44", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": {
+        "heading": "Integrarse y adaptarse",
+        "summary": "La integración conduce a la participación y la pertenencia; la adaptación transforma esquemas y prácticas.",
+        "keyIdea": "El proceso avanza hacia una identidad profesional sólida y significativa."
+      },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 7,
+      "title": "Estrategias",
+      "videoUrl": "https://www.youtube.com/embed/miC6b-B9NgI",
+      "duration": "00:01:04",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-07-estrategias.png", "description": "Diagrama de las tres estrategias de adaptación y composición sobre resiliencia y autocuidado." },
+      "visibleSlides": [
+        { "time": "00:01", "type": "section-title", "text": ["Estrategias", "07"] },
+        { "time": "00:12", "type": "professional-attitudes", "text": ["Estrategias para la adaptación al entorno clínico", "Actitudes y habilidades profesionales requeridas", "Adaptación al Entorno Hospitalario", "1", "Escuchar y Observar", "2", "Respetar las Dinámicas Institucionales", "3", "Seguir Orientaciones", "La colaboración interdisciplinar es esencial: la Física Médica actúa junto a médicos, enfermeros, tecnólogos y otros profesionales de la salud."] },
+        { "time": "00:24", "type": "resilience-and-self-care", "text": ["Estrategias para la adaptación al entorno clínico", "Actitudes y habilidades profesionales requeridas", "El estudiante debe cultivar una actitud abierta, flexible y resiliente frente a situaciones imprevistas.", "En el entorno hospitalario, lo inesperado forma parte de la rutina; adaptarse a distintos estilos de trabajo es clave para la integración.", "La gestión del estrés es fundamental:", "Enfrentar pacientes reales y asumir responsabilidades clínicas.", "Aplicar estrategias de autocuidado como la respiración, la relajación o la organización del tiempo."] },
+        { "time": "00:44", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": {
+        "heading": "Estrategias para una adaptación segura",
+        "summary": "Escuchar, observar, respetar las dinámicas y seguir orientaciones facilita el ingreso al trabajo hospitalario.",
+        "keyIdea": "La flexibilidad, la resiliencia, el trabajo interdisciplinario y el autocuidado son esenciales."
+      },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 8,
+      "title": "Testimonios",
+      "videoUrl": "https://www.youtube.com/embed/OX_TWj0rXTQ",
+      "duration": "00:12:29",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Introduccion/M1-08-testimonios.png", "description": "Composición visual de los cuatro testimonios y sus rótulos de identificación: Johana Velazco, Diego Montufar, Jairo Fernando Poveda y Nathaly Barbosa." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["Testimonios", "08"] },
+        { "time": "00:25", "type": "interview-prompt", "text": ["M.Sc. Johana Velazco, Medicina Nuclear", "¿Cómo describiría su experiencia al ingresar por primera vez a una institución clínica?"] },
+        { "time": "00:56", "type": "interview-prompt", "text": ["¿Cómo describiría su experiencia al explicar conceptos de física médica a otros profesionales de la salud?"] },
+        { "time": "02:01", "type": "interview-prompt", "text": ["¿Tiene alguna anécdota que recuerde de esos primeros momentos?"] },
+        { "time": "02:15", "type": "interview-prompt", "text": ["M.Sc. Diego Montufar, Radioterapia", "¿Considera que su formación lo preparó adecuadamente para iniciar sus prácticas clínicas?", "Diego Montufar Hidalgo"] },
+        { "time": "03:20", "type": "interview-prompt", "text": ["¿Cómo describiría su experiencia al explicar conceptos de física médica a otros profesionales de la salud?"] },
+        { "time": "07:07", "type": "interview-prompt", "text": ["M.Sc. Jairo Fernando Poveda, Radiología y Medicina Nuclear", "¿Cómo fue tu experiencia al llegar por primera vez a una institución clínica?"] },
+        { "time": "08:47", "type": "interview-prompt", "text": ["¿Cómo fue para ti explicar conceptos de física médica a otros profesionales de la salud?"] },
+        { "time": "09:31", "type": "interview-prompt", "text": ["¿Tienes alguna anécdota que recuerdes de esos primeros momentos?"] },
+        { "time": "10:01", "type": "interview-prompt", "text": ["M.Sc. Nathaly Barbosa, Medicina Nuclear y Radiología", "¿Cómo describiría su experiencia al ingresar por primera vez a una institución clínica?"] },
+        { "time": "11:01", "type": "interview-prompt", "text": ["¿Cómo describiría su experiencia al explicar conceptos de física médica a otros profesionales de la salud?"] },
+        { "time": "11:49", "type": "interview-prompt", "text": ["¿Tiene alguna anécdota que recuerde de esos primeros momentos?"] }
+      ],
+      "editorialContent": {
+        "heading": "Voces desde la práctica clínica",
+        "summary": "El video presenta preguntas a profesionales de Medicina Nuclear, Radioterapia y Radiología sobre su ingreso al entorno clínico y la comunicación con otros profesionales.",
+        "keyIdea": "Las respuestas permanecen en el video; el e-book registra solamente los nombres y preguntas visibles."
+      },
+      "status": "visually-reviewed-full-playback"
+    }
+  ]
+}

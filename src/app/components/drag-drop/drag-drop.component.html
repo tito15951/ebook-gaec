@@ -1,0 +1,36 @@
+<div class="match-wrapper">
+  <div class="col">
+    <h3>{{ labels.left }}</h3>
+
+    <div class="list source" aria-label="Términos para arrastrar">
+      <div class="card"
+           *ngFor="let item of source"
+           draggable="true"
+           (dragstart)="onDragStart($event, item)">
+        {{ item.label }}
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <h3>{{ labels.right }}</h3>
+
+    <div class="slot" *ngFor="let s of slotsView; index as i">
+      <div class="def-text">{{ i + 1 }}. {{ s.text }}</div>
+
+      <div class="drop-zone"
+           (dragover)="onDragOver($event)"
+           (drop)="onDrop($event, s)"
+           tabindex="0"
+           aria-label="Soltar término aquí">
+
+        <div class="placeholder" *ngIf="!s.placed">Arrastra aquí</div>
+
+        <div class="card placed" *ngIf="s.placed">
+          {{ s.placed.label }}
+          <button type="button" class="x" (click)="removeFromSlot(s)" aria-label="Quitar">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

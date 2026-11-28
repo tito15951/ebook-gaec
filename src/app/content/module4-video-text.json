@@ -1,0 +1,362 @@
+{
+  "moduleId": 4,
+  "moduleTitle": "Fundamentos de oncología",
+  "sourceType": "youtube-visible-slide-text",
+  "fullTranscriptionContentFile": "module4.ts",
+  "transcriptionNote": "El JSON conserva el índice de cada video; el texto completo visible y organizado para el e-book está en los contentBlocks de module4.ts.",
+  "extractionPolicy": "Se registra íntegramente el texto visible de todas las diapositivas y rótulos de los videos; no se transcribe el audio ni se extraen imágenes.",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Introducción",
+      "videoUrl": "https://www.youtube.com/embed/6W3PQNQoWsA",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-01-introduccion.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "opening-question", "text": ["¿Cómo contribuye el Físico Médico al abordaje integral del cáncer, desde su comprensión biológica hasta el diagnóstico y tratamiento?", "Capítulo 4 | Fundamentos de Oncología"] },
+        { "slide": 2, "type": "index", "text": ["Índice", "Capítulo 4", "01 Introducción", "02 Breve definición e historia del cáncer", "03 Epidemiología del cáncer en el mundo y en Colombia", "04 Fundamentos básicos de patología", "05 Generalidades del abordaje diagnóstico del cáncer", "06 Generalidades del tratamiento del cáncer", "07 Tratamiento del cáncer por subsitio", "08 Urgencias oncológicas"] },
+        { "slide": 3, "type": "section-title", "text": ["Introducción", "Capítulo 4", "01"] },
+        { "slide": 4, "type": "global-context", "text": ["Introducción", "Capítulo 4", "El cáncer como problema global:", "Con el envejecimiento de la población mundial y el aumento de las enfermedades crónicas no transmisibles, el cáncer se ha convertido en un problema de salud pública, económico y social a nivel mundial*.", "Datos epidemiológicos (Globocan 2022):", "Según el último informe del Observatorio Global de Cáncer (IARC), el cáncer es responsable de 1 de cada 4 muertes (22.8%) asociadas a enfermedades no transmisibles*.", "*F. Bray, M. Laversanne, H. Sung et al., ‘Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,’ CA Cancer J Clin., vol. 74, no. 3, pp. 229–263, 2024, doi: 10.3322/caac.21834."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-01-01-pregunta-introductoria.png", "description": "Personaje introductorio junto a la pregunta sobre la contribución del Físico Médico." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-01-02-cancer-problema-global.png", "description": "Iconos que acompañan el problema global del cáncer y el dato epidemiológico de Globocan 2022." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 4
+    },
+    {
+      "order": 2,
+      "title": "Breve definición e historia del cáncer",
+      "videoUrl": "https://www.youtube.com/embed/b8FxJ7KBXrc",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-02-historia-cancer.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "definition", "text": ["Breve definición e historia del cáncer", "Capítulo 4", "Según el diccionario del Instituto Nacional de Cáncer de los Estados Unidos (NCI), el cáncer es un conjunto de enfermedades en las que células anormales se dividen sin control, invaden tejidos cercanos y pueden diseminarse a otras partes del cuerpo. Se clasifica según el tipo de célula o tejido de origen.", "¿QUÉ ES EL CÁNCER?", "El cáncer es un conjunto de enfermedades en las que células anormales se dividen sin control e invaden tejidos cercanos. Puede originarse en cualquier parte del cuerpo y diseminarse por sangre, linfa o contigüidad. Su clasificación depende del tipo de célula o tejido de origen."] },
+        { "slide": 2, "type": "timeline", "text": ["Breve definición e historia del cáncer", "Capítulo 4", "Antigüedad", "3000 a.C. (Egipto): primeras descripciones de tumores.", "Hipócrates: usa por primera vez el término cáncer, con el latín ‘Cancrum’ que significa cangrejo haciendo referencia a los tentáculos del cangrejo y la capacidad invasora de los tumores.", "Siglos XX-XXI: avances clave", "1895: Descubrimiento de los rayos X (Roentgen).", "1896: Primer tratamiento con radioterapia (Emil Grubbé).", "1940s: Inicio de la quimioterapia antineoplásica (gas mostaza).", "1953: Avances en la definición del ciclo celular y la descripción del ADN (Watson y Crick).", "1960s: Avances en imagenología médica.", "1990s-actualidad: Oncología molecular y medicina personalizada (Proyecto Genoma Humano)."] },
+        { "slide": 3, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-02-01-definicion-cancer.png", "description": "Definición del cáncer con referencias gráficas al NCI, células y profesional médica." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-02-02-cronologia-cancer.png", "description": "Cronología desde la antigüedad hasta la oncología molecular y la medicina personalizada." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    },
+    {
+      "order": 3,
+      "title": "Epidemiología",
+      "videoUrl": "https://www.youtube.com/embed/tE2wAuOmBcs",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-03-epidemiologia.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "definitions", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "Definiciones", "Incidencia Acumulada (IA)", "Cantidad de casos nuevos identificados de una enfermedad o condición por población en riesgo durante un período de tiempo específico.", "IA = N° de individuos que contraen la enfermedad en un periodo determinado / N° de individuos de la población al inicio del periodo libres de la enfermedad", "Prevalencia (P)", "Población que tiene una característica específica en un periodo de tiempo determinado. Puede expresarse como porcentaje o como número de casos por cada 10.000 o 100.000 personas.", "P = N° de personas en la muestra con características / N° total de personas en la muestra", "S. Tenney, S. W. Boktor, ‘Incidence,’ en StatPearls. Treasure Island, FL: StatPearls Publishing, 2025. [En línea]. Disponible: https://www.ncbi.nlm.nih.gov/books/NBK430746/."] },
+        { "slide": 2, "type": "mortality-rate", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "Tasa de Mortalidad (TM)", "Número de muertes en un determinado grupo de personas en un determinado período de tiempo. La mortalidad puede informarse de personas que padecen una determinada enfermedad, viven en una zona del país o son de un determinado género, edad o grupo étnico.", "TM = N° de defunciones en un año y lugar / Población total × 1000", "S. Tenney, S. W. Boktor, ‘Incidence,’ en StatPearls. Treasure Island, FL: StatPearls Publishing, 2025. [En línea]. Disponible: https://www.ncbi.nlm.nih.gov/books/NBK430746/."] },
+        { "slide": 3, "type": "world-statistics", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "Estadísticas mundiales", "Para el año 2022, hubo", "20.0 millones", "de casos nuevos de cáncer", "en el mundo entre mujeres y hombres", "Incidencia", "África 5.9%", "Américas 21.1%", "Europa 22.4%", "Oceanía 1.4%", "Asia 49.2%", "20.0 million new cases", "Mortalidad", "África 7.8%", "Américas 14.9%", "Europa 20.4%", "Oceanía 0.8%", "Asia 56.1%", "9.7 million deaths", "F. Bray, M. Laversanne, H. Sung et al., ‘Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,’ CA Cancer J. Clin., vol. 74, no. 3, pp. 229–263, 2024, doi: 10.3322/caac.21834."] },
+        { "slide": 4, "type": "most-diagnosed-by-sex", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "Los 3 cánceres más frecuentemente diagnosticados en hombres fueron, en primer lugar, el cáncer de próstata; en segundo lugar, el cáncer colorectal; y en tercer lugar, el cáncer de estómago. En mujeres, fueron el cáncer de mama, colorectal y de cuello uterino.", "F. Bray, M. Laversanne, H. Sung et al., ‘Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,’ CA Cancer J. Clin., vol. 74, no. 3, pp. 229–263, 2024, doi: 10.3322/caac.21834."] },
+        { "slide": 5, "type": "colombia-top-five", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "En la figura se representan los cánceres más frecuentes en la población colombiana.", "El número de casos prevalentes en 5 años es de 303.656.", "Top 5 cánceres mas frecuentes", "Hombres: Próstata 29.3%; Colorrectal 9.7%; Estómago 9.7%; Pulmón 7.4%; NHL 4%; Otros 39.9%.", "Mujeres: Mama 27.7%; Colorecta 9.3%; Cérvix útero 7.4%; Tiroides 6.6%; Estómago 5.7%; Otros 43.3%.", "F. Bray, M. Laversanne, H. Sung et al., ‘Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,’ CA Cancer J. Clin., vol. 74, no. 3, pp. 229–263, 2024, doi: 10.3322/caac.21834."] },
+        { "slide": 6, "type": "colombia-deaths", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "El número total de muertes por cáncer en el país fue de 56.719", "Los cánceres asociados al mayor número de muertes en hombres fueron el cáncer de próstata, estómago y pulmón, y en mujeres el cáncer de mama, colorectal y de estómago.", "En general y sin diferenciar por sexo, el cáncer más mortal fue el cáncer de estómago, seguido del cáncer de pulmón y el cáncer colorectal.", "Número de muertes por cáncer", "27816 49%", "28903 51%", "F. Bray, M. Laversanne, H. Sung et al., ‘Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,’ CA Cancer J. Clin., vol. 74, no. 3, pp. 229–263, 2024, doi: 10.3322/caac.21834."] },
+        { "slide": 7, "type": "colombia-summary", "text": ["Epidemiología del cáncer en el mundo y en Colombia", "Capítulo 4", "Estadísticas en Colombia", "117.620 casos nuevos", "56.719 muertes", "Hombres: Casos nuevos 56.224; Riesgo acumulado 18.9%.", "Mujeres: Casos nuevos 61.396; Riesgo acumulado 17.2%.", "El riesgo acumulado de presentar cáncer antes de los 75 años para ambos sexos se estimó en 17.9%.", "https://gco.iarc.who.int/media/globocan/factsheets/populations/170-colombia-fact-sheet.pdf"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-03-01-definiciones-formulas.png", "description": "Definiciones y fórmulas de incidencia acumulada, prevalencia y tasa de mortalidad." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-03-02-estadisticas-mundiales.png", "description": "Gráficos mundiales de incidencia y mortalidad por regiones." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-03-03-canceres-colombia.png", "description": "Gráficos de cánceres frecuentes, prevalencia y mortalidad por sexo en Colombia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-03-04-resumen-colombia.png", "description": "Resumen de casos nuevos, muertes y riesgo acumulado en Colombia." }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:00:36", "slide": 3, "fragment": "Rótulos interiores de países y subregiones en los dos gráficos circulares; el tamaño impide confirmar todos los nombres y porcentajes." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 7
+    },
+    {
+      "order": 4,
+      "title": "Fundamentos básicos de patología",
+      "videoUrl": "https://www.youtube.com/embed/oQsa-XKhyms",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-patologia.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "cover", "text": ["Fundamentos básicos de patología", "Capítulo 4", "04"] },
+        { "slide": 2, "type": "neoplasia-generalities-one", "text": ["Fundamentos básicos de patología", "Capítulo 4", "A. Generalidades de las neoplasias", "Las particularidades que comparten los cánceres se pueden listar de la siguiente manera:", "1. El cáncer es un trastorno genético.", "Causado por mutaciones en el ADN, adquiridas espontáneamente o inducidas por factores ambientales. Pueden mostrar variaciones epigenéticas (variaciones en la forma de expresión). Estas variaciones genéticas y epigenéticas van a alterar la expresión de los genes claves (como los genes supresores tumorales, ej: p53, y los protooncogenes, ejemplo: Rb), que regulan los procesos celulares fundamentales de crecimiento y muerte celular.", "L. S. Robbins, S. R. Cotran, y V. Kumar, Patología estructural y funcional, 3ª ed. México: Interamericana, 1987."] },
+        { "slide": 3, "type": "neoplasia-generalities-two-three", "text": ["Fundamentos básicos de patología", "Capítulo 4", "2. Las alteraciones genéticas son hereditarias y se transmiten a las células hijas.", "Estas células hijas se denominarían clonas de la célula madre cancerígena original.", "3. La acumulación de mutaciones da lugar a un conjunto de propiedades que se han denominado características distintivas del cáncer (ver apartado 4.B)."] },
+        { "slide": 4, "type": "neoplasia-definition", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Una neoplasia significa ‘crecimiento nuevo’.", "Las células neoplásicas se replican de forma descontrolada sin los mecanismos reguladores del crecimiento celular normal. En el lenguaje médico, una neoplasia se denomina con frecuencia tumor.", "Existen neoplasias malignas y benignas.", "CÉLULAS NORMALES", "CÉLULAS CANCEROSAS", "‘¿Qué es el cáncer?’, Instituto Nacional del Cáncer, 2022. [En línea]. Disponible: https://www.cancer.gov/espanol/cancer/naturaleza/que-es. [Accedido: 12-04-2025]."] },
+        { "slide": 5, "type": "tumor-components", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Todos los tumores, están compuestos por:", "1. El parénquima, que es el tejido funcional del órgano, va a determinar el comportamiento biológico del tumor y de este va a derivar el nombre del tumor.", "2. El estroma, que es el tejido de soporte estructural (tejido conjuntivo, vasos sanguíneos, etc.), va a ser fundamental para el crecimiento del tumor porque es el que va a dar el aporte sanguíneo y base para el crecimiento de las células del parénquima."] },
+        { "slide": 6, "type": "benign-neoplasia", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Características de una neoplasia benigna:", "Se mantendrá localizado, no tiene potencial metastásico, tratado y curado con control local (cirugía o radioterapia).", "Existen tumores benignos localmente agresivos. Se denominan con el sufijo -oma añadido al tipo celular del que se origina el tumor."] },
+        { "slide": 7, "type": "malignant-neoplasia", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Características de una neoplasia maligna (cáncer):", "Capacidad de invasión y destrucción local, potencial metastásico.", "En el apartado 4.C se revisarán los subtipos histológicos más frecuentes."] },
+        { "slide": 8, "type": "cancer-hallmarks", "text": ["Fundamentos básicos de patología", "Capítulo 4", "B. Las características distintivas del cáncer", "Conocidos como ‘Hallmarks’ del cáncer", "Grupo de habilidades que las células humanas adquieren cuando pasan de un estado normal a uno de crecimiento anormal, habilidades claves para que puedan formar tumores malignos.", "Sostener una señal proliferativa", "Evasión de supresor de crecimiento", "Evitar la destrucción inmunológica", "Permitir inmortalidad replicativa", "Inflamación promovida por el tumor", "Activar invasión y metástasis", "Inducir la angiogénesis", "Inestabilidad genómica y mutación", "Resistir a la muerte celular", "Desregulación energética celular", "Características centrales del cáncer"] },
+        { "slide": 9, "type": "carcinomas", "text": ["Fundamentos básicos de patología", "Capítulo 4", "C. Subtipos histológicos más frecuentes", "Los tumores malignos reciben su nombre en función del parénquima o tejido donde se originó la célula cancerígena.", "Carcinomas: Originados en los epitelios, que son las capas de células que recubren los órganos huecos y las glándulas.", "Se pueden dividir según el patrón del crecimiento.", "Patrón glandular → adenocarcinomas", "Células escamosas → carcinomas epidermoides o escamocelulares", "Cuando los tumores son mal diferenciados y no tienen un patrón específico, se denominan un carcinoma mal diferenciado.", "Carcinoma in situ", "Cáncer", "https://www.cancer.gov/espanol/publicaciones/diccionarios/diccionario-cancer/def/carcinoma-in-situ"] },
+        { "slide": 10, "type": "sarcomas-lymphomas-leukemias", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Sarcomas: Originados en tejido mesenquimatoso (hueso, músculos, tendones, grasa, vasos linfáticos y sanguíneos y nervios). Se van a denominar según el tejido mesenquimatoso de origen. Ejemplo: un hueso → osteosarcoma, condrocitos (cartílago) → condrosarcoma.", "Linfomas / Leucemias: Originados de las células hematopoyéticas o tejido linfoide.", "https://my.clevelandclinic.org/health/diseases/21732-soft-tissue-sarcoma", "https://www.mayoclinic.org/es/diseases-conditions/lymphoma/symptoms-causes/syc-20352638"] },
+        { "slide": 11, "type": "tumor-nomenclature", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Nomenclatura de los tumores", "Tomado de: Patología Humana de Robbins. 9na edición."] },
+        { "slide": 12, "type": "outro", "text": ["Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-01-neoplasias-genetica.png", "description": "Ilustraciones de ADN, cromosomas y clonación celular que acompañan las generalidades de las neoplasias." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-02-composicion-neoplasias.png", "description": "Comparación de células normales y cancerosas y esquema de parénquima y estroma." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-03-benigna-maligna.png", "description": "Comparación visual entre neoplasia benigna y neoplasia maligna." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-04-hallmarks.png", "description": "Diagrama circular de las características distintivas del cáncer." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-05-subtipos-histologicos.png", "description": "Esquemas de carcinoma, sarcoma, linfoma y leucemia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-04-06-nomenclatura-tumores.png", "description": "Tabla completa de nomenclatura de tumores benignos y malignos." }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:01:20", "slide": 8, "fragment": "Referencia bibliográfica en letra muy pequeña bajo el diagrama de características distintivas del cáncer." },
+        { "approximateTime": "00:01:50", "slide": 11, "fragment": "Contenido interior de la tabla de nomenclatura de los tumores; el tamaño de las celdas impide leer cada fila con fiabilidad." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 12
+    },
+    {
+      "order": 5,
+      "title": "Generalidades del abordaje diagnóstico del cáncer",
+      "videoUrl": "https://www.youtube.com/embed/Oijv-d1OjWA",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-diagnostico.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "cover", "text": ["Generalidades del abordaje diagnóstico del cáncer", "Capítulo 4", "05"] },
+        { "slide": 2, "type": "early-detection", "text": ["Diagnóstico del cáncer", "Capítulo 4", "A. DETECCIÓN TEMPRANA", "La respuesta adecuada de los médicos o profesionales de la salud a los síntomas que refiere la paciente, o a los signos clínicos identificados en un examen clínico*.", "Tamización", "Aplicación de pruebas a personas asintomáticas con mayor riesgo. Debe estar dirigida a una población específica y utilizar pruebas con buena sensibilidad y especificidad. Debe garantizar seguimiento, diagnóstico y tratamiento*.", "En oncología, hay que tener en cuenta que los síntomas pueden ser inespecíficos y se requiere de una adecuada identificación de los signos y síntomas del paciente previo a un diagnóstico de cáncer.", "Fuente: Manual de Detección Temprana del Cáncer"] },
+        { "slide": 3, "type": "screening-cervix-breast", "text": ["Diagnóstico del cáncer", "Capítulo 4", "En Colombia existen programas de tamizaje organizados para algunos tipos de cáncer:", "Cáncer de cuello uterino:", "Para mujeres de 25 a 29 años, se realiza una citología de cuello uterino cada 3 años.", "Para mujeres de 30 a 65 años, se realizan pruebas de detección del ADN del virus del papiloma humano (VPH) cada 5 años.", "Cáncer de mama:", "Tamización organizada con mamografía de dos proyecciones cada 2 años entre los 50 y 69 años."] },
+        { "slide": 4, "type": "screening-colon-prostate", "text": ["Diagnóstico del cáncer", "Capítulo 4", "En Colombia existen programas de tamizaje organizados para algunos tipos de cáncer:", "Cáncer de colon y recto:", "Para personas con riesgo de cáncer, se realiza una prueba de sangre oculta en heces cada 5 años y una colonoscopia cada 10 años, a partir de los 50 años.", "Cáncer de próstata:", "No hace parte del tamizaje organizado, pero se puede hacer una detección temprana mediante el antígeno prostático (PSA) y tacto rectal."] },
+        { "slide": 5, "type": "diagnosis", "text": ["Diagnóstico del cáncer", "Capítulo 4", "B. DIAGNÓSTICO", "El definitivo se hace mediante una confirmación histopatológica realizada del tejido comprometido. Existen diferentes métodos para obtener muestras del tejido sospechoso e idealmente, esto debe ir acompañado de una correlación clínica e imagenológica."] },
+        { "slide": 6, "type": "tumor-biopsies", "text": ["Los métodos más comunes...", "Capítulo 4", "Biopsias del tejido tumoral", "Una biopsia es el procedimiento que consiste en extraer una muestra de tejido o células del cuerpo para analizarlas en un laboratorio*.", "TIPOS DE BIOPSIA", "EXCISIONAL", "Extracción total de la lesión en el momento de la intervención quirúrgica para el diagnóstica.", "INCISIONAL", "Extracción de una parte significativa de la lesión para evaluación histopatológica del tejido."] },
+        { "slide": 7, "type": "fine-needle-aspiration", "text": ["Los métodos más comunes...", "Capítulo 4", "Biopsia por aspiración con aguja fina (BACAF)", "Consiste en la aspiración de células de una masa con una aguja fina, seguido de un examen citológico del material obtenido. Evita la cirugía para la toma de biopsias más grandes.", "Transductor de la ecografía", "Aguja de biopsia", "Área donde se realiza la biopsia", "Jeringa", "Tomado de: American Cancer Society"] },
+        { "slide": 8, "type": "core-needle-biopsy", "text": ["Los métodos más comunes...", "Capítulo 4", "Biopsia Trucut o biopsia con aguja gruesa", "Consiste en la utilización de una aguja hueca para extraer fragmentos de tejido sospechoso. Se logra evitar una cirugía y obtener mayor tejido que con una biopsia con aguja fina.", "Lugar donde se inserta la aguja", "Aguja gruesa", "Área donde se realiza la biopsia", "Tomado de: American Cancer Society"] },
+        { "slide": 9, "type": "cytology", "text": ["Los métodos más comunes...", "Capítulo 4", "Citología (papanicolau)", "Útil en células que están vertidas en líquido o secreciones, proporciona una evaluación al microscopio de células. Es particularmente útil en la detección de lesiones premalignas y malignas de cáncer de cuello uterino.", "Ejemplo de citología de células de cuello uterino. Tomado de: Patología Humana de Robbins. 9na edición."] },
+        { "slide": 10, "type": "immunohistochemistry", "text": ["Los métodos más comunes...", "Capítulo 4", "Inmunohistoquímica (IHQ)", "La IHQ es un complemento a los estudios de histología. Es un estudio que utiliza anticuerpos para identificar la presencia de proteínas específicas en el tejido. Esto permite evaluar la presencia de marcadores presentes en algunos tipos específicos de cáncer."] },
+        { "slide": 11, "type": "staging-introduction", "text": ["Diagnóstico del cáncer", "Capítulo 4", "C. ESTADIFICACIÓN DEL CÁNCER", "La adecuada estadificación del cáncer es fundamental para que el médico pueda estratificar a los pacientes y decidir la mejor opción de tratamiento en función de esta. El Comité Conjunto Estadounidense sobre el Cáncer, conocido como AJCC por sus siglas en inglés, ha desarrollado un Manual de Estadificación del Cáncer AJCC.", "AJCC Cancer Staging Manual", "Eighth Edition"] },
+        { "slide": 12, "type": "tnm-system", "text": ["Diagnóstico del cáncer", "Capítulo 4", "Sistema de estadificación TNM", "Es el sistema más utilizado para clasificar el cáncer, desarrollado por la AJCC junto con la UICC.", "T (Tumor): Tamaño y extensión del tumor primario.", "N (Nódulos): Afectación de ganglios linfáticos regionales.", "M (Metástasis): Presencia o ausencia de metástasis a distancia.", "Adicionalmente, en los últimos años, en algunos subsitios anatómicos se han ido complementando con otros factores pronósticos y predictivos basados en la evidencia."] },
+        { "slide": 13, "type": "tnm-cautions", "text": ["Diagnóstico del cáncer", "Capítulo 4", "Sistema de estadificación TNM", "Es incorrecto hablar de estadio solo en función de alguno de los elementos del TNM; es necesario tener todos los elementos para una clasificación adecuada.", "Hoy en día existe un algoritmo de estadificación TNM para cánceres de casi todos los sitios anatómicos e histológicos, con la excepción principal de los cánceres pediátricos."] },
+        { "slide": 14, "type": "breast-tnm-t1", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "T", "Estadificación", "Descripción", "T1", "T1 se define como un tumor de 20 mm o menos en su mayor dimensión. T1mi se define como un tumor de 1 mm o menos en su mayor diámetro (no ilustrado).", "T1a se define como un tumor de más de 1 mm pero no más de 5 mm en su mayor dimensión;", "T1b se define como un tumor de más de 5 mm pero no más de 10 mm en su mayor dimensión;", "T1c se define como un tumor de más de 10 mm pero no más de 20 mm en su mayor dimensión."] },
+        { "slide": 15, "type": "breast-tnm-t2-t3", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "T", "Estadificación", "Descripción", "T2", "T2 se define como un tumor de más de 20 mm pero no más de 50 mm en su mayor dimensión.", "T3", "T3 se define como un tumor de más de 50 mm en su mayor dimensión."] },
+        { "slide": 16, "type": "breast-tnm-t4", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "T", "Estadificación", "Descripción", "T4 se define como un tumor de cualquier tamaño con extensión directa a la pared torácica o a la piel (úlcera o nódulos cutáneos).", "(a) T4a es extensión a la pared torácica. La adherencia o invasión del músculo pectoral NO es extensión a la pared torácica y no se clasifica como T4.", "(b) T4b, ilustrado aquí como nódulos cutáneos satélites, se define como edema (incluida la piel de naranja) de la piel o ulceración de la piel mamaria. Nódulos cutáneos satélites confinados en la misma mama.", "Satellite nodule"] },
+        { "slide": 17, "type": "breast-tnm-n1", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "N", "Estadificación", "Descripción", "N1", "cN1 se define como metástasis en ganglios linfáticos axilares ipsilaterales móviles de nivel I, II."] },
+        { "slide": 18, "type": "breast-tnm-n2", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "N", "Estadificación", "Descripción", "N2a", "Fixed/matted nodal mass", "N2b", "cN2a se define como metástasis en ganglios linfáticos axilares ipsilaterales de nivel I, II fijados entre sí (enmarañados).", "cN2b se define como metástasis solo en ganglios mamarios internos ipsilaterales detectados clínicamente y en ausencia de metástasis en ganglios linfáticos axilares de nivel I, II clínicamente evidente."] },
+        { "slide": 19, "type": "breast-tnm-n3", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "N", "Estadificación", "Descripción", "N3a", "N3b", "N3c", "cN3a se define como metástasis en ganglio(s) linfático(s) infraclavicular(es) ipsilateral(es) (axilar de nivel III) con o sin afectación de ganglios linfáticos axilares de nivel I, II.", "cN3b se define como metástasis en ganglio(s) linfático(s) mamarios internos ipsilaterales detectados clínicamente y ganglio(s) linfático(s) axilares clínicamente evidentes.", "cN3c se define como metástasis en uno o más ganglios linfáticos supraclaviculares ipsilaterales con o sin afectación de los ganglios linfáticos axilares o mamarios internos."] },
+        { "slide": 20, "type": "breast-tnm-m", "text": ["Ejemplo del TNM del cáncer de mama", "Capítulo 4", "M", "Estadificación", "Descripción", "M0", "Sin evidencia clínica ni radiográfica de metástasis a distancia.", "cM1", "Metástasis a distancia detectadas clínica y radiográficamente.", "Puntos a tener en cuenta en la estadificación:", "El sufijo ‘c’: Quiere decir que la estadificación se realizó mediante estudios clínicos (imágenes o examen físico). Ejemplo: cT3", "El sufijo ‘p’: Quiere decir que la estadificación se realizó mediante un estudio de patología completo del tumor, en la mayoría de los casos la pieza quirúrgica. Ejemplo: pT3"] },
+        { "slide": 21, "type": "diagnostic-imaging-nonmetastatic", "text": ["Diagnóstico del cáncer", "Capítulo 4", "D. EL ROL DE LAS IMÁGENES DIAGNÓSTICAS EN LA CLASIFICACIÓN DEL CÁNCER", "Ejemplo de recomendaciones de prueba de imagen para cáncer de mama no metastásico:", "DIAGNÓSTICO", "ESTUDIOS DE DIAGNÓSTICOS INICIALES", "ESTADÍO CLÍNICO", "Cáncer de mama invasivo no metastásico (M0)", "Anamnesis y exploración física", "Pruebas de imagen:", "Mamografía bilateral diagnóstica", "Ecografía según sea necesaria", "RM de la mama (opcional), con consideración especial de los tumores mamográficamente ocultos", "cT0, N+, M0", "cT1–T3, ≥ cN0, M0", "Tomado y modificado de Cáncer de mama NCCN en Español Versión 2.2022, 20/12/21 © 2021 National Comprehensive Cancer Network® (NCCN®)."] },
+        { "slide": 22, "type": "diagnostic-imaging-metastatic", "text": ["Diagnóstico del cáncer", "Capítulo 4", "D. EL ROL DE LAS IMÁGENES DIAGNÓSTICAS EN LA CLASIFICACIÓN DEL CÁNCER", "Ejemplo de recomendaciones de prueba de imagen para cáncer de mama metastásico:", "Enfermedad recidivante / Estadio IV (M1)", "ESTADIO CLÍNICO", "ESTUDIOS DE DIAGNÓSTICOS INICIALES", "Estadio IV (M1) o Recidiva", "Pruebas de imagen para estadificación sistémica:", "TC de diagnóstico de tórax ± contraste", "TC de diagnóstico abdominal ± pélvico con contraste o RM con contraste", "RM cerebral con contraste si se sospechan síntomas del SNC", "RM de columna con contraste si existe dolor de espalda o síntomas de compresión de la médula", "Gammagrafía ósea o TEP/TC con fluoruro de sodio** (categoría 2B)", "TEP-FDG/TC* (opcional)", "Radiografías de huesos sintomáticos y de huesos largos y de carga que hayan presentado anomalías en la gammagrafía ósea", "Tomado y modificado de Cáncer de mama NCCN en Español Versión 2.2022, 20/12/21 © 2021 National Comprehensive Cancer Network® (NCCN®)."] },
+        { "slide": 23, "type": "outro", "text": ["Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-01-deteccion-tamizaje.png", "description": "Detección temprana y programas de tamizaje de cuello uterino, mama, colon, recto y próstata." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-02-biopsias.png", "description": "Tipos de biopsia: excisional, incisional, BACAF y Trucut, con sus etiquetas anatómicas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-03-citologia-ihq.png", "description": "Ejemplos visuales de citología e inmunohistoquímica." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-04-tnm-general.png", "description": "Sistema TNM, advertencias de uso y componentes T, N y M." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-05-tnm-mama.png", "description": "Diagramas completos del ejemplo TNM de cáncer de mama: T1 a T4, N1 a N3 y M." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-05-06-imagenes-diagnosticas.png", "description": "Tablas de recomendaciones de imágenes para cáncer de mama no metastásico y metastásico." }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:00:50", "slide": 6, "fragment": "URLs completas de las dos fuentes en letra muy pequeña bajo la comparación de biopsia excisional e incisional." },
+        { "approximateTime": "00:01:00-00:01:10", "slide": 7, "fragment": "URL completa de American Cancer Society en el pie de las láminas BACAF y Trucut." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 23
+    },
+    {
+      "order": 6,
+      "title": "Generalidades del tratamiento del cáncer",
+      "videoUrl": "https://www.youtube.com/embed/vUH9P0Z_gYA",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-tratamiento.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "cover", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "06"] },
+        { "slide": 2, "type": "systemic-treatments", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "Dependerá de la histología y del estadio. Se pueden dividir en dos grandes grupos:", "TRATAMIENTOS SISTÉMICOS", "Quimioterapia", "Hormonoterapia", "Inmunoterapia", "Terapia dirigida", "Terapia metabólica", "Fuente: https://app.biorender.com"] },
+        { "slide": 3, "type": "local-treatments", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "TRATAMIENTOS LOCALES", "Cirugía", "Radioterapia", "Fuente: https://app.biorender.com"] },
+        { "slide": 4, "type": "surgery", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "A. CIRUGÍA", "Es el tratamiento de elección en los cánceres localizados diagnosticados en estadios tempranos, en los cuáles se considera que la resección del tumor se hará de forma completa, de lo contrario, realizarla puede sumarle toxicidad al paciente dado que para lograr la curación del tumor el paciente deberá recibir otros tratamientos adicionales.", "Algunos ejemplos son:"] },
+        { "slide": 5, "type": "radical-surgery", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "La cirugía radical consiste en la extirpación del tumor primario y también puede incluir una disección de los ganglios linfáticos, lo que se conoce como linfadenectomía.", "Una vez realizada la cirugía es fundamental obtener la pieza quirúrgica.", "Fuente: https://app.biorender.com"] },
+        { "slide": 6, "type": "neoadjuvant-adjuvant", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "Existen esquemas de tratamiento para los cuales lo ideal es combinar el tratamiento con otras modalidades como la quimioterapia y la radioterapia.", "La temporalidad de los tratamientos, antes o después de la cirugía, se denominan manejo neoadyuvante y adyuvante, respectivamente.", "Antes", "Cirugía", "Después", "Tratamiento Neoadyuvante", "Tratamiento Adyuvante", "Fuente: https://app.biorender.com"] },
+        { "slide": 7, "type": "surgical-pathology", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "Elementos claves de la patología quirúrgica", "La histología del tumor: carcinoma, sarcoma, linfoma, etc", "El tamaño real del tumor", "Morfología celular y arquitectura: necrosis, invasión, etc", "El grado tumoral: dependiente del grado de diferenciación celular", "La invasión perineural", "El estado de los márgenes", "El grado de profundidad", "La extensión extracapsular en los ganglios", "A Corte de un carcinoma ductal infiltrante de mama, B imagen microscópica del carcinoma de mama. Tomado de: Patología Humana de Robbins. 10a edición."] },
+        { "slide": 8, "type": "surgical-margins", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "En caso de no lograrse resecar la enteridad del tumor, el patólogo reportará el estado de los márgenes esto es fundamental para definir tratamientos complementarios como la radioterapia posoperatoria a dosis altas.", "Tumor Margin", "Positive Surgical Margin", "Close Surgical Margin", "Negative Surgical Margin"] },
+        { "slide": 9, "type": "radiotherapy", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "B. RADIOTERAPIA", "Es una técnica terapéutica que emplea radiaciones ionizantes para tratar principalmente el cáncer; en algunos casos también se utiliza para afecciones benignas.", "Su aplicación se basa en dirigir de manera precisa una dosis determinada de radiación sobre tumores definidos dentro de un volumen específico. Como resultado, se puede lograr la eliminación del tumor, lo que podría traducirse en la curación del cáncer, una mejora en la calidad de vida o el alivio y control de los síntomas.", "https://www.iaea.org/es/newscenter/news/que-es-la-radioterapia"] },
+        { "slide": 10, "type": "radiotherapy-demand", "text": ["Generalidades del tratamiento del cáncer", "Aproximadamente el 60% de las personas con diagnóstico de cáncer requerirán la radioterapia como parte de su tratamiento. Considerando el incremento proyectado en la incidencia del cáncer, se estima que para el año 2035 unos 73.684 pacientes en Colombia necesitarán tratamiento con radioterapia:", "Estimación de pacientes con tratamiento de radioterapia en Colombia", "2025: 56.760", "2035: 73.684", "Pacientes (miles)", "Año", "Fuente: elaboración propia. Basado en los datos de Gamboa et al. https://doi.org/10.1016/j.adro.2021.100771"] },
+        { "slide": 11, "type": "radiotherapy-access", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "A pesar de la alta demanda de este tipo de terapia, su acceso en el país es restringido, concentrándose principalmente en zonas urbanas y capitales departamentales.", "https://dirac.iaea.org/Data/CountriesLight", "Tomado de: Caicedo et al. IJROBP.2021"] },
+        { "slide": 12, "type": "radiotherapy-timing", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "El momento de la radioterapia dependerá del esquema de tratamiento seleccionado. Sin embargo, se puede realizar en diferentes momentos de la enfermedad, dependiendo de si el paciente será operado o no y de la intención del tratamiento.", "Neoadyuvancia", "Adyuvancia", "Manejo exclusivo", "Oligometastasis", "Metastásico"] },
+        { "slide": 13, "type": "teletherapy", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "Existen dos grandes técnicas de radioterapia.", "La teleterapia se realiza mediante el uso de máquinas especiales que son capaces de generar radiación ionizante ya sea por desintegración de algún radio isótopo (Ejemplo: máquinas de cobalto o Gamma Knife), por la aceleración de electrones (ejemplo: aceleradores lineales) o por la aceleración y generación de otras partículas cargadas (ejemplo: protones)", "Co 60", "Gamma Knife", "Linac", "Protones", "https://seor.es/wp-content/uploads/2020/05/Capitulo_V_Mirada_Pasado.pdf"] },
+        { "slide": 14, "type": "brachytherapy", "text": ["Generalidades del tratamiento del cáncer", "Capítulo 4", "La palabra braquiterapia es derivada del griego ‘Brachy’ que significa a corta distancia. En braquiterapia se coloca una fuente de radiación dentro o en contacto directo con el paciente. Según la fuente radiactiva y la tasa de dosis, se clasifica en braquiterapia de alta y baja tasa. Esta modalidad del tratamiento se usa principalmente para el manejo de malignidades ginecológicas y para el cáncer de próstata. Aunque menos disponibles en el país, se pueden utilizar en cabeza y cuello y la braquiterapia epiescleral para el tratamiento del melanoma ocular.", "Aplicador de placa", "Tumor", "Pupila", "https://www.mayoclinic.org/tests-procedures/brachytherapy/about/pac-20385159"] },
+        { "slide": 15, "type": "radiotherapy-action", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Mecanismo de acción de la radioterapia", "El objetivo celular de la radioterapia es el ADN el cual contiene la información genética de las células. Los genes que son transcritos en proteínas, pueden alterarse con mutaciones o cambios epigenéticos en su expresión.", "La radioterapia puede causar distintos tipos de muerte celular por los daños en el ADN.", "Imagen modificada de Cox & Ang. Radiation Oncology: Rationale, Technique, Results 7th edition."] },
+        { "slide": 16, "type": "direct-indirect-action", "text": ["Fundamentos básicos de patología", "Capítulo 4", "La acción indirecta se produce por los daños del ADN secundarios a los radicales libres en el agua producidos por la radiación, se estima que en la radioterapia entregada en forma de fraccionamiento convencional, el 70% de la muerte celular del cáncer se hace por este mecanismo.", "Por otro lado, está la acción directa mecanismo en el cual se genera una ruptura de doble cadena del ADN.", "INDIRECT ACTION", "Acción indirecta", "DIRECT ACTION", "Acción directa", "2 nm", "4 nm"] },
+        { "slide": 17, "type": "cell-cycle-radiosensitivity", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Las células son más radiosensibles a la radioterapia según el momento del ciclo celular en el que se encuentren.", "El ciclo celular consta de cuatro fases:", "G1, se sintetizan enzimas necesarias para la replicación del ADN.", "S, ocurre la síntesis de ADN.", "G2, se produce ARN y proteínas.", "M, ocurre la mitosis y se generan células hijas.", "Las células en fase G2/M2 son las más radiosensibles, mientras que las células en fase S tardía son las radioresistentes. Esto se debe a los mecanismos de reparación y el estado de los cromosomas en cada fase.", "Cyclin B cdk1", "Cyclin D cdk4/6", "Cyclin A cdk2", "Cyclin E cdk2"] },
+        { "slide": 18, "type": "systemic-therapy", "text": ["Fundamentos básicos de patología", "Capítulo 4", "C. TERAPIA SISTÉMICA", "Se basa en el uso de medicamentos que generan una muerte celular y tratan de controlar la enfermedad en todo el cuerpo.", "Por ejemplo: la quimioterapia, los agentes hormonales, la inmunoterapia, los agentes dirigidos y los conjugados anticuerpo-fármaco (ADC, por sus siglas en inglés) son diferentes formas de terapia sistémica contra el cáncer."] },
+        { "slide": 19, "type": "systemic-therapy-role", "text": ["Fundamentos básicos de patología", "Capítulo 4", "La terapia sistémica hace parte fundamental del manejo oncológico.", "Puede ayudar a controlar la enfermedad micrometastásica (o sea, la enfermedad invisible en el cuerpo).", "Ayudar a reducir la carga tumoral antes de un tratamiento curativo (ejemplo: en cáncer gástrico antes de la cirugía).", "Puede actuar como radiosensibilizante como tratamiento concomitante con la radioterapia (ejemplo: el cáncer de cuello uterino y el cáncer de cabeza y cuello)."] },
+        { "slide": 20, "type": "chemotherapy-clinical-use", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Uso clínico de la quimioterapia", "A. Neoadyuvante: Reduce tamaño tumoral para permitir cirugía → ‘Hacer operable lo inoperable’. Trata micrometástasis tempranas.", "B. Adyuvante: Reduce riesgo de recaída tras cirugía. Selección basada en factores pronósticos y biomarcadores (ej. Oncotype DX en mama, PD-L1 en pulmón).", "C. Paliativo: En enfermedad metastásica. Controla síntomas, mejora calidad de vida, y en algunos casos puede prolongar supervivencia."] },
+        { "slide": 21, "type": "chemotherapy-action", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Mecanismos de acción de la quimioterapia", "Está dada por su momento de acción en relación con el ciclo celular. Los fármacos actúan de distintas maneras según la fase:", "Específicos de fase: solo efectivos en una fase concreta (ej. citarabina - fase S)", "Específicos de ciclo: activos cuando la célula se divide (ej. doxorrubicina)", "No específicos de ciclo: efectivos incluso en células en reposo (ej. carmustina)", "Microtubule inhibitors: Paclitaxel, Docetaxel, Eribulin", "Topoisomerase II inhibitor: Etoposide", "Antitumour antibiotics: Bleomycin", "Topoisomerase I inhibitor: Topotecan", "Hydroxyurea", "Vinca alkaloids: Vinblastine, Vincristine, Vinorelbine", "Enzymes: Asparaginase", "Antimetabolite", "Purine analogue: Fludarabine", "Pyrimidine analogue: Fluorouracil, Cytarabine, Gemcitabine", "Folic acid analogue: Methotrexate", "Cell cycle specific agents: Chlorambucil, Cyclophosphamide, Melphalan, Platinum compounds, Cisplatin, Carboplatin, Doxorubicin", "Cell cycle non-specific agents: Carmustine, Lomustine", "Roy D, Ahmed S. Principles of systemic anticancer therapy (SACT). Surgery (Oxford). 2024 Mar;42(3):123-8. doi:10.1016/j.mpsur.2023.12.015"] },
+        { "slide": 22, "type": "metabolic-therapy", "text": ["Fundamentos básicos de patología", "Capítulo 4", "D. TERAPIA METABÓLICA", "También conocidos como tratamientos dirigidos, donde se utilizan radiofármacos que se orientan a tumores concretos, como el tiroideo, los linfomas o las metástasis óseas, y administran radiación a las lesiones tumorales como parte de la estrategia terapéutica para curar, mitigar o controlar la enfermedad. Puede aplicarse de forma selectiva a determinadas zonas afectadas o a todo el cuerpo.", "https://www.iaea.org/es/temas/terapia-con-radionucleidos"] },
+        { "slide": 23, "type": "metabolic-therapy-clinical-use", "text": ["Fundamentos básicos de patología", "Capítulo 4", "Uso clínico", "Implica el uso de pequeñas moléculas, péptidos y/o anticuerpos como portadores de radionúclidos terapéuticos. Los radionúclidos más adecuados para el tratamiento emiten radiación ionizante sin tener que penetrar mucho en el tejido, por ejemplo, los emisores α (alpha) o β (beta), que liberan su energía cerca de las zonas afectadas.", "Células cancerosas", "https://www.iaea.org/es/newscenter/news/que-son-los-radiofarmacos"] },
+        { "slide": 24, "type": "outro", "text": ["Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-01-modalidades-tratamiento.png", "description": "Clasificación visual de tratamientos sistémicos y locales." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-02-cirugia-patologia.png", "description": "Cirugía, pieza quirúrgica, patología y márgenes." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-03-radioterapia-colombia.png", "description": "Gráfica de demanda y mapa de acceso a radioterapia en Colombia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-04-tecnicas-radioterapia.png", "description": "Teleterapia, braquiterapia y equipos asociados." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-05-radiobiologia.png", "description": "Acción directa e indirecta, ADN y ciclo celular." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-06-quimioterapia.png", "description": "Usos clínicos y diagrama de mecanismos de acción de la quimioterapia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-06-07-terapia-metabolica.png", "description": "Terapia metabólica y uso clínico de radionúclidos terapéuticos." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 24
+    },
+    {
+      "order": 7,
+      "title": "Sistema nervioso central",
+      "videoUrl": "https://www.youtube.com/embed/EKwNkAMWLSw",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-01-snc.png" },
+      "visibleSlides": [
+        {
+          "slide": 1,
+          "type": "snc-treatment-algorithms",
+          "text": ["Sistema Nervioso Central (SNC)", "Gliomas de bajo grado", "Tumor maligno de SNC", "Bajo grado", "Tumor resecable + paciente en buen estado general", "Resección quirúrgica", "Resección quirúrgica completa", "R0*", "Pacientes con factores pronósticos adversos para recurrencia", "Adyuvancia con radioterapia +/- quimioterapia oral", "Observación", "Tumor irresecable o paciente en mal estado en general", "Tratamiento definitivo con radioterapia esquema hipofraccionado +/- quimioterapia oral", "Gliomas de alto grado", "Tumor maligno de SNC", "Alto grado", "Tumor resecable + paciente en buen estado general", "Resección quirúrgica", "Adyuvancia con radioterapia +/- quimioterapia oral", "Tumor irresecable o paciente en mal estado en general", "Tratamiento definitivo con radioterapia esquema hipofraccionado +/- quimioterapia oral", "*R0: resección quirúrgica completa"]
+        }
+      ],
+      "images": [{ "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-01-snc.png", "description": "Algoritmos completos de tratamiento para gliomas de bajo y alto grado, con sus ramas de resecabilidad, estado general y adyuvancia." }],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 1
+    },
+    {
+      "order": 8,
+      "title": "Cabeza y cuello",
+      "videoUrl": "https://www.youtube.com/embed/86DdDEPGNhg",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-02-01-cavidad-nasal-senos.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "nasal-cavity-paranasal-sinuses", "text": ["Cabeza y Cuello", "Cavidad nasal + senos paranasales", "Para Nasal Sinus", "Nasal Cavity", "Oral Cavity", "Tongue", "Epiglottis", "Larynx", "Glottis", "Sub Glottis", "Nasopharynx", "Oropharynx", "Hypopharynx", "Pharynx", "Seno maxilar", "T1-4a: Cirugía", "RT adyuvante:", "T1T2N0: CAQ, PNI, LVI o márgen + T3, T4a, N0 N+", "Cavidad nasal + Etmoidal", "T1T2: Cirugía (preferida) o RT definida", "T3-T4, N+: Cirugía (Preferida) o QRT definitiva", "RT adyuvante: mayor de T2"] },
+        { "slide": 2, "type": "pharynx", "text": ["Faringe", "Nasofaringe", "Tratamiento", "T1N0: Radioterapia definitiva", "T2-T4, N+: QRT definitiva", "Orofaringe", "Base de la lengua", "Pilares y fosa amigdalina", "Paladar blando", "T1-T2/N0-N1: Radioterapia definitiva o TORS", "T3+ o N2+: QRT definitiva", "Hipofaringe", "Candidatos a cirugía de preservación de laringe (cirugía conservadora) (la mayoría T1, N0 y algunos T2, N0)", "Cáncer avanzado que requiere (o es candidato) faringectomía con laringectomía total", "T1-3, N0-3", "T4a, N0-3", "Enfermedad ganglionar no resecable o No apto para cirugía"] },
+        { "slide": 3, "type": "larynx", "text": ["Laringe", "Subglotis", "Glotis", "Supraglotis", "Cuerdas vocales falsas", "Aritenoides", "Epiglotis", "Tratamiento", "Estadio I-II: Radioterapia definitiva", "Estadio III-IV: Laringectomía", "→ RT adyuvante o QRT"] },
+        { "slide": 4, "type": "salivary-glands", "text": ["Glándulas salivales", "Tratamiento", "Tratamiento de elección = Cirugía", "Rol RT", "Criterios de Adyuvancia:", "Carcinoma Adenoide Quístico", "Tumores de alto grado", "Márgenes positivos", "Invasión perineural", "Metástasis en los ganglios linfáticos", "Invasión linfática o vascular", "Tumor T3-T4"] },
+        { "slide": 5, "type": "oral-cavity", "text": ["Cavidad oral", "Tratamiento", "Tratamiento de elección = Cirugía", "Rol RT", "Criterios de Adyuvancia:", "Características patológicas adversas:", "Extensión extraganglionar", "Márgenes positivos", "Márgenes cercanos", "pT3 o pT4 primario", "Enfermedad ganglionar pN2 o pN3", "Enfermedad ganglionar en niveles IV o V", "Invasión perineural, invasión vascular e invasión linfática", "Labios", "Mucosa bucal", "Carillo alveolar", "Trígono retromolar", "Piso de la boca", "Paladar duro", "⅔ ant de la lengua"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-02-01-cavidad-nasal-senos.png", "description": "Diagrama de cavidad nasal y senos paranasales con ramas de seno maxilar y cavidad nasal-etmoidal." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-02-02-faringe.png", "description": "Diagrama de nasofaringe, orofaringe e hipofaringe con rutas terapéuticas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-02-03-laringe.png", "description": "Diagrama de subglotis, glotis y supraglotis con tratamiento por estadio." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-02-04-glandulas-salivales.png", "description": "Criterios de radioterapia adyuvante para glándulas salivales." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-02-05-cavidad-oral.png", "description": "Subsitios de cavidad oral y características patológicas adversas." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 5
+    },
+    {
+      "order": 9,
+      "title": "Pulmón",
+      "videoUrl": "https://www.youtube.com/embed/wmMTKUjjXeU",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-03-pulmon.png" },
+      "visibleSlides": [
+        {
+          "slide": 1,
+          "type": "non-small-cell-lung-cancer-treatment",
+          "text": ["Tórax", "Cáncer de pulmón", "De célula no pequeña", "Estadios tempranos", "Resecables:", "Cirugía seguida de quimioterapia", "No resecables:", "Radioterapia corporal estereotáctica (SBRT)", "Estadios localmente avanzados", "Resecables:", "Quimioterapia o inmunoterapia neoadyuvante + Cirugía", "No resecables:", "Quimioterapia + Radioterapia, seguido de inmunoterapia de consolidación"]
+        }
+      ],
+      "images": [{ "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-03-pulmon.png", "description": "Algoritmo de tratamiento del cáncer de pulmón de célula no pequeña según estadio y resecabilidad." }],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 1
+    },
+    {
+      "order": 10,
+      "title": "Mama",
+      "videoUrl": "https://www.youtube.com/embed/v4F1ZxoFmhM",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-04-01-mama-temprano.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "early-breast-cancer", "text": ["Tórax", "Cáncer de mama", "Estadios tempranos (I-IIA)", "cN0", "Mala relación seno-tumor / cN1 / HER2+ / Triple negativo", "QT neoadyuvante", "Cuadrantectomía + estadificación axilar con ganglio centinela", "o vaciamiento axilar", "Radioterapia adyuvante a la mama (WBRT)", "Hormonoterapia según biología tumoral"] },
+        { "slide": 2, "type": "locally-advanced-breast-cancer", "text": ["Tórax", "Cáncer de mama", "Estadios localmente avanzados (IIB-IIIC)", "Quimioterapia neoadyuvante", "Mastectomía con vaciamiento axilar", "Radioterapia adyuvante a la reja costal + fosa supraclavicular ± axila (según criterio médico)", "Hormonoterapia según biología tumoral"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-04-01-mama-temprano.png", "description": "Algoritmo de cáncer de mama temprano I-IIA, con ramas cN0 y neoadyuvancia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-04-02-mama-localmente-avanzado.png", "description": "Algoritmo de cáncer de mama localmente avanzado IIB-IIIC." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 2
+    },
+    {
+      "order": 11,
+      "title": "Gastrointestinales",
+      "videoUrl": "https://www.youtube.com/embed/Lo_I5Xw_H48",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-05-gastrointestinales.png" },
+      "visibleSlides": [
+        {
+          "slide": 1,
+          "type": "rectal-cancer-treatment-algorithm",
+          "text": ["Gastrointestinales", "Cáncer de recto", "Estadificación RM / TAC", "Ubicación del tumor", "Recto alto/medio/bajo", "Estatus del MMR", "CRM / EMVI / MRF Afectado", "Estadios tempranos", "T1 + Bajo riesgo", "Incisión mesorectal total (TME)", "T1 + Alto riesgo", "TME + RT adyuvante", "T2", "TME", "T2 Recto bajo", "RT + QT (Observación estricta)", "Estadio T (T3 y T4)", "Tumores de recto bajo con intento de preservar el órgano", "QT+RT - QT de consolidación, Observa estricta ‘Watch and Wait’", "Estadio T (+)", "Tumores T3 sin riesgo alto", "QT sola (TME) o QT+RT (TME)", "Tumores de alto riesgo", "T4, EMVI+, Ganglios mesorectales, ganglios laterales pélvicos, fascia mesorectal (MRF) o riesgo de márgenes comprometidos", "‘Terapia Neoadyuvante Total’", "QT+RT seguido de QT (TME)", "QT seguido de QT+RT (TME)"]
+        }
+      ],
+      "images": [{ "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-05-gastrointestinales.png", "description": "Algoritmo completo de cáncer de recto según localización, MMR, CRM/EMVI/MRF, estadio y riesgo." }],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 1
+    },
+    {
+      "order": 12,
+      "title": "Cuello uterino",
+      "videoUrl": "https://www.youtube.com/embed/Sb_DJ__LPf4",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-06-cuello-uterino.png" },
+      "visibleSlides": [{ "slide": 1, "type": "cervical-cancer-treatment-algorithm", "text": ["Ginecológicos", "Cáncer de cuello uterino", "Estadios tempranos = I al IB2", "Cirugía", "Sin factores adversos en la patología (Observación)", "Factores de riesgo en la patología", "Intermedios", "Radioterapia pélvica adyuvante", "Altos", "Radioterapia pélvica adyuvante + Quimioterapia concomitante", "Estadios localmente avanzados >= IB3", "Quimioterapia", "Radioterapia pélvica definitiva", "+", "Refuerzo Braquiterapia"] }],
+      "images": [{ "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-06-cuello-uterino.png", "description": "Algoritmo de tratamiento del cáncer de cuello uterino temprano y localmente avanzado." }],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 1
+    },
+    {
+      "order": 13,
+      "title": "Endometrio",
+      "videoUrl": "https://www.youtube.com/embed/8Rzf62mDg3w",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-07-endometrio.png" },
+      "visibleSlides": [{ "slide": 1, "type": "endometrial-cancer-adjuvant-risk-groups", "text": ["Ginecológicos", "Cáncer de endometrio", "Cirugía", "Estadificación por grupos de riesgo para la adyuvancia", "Bajo riesgo", "Observación", "Riesgo intermedio", "Braquiterapia", "Riesgo intermedio alto", "Radioterapia pélvica adyuvante", "Riesgo alto", "Quimioterapia y radioterapia pélvica adyuvante +/- braquiterapia"] }],
+      "images": [{ "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-07-endometrio.png", "description": "Algoritmo de adyuvancia del cáncer de endometrio según grupos de riesgo." }],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 1
+    },
+    {
+      "order": 14,
+      "title": "Pélvicos - Próstata",
+      "videoUrl": "https://www.youtube.com/embed/elxqE82Ln_g",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-08-prostata.png" },
+      "visibleSlides": [{ "slide": 1, "type": "prostate-cancer-prognostic-risk-groups", "text": ["Pélvicos", "Cáncer de próstata", "Clasificación por grupos de riesgo pronósticos", "Bajo riesgo", "Vigilancia activa", "o", "Cirugía (Prostatectomía radical + linfadenectomía)", "o", "Radioterapia (Braquiterapia, Radiocirugía, RT externa)", "Riesgo intermedio", "(+) 6 meses de bloqueo hormonal", "Cirugía (Prostatectomía radical + linfadenectomía)", "o", "Radioterapia (Braquiterapia, Radiocirugía, RT externa)", "Riesgo alto", "(+) 2 años de bloqueo hormonal", "Cirugía (Prostatectomía radical + linfadenectomía)", "o", "Radioterapia (Braquiterapia, Radiocirugía, RT externa)"] }],
+      "images": [{ "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-08-prostata.png", "description": "Algoritmo terapéutico del cáncer de próstata por grupos de riesgo pronóstico." }],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 1
+    },
+    {
+      "order": 15,
+      "title": "Sarcomas",
+      "videoUrl": "https://www.youtube.com/embed/Ul3xISn2EoA",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-09-01-retroperitoneales.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "retroperitoneal-sarcoma-treatment", "text": ["Considerar RT neoadyuvante en histologías de alto riesgo de recaída locorregional*", "Cirugía", "Primera recaída locorregional ****", "Observación", "RT ‘neoadyuvante’ si no la ha recibido previamente", "RT neoadyuvante", "Cirugía", "QMT neoadyuvante en histologías quimiosensibles de alto riesgo de recaída a distancia **", "* Liposarcoma bien diferenciado", "** Liposarcoma desdiferenciado de grados 1 y 2", "** Leiomiosarcoma", "** Liposarcoma desdiferenciado de grados 2 y 3", "** Sarcoma sinovial", "** Tumor maligno de la vaina neural periférica", "*** Definir resecabilidad (R0-R1)", "Focalidad de la recaída", "Estado funcional (ECOG)", "Tiempo de 1ª recaída", "Diferenciación de la recaída", "Adaptado de: https://www.revistacancercol.org/index.php/cancer/article/download/372/969/13474"] },
+        { "slide": 2, "type": "nonmetastatic-soft-tissue-sarcoma-grade-1", "text": ["≤ 5 cm o sin factores de riesgo", "> 5 cm o con factores de riesgo", "R0 resecable", "Cirugía", "RT neoadyuvante", "Resección R1", "Considerar RT si no la recibió previamente", "Considerar RIO si recibió RT preoperatoria y es R1 planeado", "En caso de haber recibido RT preoperatoria", "Resección R0", "Si es > 5 cm, la RT es opcional si no se realizó preoperatoriamente", "Seguimiento", "Adaptado de: https://www.revistacancercol.org/index.php/cancer/article/download/971/970/13475"] },
+        { "slide": 3, "type": "nonmetastatic-soft-tissue-sarcoma-sarculator", "text": ["Evaluación del riesgo por Sarculator", "Riesgo alto (Pr-OS 10Y < 60%)", "RT +/- QMT opcional", "Riesgo bajo/intermedio (Pr-OS 10Y > 60%)", "RT", "Cirugía", "Resección R1", "Considerar RT si no la recibió previamente", "Considerar RIO si recibió RT preoperatoria y es R1 planeado", "Riesgo alto (Pr-OS 10Y < 60%)", "Considerar QMT si no la recibió preoperatoriamente", "Resección R0", "RT si no se administró preoperatoriamente", "Seguimiento", "Adaptado de: https://www.revistacancercol.org/index.php/cancer/article/download/971/970/13475"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-09-01-retroperitoneales.png", "description": "Algoritmo de sarcomas retroperitoneales, recaída locorregional e histologías de alto riesgo." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-09-02-tejidos-blandos-grado1.png", "description": "Algoritmo de sarcoma de tejidos blandos grado 1 según tamaño, factores de riesgo y margen." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-07-09-03-sarculator.png", "description": "Algoritmo de riesgo Sarculator, cirugía, márgenes R0/R1 y tratamientos complementarios." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:00:01-00:00:39", "slide": 1, "fragment": "Las cajas y encabezados de la parte superior del primer diagrama quedan fuera del encuadre visible del video; no se completaron por inferencia." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    },
+    {
+      "order": 16,
+      "title": "Urgencias oncológicas",
+      "videoUrl": "https://www.youtube.com/embed/QlSpFUPWlPs",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-08-01-portada.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "cover", "text": ["Urgencias oncológicas", "08", "EMERGENCY ROOM", "Oncóloga Radioterápica"] },
+        { "slide": 2, "type": "definition", "text": ["En el manejo del cáncer, existen situaciones críticas que demandan una intervención inmediata para preservar la vida o la función neurológica del paciente: las conocemos como urgencias oncológicas"] },
+        { "slide": 3, "type": "spinal-cord-compression", "text": ["Compresión medular", "RMN de columna total para el diagnóstico", "Tto inicial: Corticosteroides (Dexametasona)", "¿Candidato a cirugía?", "Sí", "Cirugía de descompresión", "RT posoperatoria", "No", "RT urgente"] },
+        { "slide": 4, "type": "complicated-bone-metastases", "text": ["Metástasis óseas", "Pacientes con metástasis óseas complicadas:", "Fractura patológica", "De compresión medular", "Dolor", "¿Paciente con riesgo de fractura?", "Sí", "Cx de fijación profiláctica", "RT de consolidación", "No", "RT paliativa"] },
+        { "slide": 5, "type": "superior-vena-cava-syndrome", "text": ["Síndrome de vena cava superior", "Compromiso severo", "Obstrucción de vía aérea", "Compromiso neurológico", "Inestabilidad hemodinámica", "Stent", "Estable hemodinámicamente", "Biopsia", "Estudios", "Tratamiento dirigido", "QT", "RT"] },
+        { "slide": 6, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-08-01-portada.png", "description": "Portada y definición visual de urgencias oncológicas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-08-02-compresion-medular.png", "description": "Algoritmo de diagnóstico y tratamiento de compresión medular." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-08-03-metastasis-oseas.png", "description": "Algoritmo para metástasis óseas complicadas y riesgo de fractura." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo4/M4-08-04-vena-cava-superior.png", "description": "Algoritmo del síndrome de vena cava superior según estabilidad clínica." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 6
+    }
+  ]
+}

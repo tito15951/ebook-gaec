@@ -1,0 +1,228 @@
+{
+  "moduleId": 3,
+  "moduleTitle": "Protección y Seguridad Radiológica",
+  "sourceType": "youtube-visible-slide-text",
+  "extractionPolicy": "Se registra íntegramente el texto visible de todas las diapositivas y rótulos de los videos; no se transcribe el audio ni se extraen imágenes.",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Generalidades",
+      "videoUrl": "https://www.youtube.com/embed/Y6BozsjSak0",
+      "duration": "00:04:52",
+      "persistentFrame": [
+        "E-book | Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica",
+        "Generalidades | Capítulo 3"
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-01-01-espectro-radiacion.png", "description": "Diagrama del espectro que separa radiación no ionizante e ionizante y relaciona longitud de onda, frecuencia y energía." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-01-02-exposicion-externa-interna.png", "description": "Comparación visual de exposición externa e interna." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-01-03-magnitudes-dosimetricas.png", "description": "Esquema de dosis absorbida, dosis equivalente y dosis efectiva." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-01-04-fuentes-y-dosis.png", "description": "Gráficos de fuentes naturales, exposiciones médicas y valores de dosis." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-01-05-efectos-radiacion.png", "description": "Gráficas comparativas de efectos determinísticos y estocásticos." }
+      ],
+      "visibleSlides": [
+        { "slide": 1, "type": "chapter-question", "text": ["¿Qué fundamentos sobre la radiación ionizante, sus efectos en la salud y las dosis recibidas, permiten aplicar de manera segura y responsable los principios y medidas de protección radiológica en el ámbito clínico hospitalario?", "Capítulo 3 | Protección y seguridad radiológica"] },
+        { "slide": 2, "type": "index", "text": ["Índice | Capítulo 3", "01 Generalidades", "02 Organismos internacionales", "03 Marco legal Colombiano", "04 Principios de protección radiológica", "05 Restricciones de dosis y niveles de radiación", "06 Protección frente a la radiación externa", "07 Protección frente a la radiación interna", "08 Materiales de radioprotección"] },
+        { "slide": 3, "type": "section-title", "text": ["Generalidades | Capítulo 3 | 01"] },
+        { "slide": 4, "type": "definition", "text": ["PROTECCIÓN RADIOLÓGICA", "La protección radiológica es el conjunto de medidas, normas técnicas y procedimientos diseñados para garantizar el uso seguro de las radiaciones ionizantes, protegiendo a las personas (trabajadores, pacientes y público) y al medio ambiente de los efectos nocivos de la radiación, sin limitar innecesariamente sus beneficios."] },
+        { "slide": 5, "type": "radiation-spectrum", "text": ["¿Qué es la radiación?", "La radiación es el transporte de energía en dos formas:", "Ondas (luz, microondas, rayos X y emisiones gamma)", "Partículas (partículas alfa o beta, neutrones y protones).", "No ionizante", "Ionizante", "longitud de onda más larga", "frecuencia más baja", "menor energía", "radiofrecuencia", "microondas", "infrarrojos", "visible", "ultravioleta", "rayos X", "radiación gamma", "longitud de onda más corta", "frecuencia más alta", "mayor energía"] },
+        { "slide": 6, "type": "radiation-types", "text": ["Tipos de radiación", "Radiación no ionizante", "Radiación de menor intensidad, cuya energía no es suficiente para arrancar electrones de los átomos o moléculas que componen la materia o los seres vivos.", "Radiación ionizante", "Tiene suficiente energía para liberar electrones de los átomos en el cuerpo humano, produciendo iones."] },
+        { "slide": 7, "type": "exposure-mode", "text": ["La exposición a la radiación puede describirse según el modo en que ocurrió.", "EXTERNA", "La exposición a la radiación externa ocurre cuando la fuente radiactiva está fuera del cuerpo y lo irradia desde el exterior.", "INTERNA", "La exposición a la radiación interna ocurre cuando se ingiere, se inhala, se absorbe o se inyecta un radionucleido."] },
+        { "slide": 8, "type": "units", "text": ["Magnitudes y unidades", "Para todos los tipos de radiación ionizante, el Gray (Gy) es la unidad del SI utilizada para medir la dosis absorbida. El Sievert (Sv) es la unidad del SI utilizada para evaluar las dosis equivalentes y la dosis efectiva.", "Las unidades utilizadas anteriormente eran el rad (para la dosis absorbida) y el rem (para la dosis equivalente y la dosis efectiva).", "1 Gy = 100 rad", "1 Sv = 100 rem", "Dosis absorbida", "Dosis equivalente", "Dosis efectiva"] },
+        { "slide": 9, "type": "dose-definitions", "text": ["Dosis absorbida", "Es la cantidad de energía que la radiación deposita en una masa o material. Puede aplicarse a cualquier sustancia o tejido y se expresa generalmente miligrays (mGy).", "Dosis equivalente", "Es la dosis absorbida ajustada según el tipo de radiación para reflejar mejor el daño biológico que puede causar en un órgano o tejido. Se expresa en milisieverts (mSv).", "Dosis efectiva", "Es la suma de las dosis equivalentes en todos los órganos del cuerpo, considerando la sensibilidad de cada uno a la radiación. Se utiliza para estimar el riesgo global para la salud y se expresa en milisieverts (mSv)."] },
+        { "slide": 10, "type": "source-types", "text": ["La radiación ionizante puede producirse a partir de fuentes naturales o artificiales.", "Natural", "Radiación que proviene del ambiente sin intervención humana, como la radiación cósmica, el radón del suelo y los radionúclidos presentes en la corteza terrestre y en el propio cuerpo humano.", "Artificial", "Radiación generada por actividades humanas, como los rayos X médicos, la medicina nuclear, la industria, la investigación y las instalaciones nucleares."] },
+        { "slide": 11, "type": "exposure-examples", "text": ["Exposición a la radiación ionizante", "¿A cuánta radiación ionizante procedente de diferentes fuentes podría estar expuesto?", "En el transporte aéreo, la exposición está vinculada a la duración del vuelo, la latitud y la altitud.", "Dosis efectiva media por vuelo de larga distancia (7-12 h): 0,05 mSv", "Dosis efectiva anual media de radiación cósmica a 2300 metros sobre el nivel del mar: 0,8 mSv", "Dosis efectiva anual media de radiación cósmica a nivel del mar: 0,4 mSv"] },
+        { "slide": 12, "type": "natural-background", "text": ["Radiación de fondo natural", "Exposición al radón y sus descendientes por inhalación: 1,2 mSv", "Exposición a la radiación cósmica natural: 0,4 mSv", "Exposición externa natural a través de fuentes terrestres: 0,5 mSv", "Exposición por ingestión: 0,3 mSv", "La dosis efectiva anual media mundial debida a la radiación de fondo natural es de 2,4 milisieverts (mSv). Sin embargo, la dosis efectiva varía considerablemente según lo que come y bebe una persona, y dónde viva y trabaje."] },
+        { "slide": 13, "type": "medical-exposure", "text": ["Exposiciones médicas", "Algunos procedimientos médicos dan lugar a dosis de radiación. La dosis efectiva anual media mundial debida a exposiciones médicas es de 0,65 milisieverts (mSv).", "Someterse a una radiografía de tórax: 0,07 mSv", "Someterse a una mamografía: 0,26 mSv", "Someterse a una TAC abdominal: 7,4 mSv"] },
+        { "slide": 14, "type": "exposure-classification", "text": ["Tipos de exposición", "Exposición a dosis altas", "(Exposición a una gran cantidad de radiación)", "Exposición a dosis bajas", "(Exposición a una pequeña cantidad de radiación)", "Exposición aguda", "(Exposición a radiación en una sola ocasión o en un corto período de tiempo)", "Exposición crónica", "(Exposición a radiación durante un largo período de tiempo)"] },
+        { "slide": 15, "type": "biological-effects", "text": ["Efectos determinísticos (reacciones tisulares) y efectos estocásticos", "Efectos determinísticos (reacciones tisulares)", "(Pérdida de cabello, cataratas, lesiones en la piel, etc.)", "Incidencia de efectos", "Sin efectos", "Dosis umbral", "Dosis", "A > dosis > severidad", "Efectos estocásticos", "(Cáncer, leucemia, efectos hereditarios, etc.)", "Suponiendo que los efectos aparecieran dependiendo de los niveles de dosis", "Incidencia espontánea", "Suponiendo que no hay dosis umbral", "A > dosis > probabilidad"] }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:01:20", "slide": 5, "fragment": "Exponentes numéricos diminutos junto a los valores típicos de longitud de onda y frecuencia del diagrama del espectro." },
+        { "approximateTime": "00:02:40", "slide": 9, "fragment": "URL de referencia en el borde inferior de la diapositiva; el tamaño no permite confirmar cada carácter." },
+        { "approximateTime": "00:04:34", "slide": 15, "fragment": "Nombres completos de los autores de la referencia bibliográfica inferior; se distingue el título 'Radiation Biology for Medical Physicists' y el año 2017, pero no todos los caracteres de autoría." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 15
+    },
+    {
+      "order": 2,
+      "title": "Organismos internacionales",
+      "videoUrl": "https://www.youtube.com/embed/euNOvdgtYTE",
+      "duration": "00:02:37",
+      "persistentFrame": ["E-book | Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Organismos Internacionales que apoyan el Sistema de Protección Radiológica | Capítulo 3"],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-02-01-mapa-organismos.png", "description": "Diagrama de ILO, ICRU, IAEA, UNSCEAR y WHO alrededor de ICRP." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-02-02-publicaciones-icrp-icru.png", "description": "Portadas y publicaciones visibles de ICRP e ICRU." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-02-03-estandares-iaea.png", "description": "Guías y estándares de seguridad radiológica del IAEA." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-02-04-oms-unscear-oit.png", "description": "Panel conjunto de WHO, UNSCEAR e ILO con sus documentos y funciones." }
+      ],
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Organismos Internacionales", "Capítulo 3", "02"] },
+        { "slide": 2, "type": "organization-map", "text": ["Organismos Internacionales que apoyan el Sistema de Protección Radiológica", "ILO | International Labour Organization", "ICRU | International Commission on Radiation Units and Measurements", "IAEA | International Atomic Energy Agency", "ICRP | International Commission on Radiological Protection", "UNSCEAR", "World Health Organization"] },
+        { "slide": 3, "type": "ICRP", "text": ["ICRP | International Commission on Radiological Protection", "¿Qué es?", "Organización científica independiente (fundada en 1928) que formula las recomendaciones internacionales en protección radiológica.", "Rol en protección radiológica:", "Define los principios: Justificación, Optimización y Limitación", "Establece límites de dosis", "Define factores de ponderación", "Desarrolla el sistema de protección radiológica", "Es la base conceptual de toda la normativa internacional.", "Annals of the ICRP", "1990 Recommendations of the International Commission on Radiological Protection", "ICRP Publication 103", "The 2007 Recommendations of the International Commission on Radiological Protection"] },
+        { "slide": 4, "type": "ICRU", "text": ["ICRU | International Commission on Radiation Units and Measurements | Established in 1925", "¿Qué es?", "Organización científica (fundada en 1925) que define magnitudes y unidades de radiación.", "Rol en protección radiológica", "Define dosis absorbida (Gy)", "Define dosis equivalente y efectiva (Sv)", "Establece métodos de medición", "Publica estándares de dosimetría", "ICRP recomienda límites usando las magnitudes definidas por ICRU.", "ICRU Report 33 | Radiation Quantities and Units", "ICRU Report 51 | Quantities and Units in Radiation Protection Dosimetry", "Journal of the ICRU", "ICRU Report 95 | Operational Quantities for External Radiation Exposure"] },
+        { "slide": 5, "type": "IAEA", "text": ["IAEA | International Atomic Energy Agency", "¿Qué es?", "Organismo internacional de la ONU que promueve el uso seguro y pacífico de la energía nuclear.", "Rol en protección radiológica", "Convierte recomendaciones ICRP en estándares regulatorios", "Apoya a los países en implementación normativa", "Desarrolla guías técnicas", "IAEA Radiation Protection and Safety Guidance at a glance", "IAEA Safety Standards for protecting people and the environment", "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards", "General Safety Requirements Part 3 No. GSR Part 3"] },
+        { "slide": 6, "type": "WHO", "text": ["World Health Organization", "¿Qué es?", "Agencia de Naciones Unidas para la salud pública internacional.", "Rol en protección radiológica", "Protección radiológica en medicina", "Seguridad del paciente", "Programas globales de radiología segura", "Documentos clave", "WHO Global Initiative on Radiation Safety in Healthcare Settings", "WHO Manual on Radiation Protection in Hospitals", "WHO Basic Radiation Safety Standards (con IAEA)", "Enfocada en protección del paciente y salud pública."] },
+        { "slide": 7, "type": "WHO-UNSCEAR", "text": ["UNSCEAR", "¿Qué es?", "Comité científico de Naciones Unidas que evalúa los efectos biológicos de la radiación.", "Rol en protección radiológica", "Analiza evidencia epidemiológica", "Evalúa riesgo de cáncer inducido por radiación", "Estudia efectos deterministas y estocásticos", "Documentos clave", "UNSCEAR 2000 Report", "UNSCEAR 2008 Report", "UNSCEAR 2013 Report (Fukushima)", "UNSCEAR 2020/2022 Updates", "Proporciona la base científica que usa la ICRP."] },
+        { "slide": 8, "type": "WHO-UNSCEAR-ILO", "text": ["ILO | International Labour Organization", "¿Qué es?", "Agencia de la ONU especializada en seguridad y salud en el trabajo.", "Rol en protección radiológica", "Protección ocupacional de trabajadores expuestos", "Normas de seguridad laboral", "Convenios internacionales", "Documentos clave", "Convenio C115 – Protección contra las Radiaciones (1960)", "Recomendaciones conjuntas IAEA-ILO", "Occupational Radiation Protection Guides", "Enfocada en trabajadores ocupacionalmente expuestos."] },
+        { "slide": 9, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 9
+    },
+    {
+      "order": 3,
+      "title": "Marco legal Colombiano",
+      "videoUrl": "https://www.youtube.com/embed/mPXp9RxEAU4",
+      "duration": "00:03:21",
+      "persistentFrame": ["E-book | Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Marco Legal Colombiano | Capítulo 3"],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-03-01-competencias-normativas.png", "description": "Diagrama de competencias de MinMinas, MinSalud, Servicio Geológico Colombiano, autoridades de salud e INVIMA." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-03-02-lineas-tiempo-resoluciones.png", "description": "Dos líneas de tiempo con resoluciones de MinMinas y MinSalud." }
+      ],
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Marco Legal Colombiano", "Capítulo 3", "03"] },
+        { "slide": 2, "type": "competence-map", "text": ["NORMATIVA", "MinMinas | Ministerio de Minas y Energía", "Radiación ionizante proveniente de fuentes radioactivas (naturales o artificiales).", "MinSalud | Ministerio de Salud y Protección Social", "Radiación ionizante proveniente de equipos emisores", "Vigilancia de medicamentos", "Habilitación de servicios de salud", "Verificar el cumplimiento", "SERVICIO GEOLÓGICO COLOMBIANO", "Salud", "invima | Instituto Nacional de Vigilancia de Medicamentos y Alimentos"] },
+        { "slide": 3, "type": "minminas-timeline", "text": ["2002 | Resolución 18-1434 de 2002 | Establece el marco técnico general para el uso seguro de materiales radiactivos en Colombia.", "2005 | Resolución 18-1682 de 2005 | Adopta el Reglamento para el Transporte Seguro de Materiales Radiactivos.", "2008 | Resolución 18-0052 de 2008 | Adopta el sistema de categorización de fuentes radiactivas.", "2010 | Resolución 180005 de 2010 | Adopta el Reglamento para la gestión de desechos radiactivos.", "2014 | Resolución 90874 de 2014 | Establece los requisitos técnicos, administrativos y de seguridad para la solicitud, expedición de autorizaciones (licencias) e inspección de instalaciones que emplean fuentes radiactivas selladas o no selladas", "2016 | Resolución 41226 de 2016 | Establece requisitos y procedimientos para la expedición de autorizaciones para el empleo de fuentes radiactivas.", "2025 | Resolución 40377 de 2025 | Regula la prestación del servicio de dosimetría personal para trabajadores expuestos a radiaciones ionizantes en el país"] },
+        { "slide": 4, "type": "minsalud-timeline", "text": ["1990 | Resolución 9031 de 1990 | establece las normas, procedimientos y requisitos para la operación de equipos de rayos X y fuentes de radiaciones ionizantes.", "2018 | Resolución 482 de 2018 | Reglamenta el uso de equipos generadores de radiación ionizante.", "2019 | Resolución 3100 de 2019 | Define condiciones de habilitación de servicios de salud.", "2025 | Resolución 1811 de 2025 | Actualiza el marco normativo sobre equipos generadores de radiación ionizante."] },
+        { "slide": 5, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 5
+    },
+    {
+      "order": 4,
+      "title": "Principios de protección radiológica",
+      "videoUrl": "https://www.youtube.com/embed/YFbx6BaIREo",
+      "duration": "00:01:40",
+      "persistentFrame": ["E-book | Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Principios de protección radiológica | Capítulo 3"],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-04-01-tres-principios.png", "description": "Composición de justificación, optimización y limitación." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-04-02-alara.png", "description": "Acrónimo ALARA y su aplicación a la optimización." }
+      ],
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Principios de protección radiológica", "Capítulo 3", "04"] },
+        { "slide": 2, "type": "overview", "text": ["La Protección Radiológica se fundamenta en tres principios establecidos por la Comisión Internacional de Protección Radiológica (ICRP):", "JUSTIFICACIÓN", "OPTIMIZACIÓN", "LIMITACIÓN", "Relacionados con la fuente y se aplican en todas las situaciones de exposición", "Relacionado con los individuos y se aplica a situaciones de exposición planificada"] },
+        { "slide": 3, "type": "justification", "text": ["Principio de justificación", "Cualquier decisión que altere la situación de exposición a radiación debería producir más beneficio que daño", "Esto significa que toda decisión en virtud de la cual se introduzca una nueva fuente de radiación, se reduzca una exposición existente, o se reduzca el riesgo potencial de exposición, debería producir suficiente beneficio individual o social como para compensar el detrimento que causa dicha decisión."] },
+        { "slide": 4, "type": "optimization", "text": ["Principio de optimización de la protección", "La probabilidad de recibir exposiciones, el número de personas expuestas, y la magnitud de las dosis individuales deberían mantenerse tan bajas como sea razonablemente alcanzable, teniendo en cuenta factores económicos y sociales.", "Esto significa que el nivel de protección debería ser el mejor, en las circunstancias prevalecientes, maximizando el margen de beneficio en relación al daño."] },
+        { "slide": 5, "type": "ALARA", "text": ["¿Qué es ALARA?", "As Low As Reasonably Achievable", "(Tan bajo como razonablemente sea posible)", "ALARA es la puesta en práctica del principio de optimización de la protección con respecto a la protección radiológica. Es decir, hacer todo cuanto sea razonable para mantener las exposiciones a la radiación ionizante al nivel más bajo posible con respecto a los límites de dosis."] },
+        { "slide": 6, "type": "dose-limits", "text": ["Principio de aplicación de límites de dosis", "En situaciones de exposición planificada para fuentes reguladas, que no consistan en exposiciones médicas de pacientes, la dosis total de cualquier individuo no debería exceder los límites pertinentes recomendados por la Comisión.", "Los límites de dosis reglamentarios son decididos por la autoridad reguladora teniendo en cuenta las recomendaciones internacionales."] },
+        { "slide": 7, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 7
+    },
+    {
+      "order": 5,
+      "title": "Restricciones de dosis y niveles de radiación",
+      "videoUrl": "https://www.youtube.com/embed/80ep8QlN80k",
+      "duration": "00:02:01",
+      "persistentFrame": ["E-book | Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Restricciones de dosis y niveles de radiación | Capítulo 3"],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-05-01-limites-restricciones-referencias.png", "description": "Esquema que contrasta límites de dosis con restricciones y niveles de referencia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-05-02-tablas-icrp.png", "description": "Tablas ICRP de situaciones de exposición y límites ocupacionales/públicos." }
+      ],
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Restricciones de dosis y niveles de radiación", "Capítulo 3", "05"] },
+        { "slide": 2, "type": "comparison", "text": ["Límites de dosis", "Restricciones y niveles de referencia", "Proteger al trabajador de la exposición ocupacional y a la Persona representativa de la exposición al público", "Límites de dosis contrastados con restricciones de dosis y niveles de referencia para proteger a trabajadores y miembros del público.", "De todas las fuentes reguladas en situaciones de exposición planificada", "De una fuente en todas las situaciones de exposición", "Tomado de Publicación 103 de ICRP"] },
+        { "slide": 3, "type": "progressive-table-title", "text": ["Restricciones de dosis y niveles de referencia usados en el sistema de protección de la Comisión.", "Tomado de Publicación 103 de ICRP"] },
+        { "slide": 4, "type": "exposure-table", "text": ["Tipo de situación | Exposición Ocupacional | Exposición del público | Exposición médica", "Exposición planificada | Límites de dosis; Restricción de dosis | Límites de dosis; Restricción de dosis | Niveles de referencia en diagnóstico; Restricción de dosis", "Exposición de emergencia | Niveles de referencia | Niveles de referencia | N.A.", "Exposición existente | N.A. | Niveles de referencia | N.A.", "Las operaciones de recuperación a largo plazo deberían ser tratadas como parte de la exposición ocupacional planificada", "No aplicable", "Tomado de Publicación 103 de ICRP"] },
+        { "slide": 5, "type": "recommended-limits", "text": ["Límites de dosis recomendados en situaciones de exposición planificadas", "Tipo de límite | Ocupacional | Público", "Dosis efectiva | 20 mSv por año promediada en periodos definidos de 5 años | 1 mSv en un año", "Dosis equivalente anual en:", "Cristalino | 150 mSv → 20 mSv | 15 mSv", "Piel | 500 mSv | 50 mSv", "Manos y pies | 500 mSv | ---", "promedio en 5 años (máximo 50 mSv en un solo año). Modificado por ICRP 147.", "La limitación de dosis efectiva proporciona una protección suficiente para la piel frente a efectos estocásticos.", "Promediado en un área de 1 cm² de piel, independientemente del área expuesta.", "Con la condición adicional de que la dosis efectiva no debe exceder los 50 mSv en ninguno de los años individuales. En el caso de la exposición ocupacional de mujeres embarazadas se aplican restricciones adicionales.", "En circunstancias especiales, se puede permitir un nivel superior de dosis efectiva en un único año, a condición de que la media durante 5 años no exceda 1 mSv por año.", "Tomado de Publicación 103 de ICRP"] },
+        { "slide": 6, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "illegibleText": [{ "approximateTime": "00:01:05", "slide": 4, "fragment": "Parte final de las notas c, d y e de la tabla de situaciones de exposición; el tamaño impide confirmar cada palabra." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 6
+    },
+    {
+      "order": 6,
+      "title": "Protección frente a la radiación externa",
+      "videoUrl": "https://www.youtube.com/embed/9-VGo9Y0LQw",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-06-radiacion-externa.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Protección frente a la radiación externa", "Capítulo 3", "06"] },
+        { "slide": 2, "type": "overview", "text": ["Protección frente a la radiación externa | Capítulo 3", "Exposición a la radiación externa", "El riesgo de exposición externa depende del tipo de radiación a la que esté expuesta una persona.", "Radiación alfa", "Radiación beta", "Radiación gamma, rayos X y neutrones", "Alpha Rays", "Beta Rays", "Gamma Rays / X-Rays", "Neutron Rays", "Paper Stops α Rays", "Thin Aluminum Stops β Rays", "Thick Lead Stops γ, X Rays", "Water or Concrete Stops neutron rays"] },
+        { "slide": 3, "type": "alpha-interaction", "text": ["Partículas alfa", "Las partículas alfa se emiten desde el núcleo de un átomo inestable. Una partícula alfa (α) tiene una gran masa que consta de dos protones y dos neutrones.", "Partículas alfa", "¿Cuál es el blindaje para las partículas alfa?", "Efectos de la exposición a partículas alfa", "Núcleo atómico radiactivo", "Radiación", "Partícula alfa (α)", "Nuevo núcleo", "Neutrón", "Protón", "²³⁸₉₂U", "⁴₂He", "²³⁴₉₀Th", "Las partículas alfa son núcleos de helio. Tienen una carga eléctrica de +2 y poco alcance en el aire, de 2 a 5 cm."] },
+        { "slide": 4, "type": "alpha-shielding", "text": ["Las partículas alfa se bloquean fácilmente y no pueden traspasar una hoja de papel o la capa externa de la piel."] },
+        { "slide": 5, "type": "alpha-effects", "text": ["Constituyen un peligro si se inhalan o ingieren. Este punto se tratará más adelante."] },
+        { "slide": 6, "type": "beta-interaction", "text": ["Partículas beta", "Las partículas beta (β) se emiten desde el núcleo de un átomo inestable.", "β- y β+", "β-: un neutrón del núcleo se transforma en un protón, emitiendo un electrón y un antineutrino.", "β+: un protón del núcleo se transforma en un neutrón, emitiendo un positrón y un neutrino", "¿Cuál es el blindaje para las partículas beta?", "Efectos de la exposición a partículas beta"] },
+        { "slide": 7, "type": "beta-shielding", "text": ["Ropa gruesa", "Plástico", "Aluminio", "Vidrio", "Las partículas beta (β) pueden traspasar la piel. Las partículas beta pueden bloquearse mediante ropa gruesa, aluminio, plástico o vidrio."] },
+        { "slide": 8, "type": "beta-effects", "text": ["Ojos", "Intestinos", "Burns", "Las partículas beta pueden representar un peligro de exposición considerable para la piel y los ojos. Si se ingiere o inhala, una emisión beta puede constituir un peligro de exposición interna."] },
+        { "slide": 9, "type": "gamma-interaction", "text": ["Radiación gamma", "La radiación gamma (γ) es un fotón de alta energía emitido desde el interior de un núcleo inestable a raíz de la emisión de una partícula alfa o beta.", "Radiación gamma", "¿Cuál es el blindaje para la radiación gamma?", "Efectos de la exposición a la radiación gamma", "Puede transmitir dosis significativas a los órganos internos como resultado de la exposición a fuentes externas al cuerpo humano."] },
+        { "slide": 10, "type": "gamma-shielding", "text": ["La radiación gamma es muy penetrante y requiere materiales densos para atenuarla.", "El blindaje se logra con plomo, hormigón grueso o acero, entre otros además de aumentar la distancia y reducir el tiempo de exposición."] },
+        { "slide": 11, "type": "gamma-effects", "text": ["La exposición a la radiación gamma puede dañar tejidos y órganos internos debido a su alta penetración.", "Dosis elevadas pueden causar síndrome de irradiación aguda y aumentar el riesgo de cáncer a largo plazo."] },
+        { "slide": 12, "type": "x-rays", "text": ["Los rayos X son fotones de alta energía pertenecientes al espectro electromagnético, producidos por interacciones electrón-materia fuera del núcleo atómico.", "Al igual que la radiación gamma, los rayos X:", "no tienen masa ni carga,", "pueden desplazarse cientos de metros por el aire,", "pueden penetrar la materia con facilidad y", "pueden, a falta de blindaje con materiales densos, transmitir dosis significativas a los órganos internos."] },
+        { "slide": 13, "type": "neutron-scattering", "text": ["Neutrones", "La radiación neutrónica es causada por neutrones emitidos por núcleos inestables, por ejemplo, durante la fisión atómica.", "Interacción de los neutrones", "¿Cuál es el blindaje para la radiación neutrónica?", "Efectos de la exposición a la radiación neutrónica", "Dispersión neutrónica", "Los neutrones no tienen carga y no interactúan con los electrones orbitales de carga negativa. Los neutrones pueden ser desviados o dispersados por un núcleo atómico (deuterio, en la figura), a raíz de lo cual pierden energía. Esta es la base de la moderación (ralentización) neutrónica en los reactores nucleares."] },
+        { "slide": 14, "type": "nuclear-fission", "text": ["Fisión nuclear", "Núcleo inestable", "Fission products", "Fisiones de fisión", "Si un neutrón es absorbido por un núcleo, el núcleo normalmente se vuelve inestable y puede dividirse en dos productos de fisión."] },
+        { "slide": 15, "type": "neutron-shielding", "text": ["Como se ha visto anteriormente, cuando el neutrón se dispersa fuera del núcleo, pierde energía y finalmente se detiene. Los elementos ligeros como el hidrógeno presente en el agua o los plásticos resultan eficaces para ralentizar y bloquear los neutrones."] },
+        { "slide": 16, "type": "neutron-absorption", "text": ["B", "Li", "También pueden utilizarse materiales que contienen elementos que son buenos absorbentes de neutrones, como el boro."] },
+        { "slide": 17, "type": "neutron-effects", "text": ["La radiación neutrónica puede recorrer grandes distancias por el aire y puede penetrar fácilmente el cuerpo humano. Por lo tanto, los neutrones pueden transmitir dosis significativas a los órganos internos y constituyen un peligro de radiación externa."] },
+        { "slide": 18, "type": "proton-interaction", "text": ["Protones", "Los protones son partículas subatómicas con carga positiva y masa similar a la de los neutrones.", "Interacción de los protones", "¿Cuál es el blindaje para la radiación de protones?", "Efectos de la exposición a la radiación de protones", "Haz de protones", "Pico de Bragg", "Los protones pierden energía hasta que se detienen", "Tejido sano", "Tumor", "Profundidad de penetración en el tejido", "A medida que penetran en la materia, pierden energía de forma gradual hasta detenerse, depositando la mayor parte de su energía al final de su trayectoria (pico de Bragg). Esta propiedad se aprovecha, por ejemplo, en la terapia con protones."] },
+        { "slide": 19, "type": "proton-shielding", "text": ["El blindaje para instalaciones de terapia con protones es más complejo que el de radioterapia con fotones, porque además de los protones se generan radiaciones secundarias, principalmente neutrones, que son muy penetrantes. Por ello se utilizan materiales de alta densidad y materiales ricos en hidrógeno."] },
+        { "slide": 20, "type": "proton-effects", "text": ["La radiación de protones puede causar daño en la piel y en los tejidos internos si la energía es suficiente para penetrar el cuerpo. La exposición puede producir ionización localizada y daño biológico en las células. En aplicaciones médicas controladas, este efecto se utiliza para destruir células tumorales con alta precisión."] },
+        { "slide": 21, "type": "controlled-area-designation", "text": ["Designación de zonas controladas", "En las instalaciones con programas estándar de protección radiológica, todos los lugares de trabajo donde existe riesgo de exposición externa se denominan ‘zonas controladas’ y el acceso a esas zonas está restringido a los trabajadores ocupacionalmente expuestos que realizan sus tareas en esa zona y a inspectores u otras personas que realizan visitas rápidas.", "La entrada a las zonas controladas se identifica con el símbolo ISO de radiación e incluirá información adicional. Las zonas con altas tasas de dosis externas dentro de la zona controlada deben identificarse mediante la correspondiente señalización, posiblemente junto con un letrero que diga ‘no se detenga’.", "ATENCIÓN", "Zona controlada", "CUIDADO RADIACIÓN IONIZANTE", "PROHIBIDO EL INGRESO CUANDO LA PUERTA SE ENCUENTRE CERRADA"] },
+        { "slide": 22, "type": "controlled-area", "text": ["Distribución de zonas", "Zona controlada", "Una zona controlada es un área donde se requieren procedimientos de control con el objetivo de restringir la exposición a la radiación."] },
+        { "slide": 23, "type": "supervised-area", "text": ["Distribución de zonas", "Zona supervisada", "Toda zona no definida como zona controlada pero en la que se mantienen bajo vigilancia las condiciones de exposición ocupacional, aunque normalmente no sean necesarias medidas protectoras ni disposiciones de seguridad concretas."] },
+        { "slide": 24, "type": "alara-controls", "text": ["TIEMPO", "Mínimo tiempo = Menor dosis", "Si es necesario que se exponga a una fuente de radiación, minimice el tiempo de exposición para reducir la dosis.", "DISTANCIA", "400 μSv/h", "1 m", "100 μSv/h", "2 m", "Mayor distancia = Menor dosis", "Aumentar la distancia con respecto a la fuente puede repercutir considerablemente en la dosis recibida debido a la ley de la inversa del cuadrado.", "BLINDAJE", "Beta Aluminio o Plástico", "Gamma Plomo", "Neutrones Plástico, Agua u Hormigón", "El uso de materiales de blindaje es una forma eficiente de reducir las exposiciones a la radiación."] },
+        { "slide": 25, "type": "dose-monitoring", "text": ["Medición de dosis de radiación y tasas de dosis", "Si trabaja regularmente en una zona (controlada) de radiación, las dosis recibidas por el trabajador ocupacionalmente expuesto (TOE) deberán medirse y registrarse mediante una monitorización individual.", "También puede ser necesario medir la tasa de dosis durante el trabajo para garantizar la optimización de las dosis y que no se sobrepasen los límites pertinentes. Esta medición de la tasa de dosis se denomina monitorización del lugar de trabajo.", "ZONA CONTROLADA RADIACIÓN"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-06-01-tipos-radiacion-blindajes.png", "description": "Diagrama comparativo de penetración y blindaje de radiación alfa, beta, gamma/rayos X y neutrones." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-06-02-interacciones-particulas.png", "description": "Diagramas de interacciones de partículas alfa, beta, gamma, rayos X, neutrones y protones." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-06-03-zonas-radiologicas.png", "description": "Señalización y ejemplos de zona controlada y zona supervisada." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-06-04-tiempo-distancia-blindaje.png", "description": "Infografía de tiempo, distancia y blindaje conforme al principio ALARA." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-06-05-monitorizacion-dosis.png", "description": "Trabajador ocupacionalmente expuesto con medidor y señal de zona controlada." }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:00:28", "slide": 2, "fragment": "URL de la fuente impresa al pie del diagrama; el tamaño impide confirmar todos sus caracteres." },
+        { "approximateTime": "00:06:02", "slide": 21, "fragment": "Texto diminuto impreso en la franja inferior del aviso de zona controlada." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 25
+    },
+    {
+      "order": 7,
+      "title": "Protección frente a la radiación interna",
+      "videoUrl": "https://www.youtube.com/embed/9xO7WB1Lrjw",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-07-radiacion-interna.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Protección frente a la radiación interna", "Capítulo 3", "07"] },
+        { "slide": 2, "type": "internal-radiation", "text": ["Protección radiológica frente a la radiación interna", "La radiación interna ocurre cuando radionucleidos ingresan al organismo y emiten radiación dentro del cuerpo. Esto puede producir irradiación prolongada de órganos y tejidos.", "Las principales vías de incorporación son:", "Inhalación de partículas o gases radiactivos", "Ingestión de material contaminado", "Absorción a través de la piel", "Entrada por heridas o cortes", "Entrada por heridas o cortes", "La protección radiológica busca prevenir la incorporación de radionucleidos al organismo."] },
+        { "slide": 3, "type": "contamination-control", "text": ["Una medida fundamental es el control de la contaminación radiactiva en el lugar de trabajo", "Para ello se aplican medidas como:", "Trabajo en zonas controladas", "Uso de campanas de extracción", "Ventilación adecuada", "Monitoreo de contaminación superficial", "Monitoreo de aire", "Estas acciones ayudan a reducir la dispersión de radionucleidos y disminuir el riesgo de inhalación o ingestión."] },
+        { "slide": 4, "type": "ppe-and-hygiene", "text": ["Equipos de protección y normas de higiene", "El uso de equipos de protección personal (EPP) reduce el riesgo de contaminación interna.", "Ejemplos:", "Guantes", "Batas o ropa protectora", "Mascarillas o respiradores", "Protección ocular", "También se aplican normas de higiene radiológica, como:", "No comer, beber o fumar en [fragmento final ilegible]", "Lavado de manos después de manipular [fragmento final ilegible]", "Control de contaminación corporal"] },
+        { "slide": 5, "type": "internal-monitoring", "text": ["Monitorización interna", "Programas de monitorización interna ante riesgo de incorporación de radionucleidos", "Métodos utilizados:", "Análisis de orina o muestras biológicas", "Contadores de cuerpo entero", "Medición de órganos específicos", "Estos controles permiten estimar la dosis interna recibida y verificar que los trabajadores se mantengan dentro de los límites de protección radiológica."] },
+        { "slide": 6, "type": "outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-07-01-vias-incorporacion.png", "description": "Cuerpo humano con vías de incorporación de radionucleidos." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-07-02-control-epp-higiene.png", "description": "Control de contaminación en el lugar de trabajo, EPP y normas de higiene radiológica." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-07-03-monitorizacion-interna.png", "description": "Métodos de monitorización interna: muestras biológicas, contador de cuerpo entero y medición de órganos." }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:01:56", "slide": 4, "fragment": "Palabras finales de ‘No comer, beber o fumar en …’ por tamaño insuficiente." },
+        { "approximateTime": "00:01:56", "slide": 4, "fragment": "Palabras finales de ‘Lavado de manos después de manipular …’ por tamaño insuficiente." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 6
+    },
+    {
+      "order": 8,
+      "title": "Materiales de radioprotección",
+      "videoUrl": "https://www.youtube.com/embed/p43SdvxK1AM",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-08-materiales-radioproteccion.png" },
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Materiales de radioprotección", "Capítulo 3", "08"] },
+        { "slide": 2, "type": "equipment-collage", "text": ["Materiales de radioprotección", "Capítulo 3", "Plomos para gónadas", "Collarín plomado", "Guantes plomados", "Delantal de plomo", "Gafas plomadas"] },
+        { "slide": 3, "type": "apron-inspection", "text": ["Materiales de radioprotección", "Capítulo 3", "Los delantales deben revisarse periódicamente"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-08-01-materiales-radioproteccion.png", "description": "Collage de protectores personales, blindajes, barreras, contenedores y accesorios de manipulación." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo3/M3-08-02-revision-delantales.png", "description": "Ejemplos visuales y radiográficos de inspección periódica de delantales plomados." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    }
+  ]
+}

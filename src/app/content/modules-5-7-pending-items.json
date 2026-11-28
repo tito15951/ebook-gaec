@@ -1,0 +1,34 @@
+{
+  "scope": "Módulos 5, 6 y 7",
+  "imagesPolicy": "Las imágenes no se extrajeron de YouTube. Deben ser suministradas por el usuario.",
+  "requiredImages": [
+    "assets/images/Modulo5/M5-01-organizacion-ambiente.png",
+    "assets/images/Modulo5/M5-02-proteccion-seguridad.png",
+    "assets/images/Modulo5/M5-03-dosimetria-externa.png",
+    "assets/images/Modulo5/M5-04-equipos-imagenologia.png",
+    "assets/images/Modulo5/M5-05-braquiterapia.png",
+    "assets/images/Modulo5/M5-06-gestion-calidad.png",
+    "assets/images/Modulo5/M5-07-adquisicion-equipos.png",
+    "assets/images/Modulo5/M5-08-dilema-etico.png",
+    "assets/images/Modulo6/M6-01-organizacion-ambiente.png",
+    "assets/images/Modulo6/M6-02-proteccion-seguridad.png",
+    "assets/images/Modulo6/M6-03-radiofarmacia.png",
+    "assets/images/Modulo6/M6-04-equipos.png",
+    "assets/images/Modulo6/M6-05-terapia-metabolica.png",
+    "assets/images/Modulo6/M6-06-imagenes-diagnosticas.png",
+    "assets/images/Modulo6/M6-07-gestion-calidad.png",
+    "assets/images/Modulo6/M6-08-dilemas-eticos.png",
+    "assets/images/Modulo7/M7-01-organizacion-ambiente.png",
+    "assets/images/Modulo7/M7-02-rol-fisico-medico.png",
+    "assets/images/Modulo7/M7-03-equipos-imagenologia.png",
+    "assets/images/Modulo7/M7-04-dosimetria-diagnostica.png",
+    "assets/images/Modulo7/M7-05-optimizacion-imagen.png",
+    "assets/images/Modulo7/M7-06-calidad-acreditacion.png",
+    "assets/images/Modulo7/M7-07-dilema-etico.png"
+  ],
+  "textReviewNotes": [
+    "Los textos de diagramas muy pequeños se normalizaron a listas legibles sin copiar las referencias bibliográficas diminutas del pie de diapositiva.",
+    "En el módulo 5, la animación de componentes del Sistema de Gestión de Calidad muestra títulos de transición; el contenido útil se consolidó con los elementos visibles y los cuestionarios del mismo módulo.",
+    "En el módulo 7, las imágenes antiguas de Submodulo1.jpg a Submodulo7.jpg siguen referenciadas por compatibilidad, pero los bloques de lectura ya incluyen los nuevos espacios de imagen pendientes. Conviene retirarlas cuando se carguen los archivos definitivos."
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "moduleId": 6,
+  "moduleTitle": "Medicina nuclear",
+  "sourceType": "youtube-visible-slide-text",
+  "extractionPolicy": "Texto visible revisado durante los 8 videos; no se transcribe el audio ni se extraen imágenes.",
+  "reviewStatus": "visually-reviewed-full-playback-all-8-videos",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Organización y ambiente",
+      "videoUrl": "https://www.youtube.com/embed/wILsMh3LU2g",
+      "visibleSlides": [
+        { "slide": 1, "type": "opening-question", "text": ["¿Qué competencias, responsabilidades y conocimientos básicos requiere un Físico Médico Clínico para integrarse de manera segura y eficiente a un servicio de medicina nuclear?", "Capítulo 6 | Ámbito asistencial en Medicina Nuclear"] },
+        { "slide": 2, "type": "index", "text": ["01 Organización y ambiente", "02 Protección y seguridad radiológica en medicina nuclear", "03 Radiofarmacia", "04 Equipos", "05 Terapia metabólica", "06 Imágenes diagnósticas", "07 Gestión de la calidad", "08 Dilema ético"] },
+        { "slide": 3, "type": "section-title", "text": ["Organización y ambiente", "01"] },
+        { "slide": 4, "type": "clinical-environment", "text": ["El entorno clínico reúne a médicos nucleares, físicos médicos, tecnólogos, químicos farmacéuticos y personal de enfermería. Reconocer sus roles y aprender a comunicarse con ellos es clave para gestionar con éxito un flujo de trabajo coordinado y seguro.", "Medicina Nuclear opera bajo protocolos estrictos donde la gestión del tiempo y la seguridad radiológica son el eje central.", "El flujo de trabajo se enfoca en la administración, captación y adquisición. Al transformarse el paciente en una fuente radiactiva activa, el flujo de trabajo prioriza la optimización de los tiempos de ejecución mediante la aplicación estricta de protocolos de protección radiológica."] },
+        { "slide": 5, "type": "radiopharmaceutical", "text": ["La medicina nuclear utiliza radiofármacos (pequeñas dosis seguras de material radiactivo) que se administran al paciente con fines diagnósticos o terapéuticos.", "La aplicación puede ser intravenosa u oral.", "Compuesto Radiactivo (Isótopo): La \"linterna\" o el arma. Emite la radiación (ej. 99mTc, 18F).", "Conector: El eslabón químico.", "Molécula Portadora: El \"GPS\". Busca y se adhiere a células o tejidos metabólicamente específicos.", "https://www.iaea.org/es/newscenter/news/que-son-los-radiofarmacos"] },
+        { "slide": 6, "type": "nuclear-medicine-in-action", "text": ["Medicina Nuclear en acción", "Vaso sanguíneo", "Células cancerosas", "https://www.iaea.org/es/newscenter/news/que-son-los-radiofarmacos"] },
+        { "slide": 7, "type": "workflow", "text": ["2a. RECEPCIÓN Y PREPARACIÓN DEL PACIENTE", "Confirmar identidad, verificar condiciones (ayuno, medicación), explicar el procedimiento.", "2b. RADIOFARMACIA Y CONTROL DE CALIDAD", "Gestión de material radiactivo, marcaje del radiofármaco, verificación de calidad y seguridad.", "3. ADMINISTRACIÓN Y ESPERA", "Tecnólogo o enfermera administra el radiofármaco. Espera del tiempo de biodistribución.", "4. ADQUISICIÓN DE IMÁGENES", "El paciente es colocado en el equipo (SPECT/CT o PET/CT) para registrar la señal radiactiva.", "5. PROCESAMIENTO E INFORME", "Imágenes. El médico nuclear interpreta y redacta.", "FIN: ENTREGA DE RESULTADOS"] },
+        { "slide": 8, "type": "capabilities", "text": ["La medicina nuclear determina cómo el cuerpo está funcionando a nivel celular, con esta técnica se puede:", "Encontrar enfermedades en sus etapas tempranas.", "Aplicar un tratamiento a células específicas.", "Monitorear la respuesta a un tratamiento."] },
+        { "slide": 9, "type": "diagnostic-examples", "text": ["Gammagrafía ósea", "Estudios gastrointestinales", "Estudios de endocrinología", "Estudios cardiológicos", "Rehabilitación musculoesquelética"] },
+        { "slide": 10, "type": "clinical-training", "text": ["III El residente realiza la tarea supervisado durante sus labores rutinarias", "IV El residente es evaluado realizando la tarea bajo supervisión", "V El residente y el supervisor revisan la tarea. El residente realiza la tarea supervisado.", "VI El residente es evaluado realizando la tarea sin supervisión.", "VII El residente realiza la tarea sin supervisión como parte de sus labores clínicas.", "https://www.iaea.org/publications/8222/clinical-training-of-medical-physicists-specializing-in-radiation-oncology"] },
+        { "slide": 11, "type": "medical-physicist-role", "text": ["Clinical Training of Medical Physicists Specializing in Nuclear Medicine", "El Físico Médico Clínico en Medicina Nuclear, es necesario porque garantiza que los procedimientos diagnósticos y terapéuticos con fuentes radiactivas no selladas sean seguros, precisos y efectivos.", "Su papel es optimizar la calidad de imagen, verificar la dosimetría, asegurar el correcto funcionamiento de los equipos y proteger al paciente, al personal y al público. Además, identifica errores o artefactos en las imágenes y valida las técnicas utilizadas, por lo que es fundamental para obtener diagnósticos confiables y tratamientos seguros.", "IAEA, Clinical Training of Medical Physicists Specializing in Nuclear Medicine, TRAINING COURSE SERIES No. 50. Vienna, Austria: IAEA."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-01-portada-indice.png", "description": "Pregunta inicial, portada e índice del capítulo 6." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-02-organizacion-clinica.png", "description": "Organización del equipo y flujo clínico de medicina nuclear." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-03-radiofarmaco.png", "description": "Estructura del radiofármaco: isótopo, conector y molécula portadora." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-04-medicina-nuclear-accion.png", "description": "Radiofármaco en células cancerosas y adquisición en equipo." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-05-flujo-trabajo.png", "description": "Diagrama de recepción, radiofarmacia, administración, adquisición, procesamiento y resultados." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-06-aplicaciones.png", "description": "Capacidades y ejemplos diagnósticos de medicina nuclear." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-07-formacion-clinica.png", "description": "Niveles de formación y supervisión clínica." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-01-08-rol-fisico-medico.png", "description": "Rol del Físico Médico Clínico en medicina nuclear." }
+      ],
+      "illegibleText": [
+        { "approximateTime": "00:02:20-00:02:45", "slide": 7, "fragment": "La parte superior del diagrama de flujo, incluidos los pasos anteriores a 2a/2b, queda fuera del encuadre." },
+        { "approximateTime": "00:03:05-00:03:35", "slide": 10, "fragment": "Los niveles I y II y fragmentos inferiores de IV-VI quedan parcialmente fuera del encuadre; se transcribieron solo los niveles completamente legibles." }
+      ],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 11
+    },
+    {
+      "order": 2,
+      "title": "Protección y seguridad radiológica en medicina nuclear",
+      "videoUrl": "https://www.youtube.com/embed/7GnfGSX9NvU",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Protección y seguridad radiológica en medicina nuclear", "02"] },
+        { "slide": 2, "type": "contamination-monitoring-controlled-zone", "text": ["A diferencia de otros procedimientos, aquí el riesgo principal es la contaminación y la irradiación continua desde el paciente.", "Fuentes abiertas: Manejo seguro, uso de blindajes de jeringa, pinzas y distancia.", "Monitorización: Uso experto de monitores de contaminación (pies y manos, Geiger-Müller). Definición de niveles de actuación.", "La zona controlada incluye los equipos generadores de radiación ionizante como el CT.", "PET/CT y SPECT/CT: Manejo seguro, adecuación de la zona con el blindaje adecuado."] },
+        { "slide": 3, "type": "waste-emergencies", "text": ["Gestión de desechos radiactivos: Segregación por vida media T1/2. Cálculo de tiempos de almacenamiento hasta el decaimiento.", "Emergencias: Protocolos para el manejo de derrames radiactivos (kits de descontaminación), gestión clínica de pacientes afectados"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-02-01-portada.png", "description": "Portada Protección y seguridad radiológica en medicina nuclear." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-02-02-contaminacion-monitorizacion.png", "description": "Fuentes abiertas, monitores, zona controlada y equipos híbridos." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-02-03-desechos-emergencias.png", "description": "Gestión de desechos por vida media y protocolos de derrames." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:35-00:47", "slide": 3, "fragment": "La continuación de la frase 'gestión clínica de pacientes afectados' queda fuera del encuadre inferior." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    },
+    {
+      "order": 3,
+      "title": "Radiofarmacia",
+      "videoUrl": "https://www.youtube.com/embed/wvR46V9acKk",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Radiofarmacia", "03"] },
+        { "slide": 2, "type": "service-definition", "text": ["La radiofarmacia es un servicio especializado dedicado a la gestión, preparación y control de calidad de los radiofármacos usados en diagnóstico y terapias metabólicas en Medicina Nuclear."] },
+        { "slide": 3, "type": "radiopharmaceutical-definition", "text": ["Los radiofármacos son medicamentos que contienen, entre otros componentes, formas radiactivas de elementos químicos denominadas radioisótopos.", "La molécula está conectada al isótopo radiactivo y a una proteína diana que se dirige a la zona de interés.", "Radiofármaco", "Isótopo radiactivo", "Conector", "Molécula portadora", "Proteína diana", "Célula cancerosa", "https://www.iaea.org/es/newscenter/news/que-son-los-radiofarmacos"] },
+        { "slide": 4, "type": "no-study-without-radiopharmaceutical", "text": ["Sin radiofármaco no hay estudio."] },
+        { "slide": 5, "type": "medical-physicist-responsibility", "text": ["El Físico Médico Clínico debe garantizar la seguridad radiológica en todo el ciclo de elaboración del radiofármaco, desde la producción, distribución y control de calidad del producto inyectado."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-03-01-portada.png", "description": "Portada Radiofarmacia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-03-02-servicio.png", "description": "Instalaciones y definición del servicio de radiofarmacia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-03-03-composicion-radiofarmaco.png", "description": "Esquema de isótopo, conector, molécula portadora, proteína diana y célula." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-03-04-sin-radiofarmaco.png", "description": "Contenedores radiactivos y frase Sin radiofármaco no hay estudio." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-03-05-seguridad-ciclo.png", "description": "Seguridad radiológica durante producción, distribución y control de calidad." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:48-00:58", "slide": 5, "fragment": "La URL de referencia al pie de la diapositiva es demasiado pequeña para transcribirla con fiabilidad." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 5
+    },
+    {
+      "order": 4,
+      "title": "Equipos",
+      "videoUrl": "https://www.youtube.com/embed/M8KTe9QOXTA",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Equipos", "04"] },
+        { "slide": 2, "type": "instruments", "text": ["El estudiante interactuará con:", "Activímetro (calibrador de dosis): El patrón primario para medir la actividad radiactiva a inyectar.", "Contador de pozo: Instrumento de laboratorio de alta precisión para detectar trazas mínimas de radiación.", "Sondas de captación: Son sistemas de detección diseñados específicamente para medir la función glandular, midiendo la acumulación de un radioisótopo en un órgano concreto."] },
+        { "slide": 3, "type": "spect-ct", "text": ["SPECT CT: La Tomografía Computarizada por Emisión de Fotón Único integrada con Tomografía Computarizada es un estudio híbrido avanzado que combina imágenes funcionales con imágenes anatómicas. Para esto es necesario el uso de radiofármacos, siendo el más común Tecnecio-99m (140 keV). La mayoría de los radiofármacos utilizados en esta técnica emiten fotones en un rango de energía bajo a moderado, típicamente entre 100 y 250 keV.", "https://www.siemens-healthineers.com/latam/molecular-imaging/spect-ct-scanners/symbia-prospecta"] },
+        { "slide": 4, "type": "spect-ct-illustration", "text": ["SPECT CT", "https://www.siemens-healthineers.com/latam/molecular-imaging/spect-ct-scanners/symbia-prospecta"] },
+        { "slide": 5, "type": "pet-ct", "text": ["PET CT: Es un estudio híbrido avanzado que combina la tomografía por emisión de positrones (PET - actividad metabólica) y la tomografía computarizada (CT - anatomía). El radiofármaco más utilizado en esta técnica es el Fluor-18 que se desintegra emitiendo positrones con una energía máxima de 635 keV, que al colisionar con un electrón emite dos fotones simultáneos de 511 keV en direcciones opuestas (180 grados) detectados por el PET.", "PET MIP", "PET/CT fusion", "Low", "Activity concentration", "High"] },
+        { "slide": 6, "type": "pet-ct-illustration", "text": ["PET CT", "https://www.siemens-healthineers.com/molecular-imaging/pet-ct/biograph-trinion"] },
+        { "slide": 7, "type": "radiation-detectors", "text": ["Detectores de radiación ionizante: Son instrumentos diseñados para interactuar con las partículas o fotones emitidos por fuentes radiactivas y convertir esa interacción en una señal eléctrica medible y cuantificable.", "Algunos detectores son: Sonda tipo Geiger-Müller (GM), monitor de área, detector de radiación de manos y pies, detector portátil, dosímetro de lectura directa."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-01-portada.png", "description": "Portada Equipos." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-02-instrumentos.png", "description": "Activímetro, contador de pozo y sonda de captación." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-03-spect-ct.png", "description": "Texto e imágenes funcionales/anatómicas SPECT CT." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-04-equipo-spect-ct.png", "description": "Equipo SPECT CT y usos ilustrados." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-05-pet-ct.png", "description": "Texto, MIP y fusión PET CT." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-06-equipo-pet-ct.png", "description": "Equipo PET CT y aplicaciones ilustradas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-04-07-detectores.png", "description": "Tipos de detectores de radiación ionizante." }
+      ],
+      "illegibleText": [{ "approximateTime": "02:05-02:25", "slide": 7, "fragment": "La referencia bibliográfica al pie de la diapositiva de detectores es demasiado pequeña y queda parcialmente oculta por los controles." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 7
+    },
+    {
+      "order": 5,
+      "title": "Terapia metabólica",
+      "videoUrl": "https://www.youtube.com/embed/EJddzKtHIIY",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Terapias metabólicas", "05"] },
+        { "slide": 2, "type": "definition", "text": ["Las terapias metabólicas representan la vertiente terapéutica de la Medicina Nuclear.", "A diferencia de la radioterapia externa, donde la radiación atraviesa el cuerpo desde afuera, aquí el paciente ingiere o recibe por vía intravenosa u oral un radiofármaco que busca \"blancos\" específicos en el organismo."] },
+        { "slide": 3, "type": "radiopharmaceuticals-pillar", "text": ["Los radiofármacos, son el pilar de la medicina nuclear; estos permiten administrar radiación ionizante directamente para atacar células enfermas.", "https://www.iaea.org/es/newscenter/news/que-son-los-radiofarmacos"] }
+      ],
+      "unverifiedExistingText": ["I-131 para cáncer diferenciado de tiroides e hipertiroidismo.", "Lu-177-PSMA para cáncer de próstata metastásico resistente a la castración.", "Lu-177-DOTATATE para tumores neuroendocrinos.", "Ra-223 para metástasis óseas sintomáticas de cáncer de próstata.", "Y-90 en microesferas para hepatocarcinoma y metástasis hepáticas."],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-05-01-portada.png", "description": "Portada Terapias metabólicas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-05-02-definicion.png", "description": "Administración oral o intravenosa de radiofármaco dirigido a blancos específicos." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-05-03-radiofarmacos-pilar.png", "description": "Radiofármaco administrando radiación directamente a células enfermas." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    },
+    {
+      "order": 6,
+      "title": "Imágenes diagnósticas",
+      "videoUrl": "https://www.youtube.com/embed/HUTWxZQu5e0",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Imágenes diagnósticas", "06"] },
+        { "slide": 2, "type": "functional-imaging", "text": ["A diferencia de la radiología convencional, las imágenes diagnósticas se enfocan en la función molecular mediante radiofármacos que actúan como trazadores biológicos.", "Al visualizar el funcionamiento de órganos y tejidos en tiempo real, detectamos cambios metabólicos mucho antes de que sean visibles estructuralmente, permitiendo diagnósticos en etapas más tempranas."] },
+        { "slide": 3, "type": "spect", "text": ["El SPECT, o tomografía por emisión de fotón único, utiliza gammacámaras rotatorias para detectar fotones individuales emitidos desde el interior del paciente.", "Este sistema permite transformar proyecciones bidimensionales en una reconstrucción 3D exacta, revelando la distribución real del radiofármaco en el organismo.", "Scintillation Events", "Scatter Within patient", "Scatter within detector", "Valid Event", "Septal penetration", "Source Organ", "RAO 45°", "LPO 45°", "R.A. Powsner y E. R. Powsner, Essential Nuclear Medicine Physics, 2da ed. Malden, MA, EE. UU.: Blackwell Publishing, 2006.", "https://oncologymedicalphysics.com/nuclear-tomographic-imaging/"] },
+        { "slide": 4, "type": "spect-ct-fusion", "text": ["Para estudios de fisiología convencional (hueso, tiroides, riñón) en el equipo SPECT/CT usualmente se utiliza el radiofármaco 99mTc.", "SPECT", "CT", "Fusión de imágenes", "A. K. Buck et al., “SPECT/CT,” J. Nucl. Med., vol. 49, no. 8, pp. 1305–1319, Ago. 2008. doi: 10.2967/jnumed.107.050195."] },
+        { "slide": 5, "type": "pet", "text": ["El PET representa la cima del diagnóstico metabólico. Utiliza radiofármacos como el FDG, un análogo de la glucosa que emite positrones; al aniquilarse con los electrones del tejido, estos generan fotones gamma que el equipo detecta para identificar áreas de alta actividad celular, revelando tumores con una sensibilidad excepcional.", "PET Scanners", "Detector Ring", "Detector Block", "Elements separated by reflective material", "Single Crystal", "PMTs (4)", "Radiofármaco (ej. 18F-FDG)", "R.A. Powsner y E. R. Powsner, Essential Nuclear Medicine Physics, 2da ed. Malden, MA, EE. UU.: Blackwell Publishing, 2006.", "https://oncologymedicalphysics.com/nuclear-tomographic-imaging/"] },
+        { "slide": 6, "type": "pet-quantification", "text": ["La precisión del PET radica en su capacidad de cuantificación mediante el Valor de Captación Estandarizado (SUV), el cual mide la actividad metabólica al indicar cuánto radiofármaco absorbe una región específica del tejido. Esto permite evaluar la eficacia de los tratamientos prácticamente en tiempo real, convirtiéndose en una herramienta objetiva para la toma de decisiones clínicas críticas.", "CT", "PET", "Fusión de imágenes"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-06-01-portada.png", "description": "Portada Imágenes diagnósticas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-06-02-funcion-molecular.png", "description": "Función molecular y detección temprana mediante trazadores biológicos." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-06-03-spect-eventos.png", "description": "Eventos de centelleo, dispersión, penetración septal y reconstrucción SPECT." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-06-04-spect-ct-fusion.png", "description": "Comparación SPECT, CT y fusión de imágenes." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-06-05-pet-detectores.png", "description": "Anillo, bloque y cristal detector PET y radiofármaco 18F-FDG." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-06-06-suv-fusion.png", "description": "Cuantificación SUV con imágenes CT, PET y fusión." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 6
+    },
+    {
+      "order": 7,
+      "title": "Gestión de la calidad",
+      "videoUrl": "https://www.youtube.com/embed/4x3MXu-ujM0",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Gestión de la calidad", "07"] },
+        { "slide": 2, "type": "quality-control-process", "text": ["Detrás de cada imagen diagnóstica existe un riguroso proceso de control de calidad liderado por el equipo de Física Médica.", "Desde la calibración del activímetro en la radiofarmacia hasta las pruebas de uniformidad y resolución de los equipos híbridos, cada paso asegura que la dosis administrada sea la óptima y que la imagen final sea un fiel reflejo de la realidad biológica del paciente, garantizando siempre la máxima seguridad radiológica."] },
+        { "slide": 3, "type": "quality-assurance", "text": ["Aseguramiento de la calidad", "Es un sistema amplio y proactivo que abarca todas las acciones planificadas y sistemáticas necesarias para generar confianza en que el servicio (no solo el equipo) satisface los requisitos de calidad para el cuidado del paciente.", "IAEA HUMAN HEALTH SERIES No. 6", "Quality Assurance for SPECT Systems", "IAEA HUMAN HEALTH SERIES No. 1", "Quality Assurance for PET and PET/CT Systems", "Guías internacionales IAEA para sistemas SPECT y PET"] },
+        { "slide": 4, "type": "quality-assurance-activities", "text": ["Algunas actividades para el aseguramiento de la calidad en Medicina Nuclear son:", "Diseñar el protocolo de preparación del paciente.", "Establecer programas de capacitación continua para el personal.", "Control de calidad de equipos.", "Protección radiológica.", "Control de calidad de radiofármacos.", "Dosimetría personalizada."] },
+        { "slide": 5, "type": "quality-control-definition", "text": ["Control de calidad", "Se define como el conjunto de operaciones técnicas y mediciones periódicas orientadas a verificar de forma reactiva que un equipo cumple con especificaciones predefinidas.", "Los protocolos de Control de Calidad constituyen el conjunto de instrucciones estandarizadas y rangos de aceptación que guían dichas mediciones con una periodicidad definida para asegurar que el rendimiento del instrumento se mantenga siempre dentro de niveles clínicamente seguros que garanticen estándares de alta calidad."] },
+        { "slide": 6, "type": "quality-control-tests", "text": ["Es esencial para garantizar la precisión diagnóstica, la seguridad del paciente y la optimización de la dosis de radiación. Incluye pruebas diarias (uniformidad, chequeo de energía) y periódicas (resolución, sensibilidad, contraste) basadas en guías como las del Organismo Internacional de Energía Atómica (OIEA) o las de la Asociación Nacional de Fabricantes Eléctricos (NEMA), usando simuladores físicos para asegurar el funcionamiento óptimo de los equipos.", "Jaszczak SPECT Phantom", "NEMA Phantom", "Simuladores físicos para SPECT y PET"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-07-01-portada.png", "description": "Portada Gestión de la calidad." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-07-02-proceso-control.png", "description": "Proceso de control desde el activímetro hasta los equipos híbridos." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-07-03-aseguramiento-iaea.png", "description": "Aseguramiento de la calidad y guías IAEA para SPECT y PET." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-07-04-actividades.png", "description": "Lista de actividades de aseguramiento de la calidad." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-07-05-definicion-control.png", "description": "Definición de control de calidad, periodicidad y rangos de aceptación." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-07-06-fantomas.png", "description": "Pruebas diarias y periódicas con fantomas Jaszczak y NEMA." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 6
+    },
+    {
+      "order": 8,
+      "title": "Dilemas éticos",
+      "videoUrl": "https://www.youtube.com/embed/zHtCQf5fYbE",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Dilema éticos en medicina nuclear", "08"] },
+        { "slide": 2, "type": "ethical-dilemma", "text": ["Escenario - Omisión de un estudio previo", "Situación:", "Administración de radiofármacos en una paciente embarazada no diagnosticada", "Dilema ético: Una mujer recibe una gammagrafía ósea con Tecnecio-99m y posteriormente descubre que estaba embarazada. ¿Debe el Físico Médico Clínico informar al equipo Médico tratante del riesgo para la paciente y el posible daño al feto?"] },
+        { "slide": 3, "type": "applied-principles", "text": ["Escenario - Omisión de un estudio previo", "Principios aplicados: Se debe informar inmediatamente al equipo médico tratante, aplicando el principio de honestidad y transparencia y rendición de cuentas, evaluando la dosis fetal absorbida y ofreciendo asesoramiento sobre los posibles riesgos teratogénicos."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-08-01-portada.png", "description": "Portada Dilema éticos en medicina nuclear." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-08-02-embarazo-no-diagnosticado.png", "description": "Escenario de gammagrafía ósea y embarazo no diagnosticado." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo6/M6-08-03-principios-aplicados.png", "description": "Principios de información, honestidad, transparencia, evaluación fetal y asesoramiento." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    }
+  ]
+}

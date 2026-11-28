@@ -1,0 +1,144 @@
+<div class="questionary-modal">
+    <button type="button" class="dialog-close" aria-label="Cerrar ejercicio" (click)="closeModal()">
+        <i class="fa-solid fa-x"></i>
+    </button>
+    <div class="header-logo">
+        <label [style.background-color]="subModule.color" class="course-pill">E-book</label>
+        <label class="course-label">Guía de adaptación al entorno clínico - <strong>UNAL</strong> - Maestría en Física Médica</label>
+        <img src="../../../assets/images/logo.ico" alt="Imagen del Carrusel" class="image header-logo-image" />
+    </div>
+    <div class="header-style" [style.background-color]="subModule.color">
+        <label>{{subModule.name}}</label>
+        <div class="container-title">
+            <img src="../../../assets/images/Interrogantes.png" alt="Imagen del Carrusel" class="image question-icon" />
+            <label>Capítulo {{subModule.numModulo}}</label>
+        </div>
+        
+    </div>
+    <!--{{validator[indexQuestion]|json}}
+    {{selectedQuestion.drags|json}}-->
+    <div class="container-question">
+        <div class="question-main">
+            <label class="question-help">{{selectedQuestion.help}}</label><br><br>
+            <label class="question-title"><strong>{{selectedQuestion.text}}</strong></label>
+            <ul class="answers-list" *ngIf="selectedQuestion.type === 'UnicaRespuesta'">
+                <li *ngFor="let answer of selectedQuestion?.answers" class="answer-item">
+                    <label
+                        (click)="selectAnswer(answer)"
+                        class="answer-label"
+                        [style.--hover-border]="subModule.color"
+                        [style.--background-color]="_moduleService.toPastelColor(subModule.color)"
+                        [ngClass]="{'answer-selected': validator[this.indexQuestion].selected.includes(answer)}">
+                        {{answer}}
+                    </label>
+                </li>
+            </ul>
+            <div *ngIf="selectedQuestion.type === 'Rellenar'">
+                <p>{{textQuestionComplete[0]}}
+                <input type="text" class="complete-input" [style.--hover-border]="subModule.color" [(ngModel)]="validator[indexQuestion].selected">
+                {{textQuestionComplete[1]}}</p>
+            </div>
+            <div *ngIf="selectedQuestion.type === 'Drag' && selectedQuestion.drags">
+                <app-drag-drop
+                    [pairs]="selectedQuestion.drags"
+                    [labels]="{ left: 'Término', right: 'Definición' }"
+                    [shuffle]="true"
+                    [block]="answerReady != null"
+                    (evaluated)="onEvaluated($event)">
+                </app-drag-drop>
+            </div>
+
+            <ul class="answers-list" *ngIf="selectedQuestion.type === 'MultipleRespuesta'">
+                <li *ngFor="let answer of selectedQuestion?.answers" class="answer-item">
+                    <label
+                        (click)="selectMultipleAnswer(answer)"
+                        class="answer-label"
+                        [style.--hover-border]="subModule.color"
+                        [style.--background-color]="_moduleService.toPastelColor(subModule.color)"
+                        [ngClass]="{'answer-selected': validator[this.indexQuestion].selected.includes(answer)}">
+                        {{answer}}
+                    </label>
+                </li>
+            </ul>
+            <ul class="answers-list" *ngIf="selectedQuestion.type === 'VerdaderoFalso'">
+                <li *ngFor="let answer of selectedQuestion?.answers; let i = index" style="margin-bottom: 1rem;">
+                    <div class="true-false-option">
+                        <input type="checkbox" (change)="selectTrueFalse(i, $event)">
+                        <label>{{answer}}</label>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="container-correct" [ngClass]="{'correct-question': correctAnswer, 'incorrect-question': !correctAnswer}" *ngIf="answerReady">
+            <div *ngIf="correctAnswer" class="answer-status">
+                <i class="fa-solid fa-check"></i>
+                <label><strong>¡Correcta!</strong></label>
+            </div>
+            <div *ngIf="!correctAnswer" class="answer-status">
+                <i class="fa-solid fa-x"></i>
+                <label><strong>Incorrecta</strong></label>
+            </div>
+            <label class="correct-text" *ngIf="correctAnswer && selectedQuestion.textoCorrecto">{{selectedQuestion.textoCorrecto}}</label>
+        </div>
+    </div>
+    <div class="navigation-buttons">
+        <button (click)="checkAnswer()" class="btn-submit" [style.background-color]="subModule.color" *ngIf="answerReady === null">Respuesta</button>
+        <button (click)="nextQuestion()" class="btn-submit" [style.background-color]="subModule.color" *ngIf="correctAnswer && (this.indexQuestion != this.validator.length - 1)">Continuar</button>
+        <button (click)="finishQuestionary()" class="btn-submit" [style.background-color]="subModule.color" *ngIf="correctAnswer && (this.indexQuestion == this.validator.length - 1)">Finalizar</button>
+        <button (click)="repeatQuestion()" class="btn-submit" [style.background-color]="subModule.color" *ngIf="!correctAnswer && answerReady">Reintentar</button>
+    </div>
+</div>
+<!--<h1 class="questionnaire-title">
+    {{subModule.name}}
+</h1>
+<div class="question-container" *ngIf="selectedQuestion">
+    <h4 *ngIf="selectedQuestion?.help">
+        {{selectedQuestion.help}}
+    </h4>
+    <h3 class="question-text">
+        {{selectedQuestion.text}}
+    </h3>
+    <ul class="answers-list" *ngIf="selectedQuestion.type === 'UnicaRespuesta'">
+        <li *ngFor="let answer of selectedQuestion?.answers" class="answer-item">
+            <label (click)="selectAnswer(answer)" class="answer-label" [ngClass]="{'answer-selected': answer === answersSelected[indexQuestion]}">
+                {{answer}}
+            </label>
+        </li>
+    </ul>
+    <div *ngIf="selectedQuestion.type === 'Rellenar'">
+        <p>{{textQuestionComplete[0]}}
+        <input type="text" [(ngModel)]="validator[indexQuestion].selected">
+        {{textQuestionComplete[1]}}</p>
+    </div>
+    <div *ngIf="selectedQuestion.type === 'Drag' && selectedQuestion.drags">
+        <app-drag-drop
+            [pairs]="selectedQuestion.drags"
+            [labels]="{ left: 'Término', right: 'Definición' }"
+            [shuffle]="true"
+            (evaluated)="onEvaluated($event)">
+        </app-drag-drop>
+    </div>
+
+    <ul class="answers-list" *ngIf="selectedQuestion.type === 'MultipleRespuesta'">
+        <li *ngFor="let answer of selectedQuestion?.answers" class="answer-item">
+            <label (click)="selectMultipleAnswer(answer)" class="answer-label" [ngClass]="{'answer-selected': validator[this.indexQuestion].selected.includes(answer)}">
+                {{answer}}
+            </label>
+        </li>
+    </ul>
+    <ul class="answers-list" *ngIf="selectedQuestion.type === 'VerdaderoFalso'">
+        <li *ngFor="let answer of selectedQuestion?.answers; let i = index" style="margin-bottom: 1rem;">
+            <div style="display: flex; flex-direction: row;">
+                <input type="checkbox" (change)="selectTrueFalse(i, $event)">
+                <label>{{answer}}</label>
+            </div>
+            
+        </li>
+    </ul>
+    
+    <div class="navigation-buttons">
+        <button (click)="previusQuestion()" *ngIf="indexQuestion > 0" class="btn-nav">Anterior</button>
+        <button (click)="nextQuestion()" *ngIf="indexQuestion < getMaxLengthQuestionary()" class="btn-nav">Siguiente</button>
+        <button (click)="checkAnswers()" *ngIf="indexQuestion === getMaxLengthQuestionary()" class="btn-submit">Calificar</button>
+    </div>
+</div>-->

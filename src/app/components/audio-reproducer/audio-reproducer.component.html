@@ -1,0 +1,25 @@
+<div class="audio-player">
+  <audio #player
+         [src]="audioSrc"
+         (loadedmetadata)="onLoaded(player)"
+         (timeupdate)="onTimeUpdate(player)"
+         (ended)="onEnded()"
+         preload="metadata">
+  </audio>
+
+  <button type="button" class="btn-nav" (click)="toggle(player)">
+    {{ isPlaying ? '⏸' : '▶' }}
+  </button>
+
+  <!--<input type="range"
+         min="0" [max]="duration"
+         [value]="currentTime"
+         (input)="seek(player, $any($event.target).value)">
+  <span>{{ formatTime(currentTime) }} / {{ formatTime(duration) }}</span>-->
+
+  <input type="range"
+       [style.--track-color]="color"
+         min="0" max="1" step="0.01"
+         [value]="volume"
+         (input)="changeVolume(player, $any($event.target).value)">
+</div>

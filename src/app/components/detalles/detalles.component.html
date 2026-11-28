@@ -1,0 +1,41 @@
+<section class="container module-container">
+    <h1 class="submodule-title" [style.color]="subModule?.color">
+        {{subModule?.name}}
+    </h1>
+    <!--<div *ngIf="safeHtml" [innerHtml]="safeHtml" class="submodule-content"></div>-->
+
+    <section class="submodule-section">
+        <app-slides-visualizador *ngIf="subModule?.type === 'slides' && showVideo" [subModule]="subModule!" (onFinishSlides)="processFinishedVideo($event)"></app-slides-visualizador>
+        <!--<button *ngIf="subModule?.type === 'slides'" [ngClass]="{'disabled-button': !_moduleService.isPreviusSubmoduleFinished(subModule?.id!)}" (click)="showSlides(subModule!)" class="btn-start" [style.background-color]="subModule?.color">Iniciar capítulo</button>-->
+    </section>
+    
+    <section *ngIf="subModule?.type === 'text'" class="submodule-section">
+        <p class="text-content">Aquí voy a mostrar el texto detallado del subcapítulo.</p>
+    </section>
+    <!--<div *ngIf="(subModule?.type === 'questionary' || subModule?.questionary) && subModule?.cuestionaryTried && (subModule?.actualCalification || 0) < (subModule?.rateToPass || 100)" class="alert alert-error">
+        Tu calificación actual es: {{subModule?.actualCalification}}%<br><br>
+        Necesitas mínimo {{subModule?.rateToPass}}% para avanzar.
+    </div>
+    <div *ngIf="(subModule?.type === 'questionary' || subModule?.questionary) && subModule?.cuestionaryTried && (subModule?.actualCalification || 0) >= (subModule?.rateToPass || 100)" class="alert alert-success">
+        Tu calificación actual es: {{subModule?.actualCalification}}%<br><br>
+    </div>-->
+    <section *ngIf="subModule?.type === 'submodule' && subModule?.childrens" class="submodule-grid">
+        <div *ngFor="let children of subModule?.childrens; let i = index" class="submodule-card-wrapper">
+            <div 
+                [matTooltip]="!isEnabledButton(i) ? 'El capítulo anterior debe de estar finalizado' : ''"
+                class="submodule-card img-zoom"
+                [style.border-color]="subModule?.color">
+                <img *ngIf="children.image" [src]="children.image" class="submodule-card-image">
+                <label class="submodule-card-title"><strong>{{children.name}}</strong></label>
+                <button (click)="toSubSubModule = true; showSlides(children, i)" class="btn-start"
+                    [style.background-color]="subModule?.color" [ngClass]="{'disabled-button': !isEnabledButton(i), 'pulse': isEnabledButton(i)}">Iniciar</button>
+            </div>
+        </div>
+    </section>
+    <section class="submodule-section">
+        <button *ngIf="(subModule?.type === 'questionary' || subModule?.questionary) && (subModule?.finished === true || subModule?.type === 'questionary')" (click)="showQuestionary()" class="btn-start" [style.background-color]="subModule?.color">Iniciar {{subModule?.name == 'Ejercicio' ? '' : 'ejercicio'}}</button>
+    </section>
+    <div class="next-module-container" *ngIf="subModule?.finished">
+        <a *ngIf="subModule?.redirect && (!subModule?.questionary || (subModule?.questionary && subModule?.actualCalification === 100))" [routerLink]="subModule?.redirect" class="next-module-link" [style.background-color]="subModule?.color">Siguiente</a>
+    </div>
+</section>

@@ -1,0 +1,171 @@
+{
+  "moduleId": 2,
+  "moduleTitle": "Retos éticos para Físicos Médicos en el cuidado de la salud",
+  "sourceType": "youtube-visible-slide-text",
+  "extractionPolicy": "Se registra íntegramente el texto visible de todas las diapositivas y rótulos de los videos; no se transcribe el audio.",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Introducción",
+      "videoUrl": "https://www.youtube.com/embed/FJkS-u_5I7E",
+      "duration": "00:02:38",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-01-introduccion-etica.png", "description": "Composición visual de la introducción ética, el bienestar del paciente y la secuencia sobre la importancia de la formación en ética." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "index", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Índice", "Capítulo 2", "01 Introducción", "02 La ética en el cuidado de la salud", "03 Responsabilidades y roles del Físico Médico Clínico", "04 Conducta profesional", "05 La ética en la investigación", "06 La ética en la educación", "07 Dilemas éticos"] },
+        { "time": "00:32", "type": "section-title", "text": ["Introducción", "Capítulo 2", "01"] },
+        { "time": "00:44", "type": "introduction-build-1", "text": ["Introducción", "Capítulo 2", "Como Físicos Médicos Clínicos, somos parte integral del equipo de salud y estamos directamente implicados en los resultados de la atención al paciente, por lo que compartimos la responsabilidad de la calidad global de la misma."] },
+        { "time": "00:58", "type": "introduction-build-2", "text": ["Introducción", "Capítulo 2", "Como Físicos Médicos Clínicos, somos parte integral del equipo de salud y estamos directamente implicados en los resultados de la atención al paciente, por lo que compartimos la responsabilidad de la calidad global de la misma.", "Los principios que exploraremos no son un conjunto de leyes rígidas, sino estándares de conducta ética que ofrecen un marco de referencia para guiar nuestras acciones y decisiones respecto a los pacientes, colegas y el público en general."] },
+        { "time": "01:15", "type": "ethical-duty-build-1", "text": ["Introducción", "Capítulo 2", "La obligación ética principal es que el bienestar del paciente sea nuestra máxima responsabilidad profesional. Este principio debe situarse por encima de otros intereses."] },
+        { "time": "01:30", "type": "ethical-duty-build-2", "text": ["Introducción", "Capítulo 2", "La obligación ética principal es que el bienestar del paciente sea nuestra máxima responsabilidad profesional. Este principio debe situarse por encima de otros intereses.", "Analizaremos los principios fundamentales de la bioética, los valores que sustentan nuestro sistema de protección radiológica y exploraremos, a través de escenarios prácticos, los dilemas y retos más comunes en nuestra profesión para fortalecer nuestro juicio ético."] },
+        { "time": "01:58", "type": "ethical-training-title", "text": ["La importancia de la formación en ética", "Capítulo 2", "La Importancia de la formación en Ética"] },
+        { "time": "02:02", "type": "ethical-training-build-1", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos"] },
+        { "time": "02:08", "type": "ethical-training-build-2", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos", "Enseñanza Específica y Práctica"] },
+        { "time": "02:14", "type": "ethical-training-build-3", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos", "Enseñanza Específica y Práctica", "Formación Continua"] },
+        { "time": "02:20", "type": "ethical-training-build-4", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos", "Enseñanza Específica y Práctica", "Formación Continua", "Un Marco de Aprendizaje"] },
+        { "time": "02:30", "type": "closing-statement", "text": ["La importancia de la formación en ética", "Capítulo 2", "La formación en ética nos empodera para pasar de simplemente saber qué hacer a comprender por qué y cómo se debe hacer de la manera más justa y humana posible."] }
+      ],
+      "editorialContent": { "heading": "El bienestar del paciente", "summary": "La ética profesional sitúa el bienestar del paciente por encima de otros intereses.", "keyIdea": "La formación ética fortalece el juicio profesional." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 2,
+      "title": "La ética en el cuidado de la salud",
+      "videoUrl": "https://www.youtube.com/embed/oSO6arc8czc",
+      "duration": "00:02:28",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-02-etica-cuidado-salud.png", "description": "Composición de Aristóteles, documentos normativos, publicaciones IAEA/ICRP y los seis grupos de principios éticos." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["La ética en el campo de la salud", "Capítulo 2", "02"] },
+        { "time": "00:08", "type": "definition", "text": ["La ética en el campo de la salud", "Capítulo 2", "La ética es la disciplina filosófica que estudia el bien y el mal y sus relaciones con la moral y el comportamiento humano.", "La ética debe guiar las buenas actuaciones, buscando siempre lo más adecuado y correcto.", "Esto no es necesariamente lo que manda la ley o la norma, sino aquello que obtenga el mejor resultado de manera útil y eficiente."] },
+        { "time": "00:18", "type": "aristotle-quotation", "text": ["Aristóteles:", "“Lo correcto debe ir encaminado a un objetivo adecuado: el bien”."] },
+        { "time": "00:30", "type": "justification", "text": ["Los procedimientos médicos con radiaciones ionizantes deben proporcionar un beneficio neto positivo, considerando su eficacia y eficiencia, así como valorar los beneficios y los riesgos.", "Si la optimización debe ser lo razonable, la justificación debe ser lo racional y lo ético."] },
+        { "time": "00:50", "type": "medical-physics", "text": ["¿Por qué es importante la ética en la Física Médica?", "Los físicos médicos trabajan en un entorno clínico para garantizar el uso seguro, eficaz y de calidad de la radiación con fines médicos."] },
+        { "time": "01:12", "type": "professional-ethics", "text": ["IAEA HUMAN HEALTH SERIES No. 25", "Roles and Responsibilities, and Education and Training Requirements for Clinically Qualified Medical Physicists", "CÓDIGO BIOÉTICO DE LA SOCIEDAD ESPAÑOLA DE FÍSICA MÉDICA PARA EL CUIDADO DEL PACIENTE Y LA PRÁCTICA PROFESIONAL", "MEDICAL PHYSICS", "Code of ethics for the American Association of Physicists in Medicine (Revised): Report of Task Group 109", "ICRP Annals of the ICRP", "ICRP Publication 138", "Ethical Foundations of the System of Radiological Protection", "La ética profesional se refiere a los principios y normas que guían el comportamiento de los individuos en el ejercicio de su profesión.", "Estos principios son fundamentales para fomentar la responsabilidad, la integridad y el respeto en el entorno laboral."] },
+        { "time": "01:30", "type": "publications", "text": ["IAEA", "Guidelines on Professional Ethics for Medical Physicists", "TRAINING COURSE SERIES 78", "La Publicación 78 tiene como objetivo proporcionar a los físicos médicos una visión general de los principios básicos y las aplicaciones de la ética profesional", "ICRP Publication 157", "Ethics in Radiological Protection for Patients in Diagnosis and Treatment", "La publicación 157 de la ICRP crea un lenguaje común entre la bioética y la protección radiológica, combinando valores complementarios como dignidad y autonomía, o justicia y solidaridad, en un marco unificado."] },
+        { "time": "01:42", "type": "principles-1", "text": ["Principios éticos", "Capítulo 2", "Beneficencia / no maleficencia", "Equilibrio entre beneficios y riesgos.", "Principio de Justificación, asegurando que cualquier procedimiento con radiación haga más bien que mal.", "Prudencia", "Precaución", "Principio de Optimización (ALARA). Es apropiado tomar medidas para evitar daños graves incluso si existe cierta incertidumbre relacionada con el riesgo de daño.", "Justicia", "Solidaridad", "Eficiencia y sostenibilidad del sistema de salud a través de relaciones interpersonales de reconocimiento, reciprocidad y apoyo."] },
+        { "time": "02:10", "type": "principles-2", "text": ["Principios éticos", "Capítulo 2", "Dignidad", "Autonomía", "Buscar y respetar el consentimiento libre e informado de los pacientes.", "Rendición de cuentas", "Honestidad", "Compromiso personal e institucional para fomentar una comprensión precisa de los pacientes en cuanto a su condición médica y las opciones de diagnóstico y/o tratamiento.", "Inclusión", "Empatía", "Involucrar activamente al paciente y a las partes interesadas (como la familia) en el proceso de toma de decisiones sobre su diagnóstico o tratamiento."] },
+        { "time": "02:24", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": { "heading": "Principios éticos en salud", "summary": "La práctica combina beneficencia, prudencia, justicia, autonomía y honestidad.", "keyIdea": "El uso médico de la radiación debe ser seguro, eficaz y de calidad." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 3,
+      "title": "Responsabilidades y roles del Físico Médico",
+      "videoUrl": "https://www.youtube.com/embed/NXuF38fpiP0",
+      "duration": "00:03:22",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-03-responsabilidades-roles.png", "description": "Composición visual sobre juicio autónomo, principios éticos, justicia, autonomía, rendición de cuentas, honestidad e inclusión en la práctica del Físico Médico." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["Responsabilidades y roles del Físico Médico", "Capítulo 2", "03"] },
+        { "time": "00:05", "type": "professional-judgment", "text": ["Deben ejercer un juicio autónomo no solo en asuntos técnicos y científicos, sino también en las dinámicas éticas de su entorno.", "Es fundamental que estén preparados y equipados para identificar y deliberar sobre los aspectos éticos relevantes en todas sus actividades."] },
+        { "time": "00:26", "type": "principles-title", "text": ["Principios fundamentales de la ética en la atención sanitaria", "Capítulo 2", "03"] },
+        { "time": "00:40", "type": "beneficence", "text": ["BENEFICENCIA Y NO MALEFICENCIA", "La ética nos pide hacer el bien y evitar el daño, pero lo que una persona considera \"bueno\" puede ser muy diferente para otra.", "La solución es conversar abiertamente. El equipo médico debe explicar con la mejor información disponible qué se puede esperar de cada opción, y el paciente debe expresar qué es lo más importante para él."] },
+        { "time": "00:52", "type": "prudence", "text": ["PRUDENCIA Y PRECAUCIÓN", "Significa actuar con el máximo cuidado y precaución antes de usar algo nuevo en el campo de la salud.", "La ética exige que cualquier nuevo tratamiento o tecnología sea probado cuidadosamente en estudios para entender a fondo qué tan bien funciona y qué peligros podría tener. La idea es seguir de cerca sus resultados para que, al final, el equipo médico, el paramédico y el paciente puedan decidir juntos si los beneficios realmente superan los riesgos."] },
+        { "time": "01:20", "type": "justice", "text": ["JUSTICIA", "La ética médica establece los valores y principios que guían la práctica profesional, y la justicia es la forma en que esos valores se aplican para garantizar equidad y acceso en la atención en salud.", "La ética ofrece criterios morales para orientar las acciones y el objetivo es que todos tengan la misma oportunidad, porque la salud es un derecho básico."] },
+        { "time": "01:50", "type": "autonomy", "text": ["AUTONOMÍA Y DIGNIDAD", "Respetar la autonomía es reconocer que cada persona es la dueña de su propio cuerpo y tiene el derecho de tomar sus propias decisiones sobre su salud.", "La herramienta principal para esto es el consentimiento informado, donde nos aseguramos de que la persona entienda todo antes de aceptar o rechazar un procedimiento. Tratamos al paciente como la persona más importante en el proceso, no como un caso más, respetando sus valores y creencias personales."] },
+        { "time": "02:10", "type": "accountability", "text": ["RENDICIÓN DE CUENTAS", "Significa que los profesionales y las instituciones de salud deben responder por sus acciones y la calidad de su trabajo.", "La rendición de cuentas es la obligación de ser transparente, de poder explicar por qué se tomó una decisión y cuáles fueron sus consecuencias.", "La responsabilidad es la consecuencia legal si no se actúa con el cuidado debido por parte de todos los profesionales en torno al bienestar del paciente, entre ellos el Físico Médico."] },
+        { "time": "02:55", "type": "honesty", "text": ["HONESTIDAD Y TRANSPARENCIA", "Significa actuar siempre con la verdad y sin ocultar información.", "La transparencia en la clínica es la práctica de actuar con claridad, honestidad y rendición de cuentas frente a pacientes, familias y sociedad, fortaleciendo la confianza y la calidad en la atención."] },
+        { "time": "03:05", "type": "inclusion", "text": ["INCLUSIÓN", "Es el compromiso significativo con los demás y la valoración de las necesidades, los desafíos y los valores para obtener resultados mutuamente aceptables.", "Cuando hablamos de inclusión en la clínica, nos referimos a un valor ético y organizacional que busca garantizar que todas las personas reciban atención en salud con respeto y equidad, sin importar sus diferencias."] }
+      ],
+      "editorialContent": { "heading": "Responsabilidad ética y profesional", "summary": "El Físico Médico aplica juicio autónomo y responde por sus decisiones dentro de un marco de justicia, autonomía, transparencia e inclusión.", "keyIdea": "La responsabilidad trasciende la competencia técnica." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 4,
+      "title": "Conducta profesional",
+      "videoUrl": "https://www.youtube.com/embed/c05d5H7Og8o",
+      "duration": "00:02:16",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-04-conducta-profesional.png", "description": "Composición sobre conducta profesional y respeto al paciente, la familia, los colegas, otros profesionales y el público." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Conducta profesional", "Capítulo 2"] },
+        { "time": "00:05", "type": "definition", "text": ["La conducta profesional es el conjunto de estándares éticos, legales y de comportamiento que guían nuestra práctica diaria.", "No se trata solo de seguir reglas.", "El objetivo es conformar un cuerpo de profesionales que actúe siempre con los más altos estándares."] },
+        { "time": "00:24", "type": "respect-foundation", "text": ["El respeto es la base sobre la cual se construyen todas nuestras interacciones éticas; no es un principio pasivo, sino una acción constante que se manifiesta en nuestro comportamiento hacia nuestros pacientes, colegas y el público en general.", "El respeto es un valor central en la Física Médica."] },
+        { "time": "00:39", "type": "primary-responsibility", "text": ["La responsabilidad primordial del profesional es con el paciente.", "Esta responsabilidad se extiende al público y a la institución, respetando sus políticas y promoviendo un ambiente de respeto mutuo."] },
+        { "time": "00:52", "type": "patient-respect", "text": ["Respeto al paciente y su familia", "Este respeto materializa los valores de dignidad y autonomía.", "Va más allá de la cortesía; es reconocer al paciente como un socio activo en su propio cuidado. Se caracteriza por:", "Escuchar activamente", "Comunicación clara y honesta", "Toma de decisiones compartidas"] },
+        { "time": "01:18", "type": "colleague-respect", "text": ["Respeto a los colegas y otros profesionales", "Este respeto significa reconocer la dignidad y el valor profesional del otro, mantener una comunicación constructiva y trabajar de manera colaborativa, siempre con el objetivo común de brindar la mejor atención al paciente.", "El código de principios de respeto entre colegas se basa en:", "Trato digno siempre", "Comunicación clara y respetuosa", "Reconocimiento profesional", "Colaboración y apoyo mutuo", "Manejo constructivo de conflictos", "Cada profesional es como un músico con una habilidad única. Solo colaborando y respetándose mutuamente se logra una sinfonía armoniosa (el cuidado seguro del paciente). La envidia o la falta de respeto crean disonancia."] },
+        { "time": "01:42", "type": "workplace", "text": ["Se debe fomentar un ambiente de trabajo justo y respetuoso"] },
+        { "time": "01:55", "type": "public-communication-build-1", "text": ["Respeto al público", "Nuestra responsabilidad ética como Físicos Médicos, también se extiende a"] },
+        { "time": "02:00", "type": "public-communication-build-2", "text": ["Respeto al público", "Nuestra responsabilidad ética como Físicos Médicos, también se extiende a cómo nos comunicamos con el público en general.", "Honestidad y Objetividad", "Claridad y Cuidado"] },
+        { "time": "02:12", "type": "institutional-outro", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": { "heading": "Conducta y respeto", "summary": "La conducta profesional regula la relación con pacientes, colegas y público.", "keyIdea": "El profesional debe actuar con los más altos estándares." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 5,
+      "title": "La ética en la investigación",
+      "videoUrl": "https://www.youtube.com/embed/oMDyHwOdEOA",
+      "duration": "00:00:48",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-05-etica-investigacion.png", "description": "Composición visual sobre integridad en la investigación, gestión de datos, ciencia colaborativa, autoría, revisión por pares y privacidad del paciente." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "integrity", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "La ética en la investigación", "Capítulo 2", "La integridad en la investigación exige un estricto cumplimiento ético en todas sus fases, desde el diseño hasta la publicación.", "Esto se fundamenta en una gestión de datos correcta, asegurando que sean reales y evitando fraudes como la fabricación, falsificación o el plagio, al tiempo que se respeta su confidencialidad y se define su propiedad."] },
+        { "time": "00:20", "type": "research-principles", "text": ["La ética en la investigación", "Capítulo 2", "Se manifiesta de dos formas:", "Aplicando los principios de respeto, autonomía, consentimiento informado, beneficencia y justicia.", "Fomentando una ciencia colaborativa con interacciones basadas en el respeto y la confianza mutua.", "La integridad en la publicación se asegura reservando la autoría para contribuciones sustanciales, manteniendo un proceso de revisión por pares que sea objetivo y confidencial, y protegiendo siempre la privacidad del paciente."] },
+        { "time": "00:45", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": { "heading": "Integridad científica", "summary": "La ética debe acompañar diseño, datos, colaboración, autoría, revisión y publicación.", "keyIdea": "No hay investigación válida sin datos reales y privacidad protegida." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 6,
+      "title": "La ética en la educación",
+      "videoUrl": "https://www.youtube.com/embed/3IYDslRiupw",
+      "duration": "00:01:17",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-06-etica-educacion.png", "description": "Composición sobre educación ética, éxito del estudiante, integridad académica, derechos, trabajo en equipo, respeto profesional y resolución colegiada de conflictos." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "La ética en la educación", "Capítulo 2", "06"] },
+        { "time": "00:05", "type": "educator-duty", "text": ["Educación ética", "Capítulo 2", "La principal directriz ética para un educador es actuar como defensor del éxito del estudiante, priorizando su desarrollo intelectual y avance en el programa.", "Este deber implica crear un ambiente de aprendizaje seguro, equitativo y respetuoso, manteniendo estrictos límites profesionales para evitar cualquier tipo de acoso o relación inapropiada."] },
+        { "time": "00:25", "type": "academic-integrity", "text": ["Educación ética", "Capítulo 2", "Asimismo, debe garantizar la integridad académica a través de evaluaciones justas y el correcto reconocimiento del trabajo estudiantil."] },
+        { "time": "00:33", "type": "rights-and-duties-build-1", "text": ["Educación ética", "Capítulo 2", "Derechos fundamentales, como el acceso a sus expedientes, la protección como denunciantes y la claridad sobre los requisitos del programa, asegurando que su trabajo se limite a su formación oficial."] },
+        { "time": "00:37", "type": "rights-and-duties-build-2", "text": ["Educación ética", "Capítulo 2", "Derechos fundamentales, como el acceso a sus expedientes, la protección como denunciantes y la claridad sobre los requisitos del programa, asegurando que su trabajo se limite a su formación oficial.", "A su vez, tienen la responsabilidad de actuar con integridad académica, evitando el plagio y el fraude, y de adherirse a las políticas institucionales, lo que incluye respetar la confidencialidad y no utilizar la propiedad intelectual de la institución sin permiso explícito."] },
+        { "time": "00:45", "type": "teamwork", "text": ["Educación ética", "Capítulo 2", "La ética en el trabajo en equipo dentro de la Física Médica transforma la simple camaradería en una colaboración profesional robusta, donde el respeto mutuo es el pilar fundamental para la seguridad del paciente.", "En el entorno de la Física Médica, la camaradería y el trabajo en equipo no son solo habilidades sociales, sino obligaciones éticas."] },
+        { "time": "00:57", "type": "professional-respect", "text": ["Educación ética", "Capítulo 2", "El antídoto ético para la envidia o la competencia destructiva es el respeto profesional.", "\"El respeto por el conocimiento de los demás es esencial\". Esto se traduce en la acción de integrar la experiencia de los compañeros —médicos, tecnólogos, personal de enfermería— en la toma de decisiones.", "Cuando surgen conflictos, la ética dicta que deben resolverse de una \"manera colegiada\", buscando el diálogo y el entendimiento mutuo."] },
+        { "time": "01:10", "type": "institutional-outro", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": { "heading": "Educación ética", "summary": "El educador protege el desarrollo del estudiante y promueve un entorno íntegro y respetuoso.", "keyIdea": "La formación y el trabajo en equipo también son responsabilidades éticas." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 7,
+      "title": "Dilemas éticos",
+      "videoUrl": "https://www.youtube.com/embed/HeDTisQdLjU",
+      "duration": "00:01:39",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-07-dilemas-eticos.png", "description": "Composición visual de los dos escenarios hospitalarios: orientación al paciente y registros de control de calidad; error, silencio y principios aplicados." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["E-book", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Dilemas éticos", "Capítulo 2", "07"] },
+        { "time": "00:18", "type": "scenario-1-situation", "text": ["Dilemas éticos", "Capítulo 2", "Escenario hospitalario 1", "Situación:", "Orientación al paciente, confusión de rol con el del médico", "Dilema ético: Orientación sobre efectos de salud durante el tratamiento, el Físico Médico Clínico acompaña e informa u orientar hacia medico tratante"] },
+        { "time": "00:38", "type": "scenario-1-quality-control", "text": ["Dilemas éticos", "Capítulo 2", "Escenario 1 - Registros en control de calidad", "Principios aplicados: La honestidad y la transparencia, así como la rendición de cuentas y la responsabilidad, guían aquí la respuesta del Físico Médico Cualificado, además de la obligación de notificar e investigar los errores médicos o las situaciones que pudieran haberlos desencadenado."] },
+        { "time": "01:05", "type": "scenario-2-situation", "text": ["Dilemas éticos", "Capítulo 2", "Escenario 2 - El error y el silencio", "Situación:", "Complementar información clara desde FM", "Dilema ético: Apoyo ante dudas relacionadas a la Física Médica, trato humanizado al paciente paciente con mas claridad del proceso"] },
+        { "time": "01:20", "type": "scenario-2-principles", "text": ["Dilemas éticos", "Capítulo 2", "Escenario 2 - El error y el silencio", "Principios aplicados:", "Transparencia y Rendición de Cuentas: Se violan al no revelar el error. La ocultación impide una evaluación adecuada del impacto y la implementación de acciones correctivas.", "Beneficencia y No Maleficencia: Aunque el daño no fuera grave, el error comprometió el principio de no hacer daño.", "Prudencia y Justicia: La falta de una segunda verificación y la decisión de ocultar el error demuestran una falta de prudencia y violan la justicia, ya que se podría repetir el error con otros pacientes."] },
+        { "time": "01:35", "type": "institutional-outro", "text": ["UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": { "heading": "Responder frente al dilema", "summary": "Los escenarios exigen reconocer límites profesionales y actuar con transparencia frente a errores.", "keyIdea": "Revelar y analizar el error permite corregirlo y evitar su repetición." },
+      "status": "visually-reviewed-full-playback"
+    },
+    {
+      "order": 8,
+      "title": "Ejercicio",
+      "videoUrl": "https://www.youtube.com/embed/gH0NIb88LNY",
+      "duration": "00:03:29",
+      "contentType": "questionary-with-support-video",
+      "image": { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo1/M2-08-ejercicio.png", "description": "Composición de los tres escenarios clínicos del ejercicio, sus principios aplicados y la secuencia sobre la importancia de la formación en ética." },
+      "visibleSlides": [
+        { "time": "00:00", "type": "section-title", "text": ["Curso", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "Dilemas éticos", "Módulo 2", "07"] },
+        { "time": "00:34", "type": "scenario-overview", "text": ["Dilemas éticos", "Módulo 2", "EJEMPLOS DE DILEMAS ÉTICOS Y APLICACIÓN DE LOS PRINCIPIOS ÉTICOS EN GENERAL", "RADIOLOGÍA", "RADIOTERAPIA", "MEDICINA NUCLEAR"] },
+        { "time": "00:48", "type": "scenario-1-situation", "text": ["Dilemas éticos", "Módulo 2", "Escenario 1 - Registros en control de calidad", "Situación:", "Evaluación anual rutinaria de un sistema de mamografía", "Dilema ético: En tal situación, se contacta con el predecesor para revisar los datos y discutir las preocupaciones. A falta de una explicación convincente de los datos anómalos, el Físico Médico actual actúa como denunciante e informa a la dirección administrativa y clínica de la institución, así como a las autoridades reguladoras pertinentes."] },
+        { "time": "01:18", "type": "scenario-1-principles", "text": ["Dilemas éticos", "Módulo 2", "Escenario 1 - Registros en control de calidad", "Principios aplicados: La honestidad y la transparencia, así como la rendición de cuentas y la responsabilidad, guían aquí la respuesta del Físico Médico Cualificado, además de la obligación de notificar e investigar los errores médicos o las situaciones que pudieran haberlos desencadenado."] },
+        { "time": "01:28", "type": "scenario-2-situation", "text": ["Dilemas éticos", "Módulo 2", "Escenario 2 - El error y el silencio", "Situación:", "Error en planeación de BT HDR", "Dilema ético: El deber de honestidad y transparencia (divulgación abierta del error) choca con el miedo personal a las consecuencias y el daño a su reputación profesional", "https://www.mayoclinic.org/tests-procedures/brachytherapy/about/pac-20385159"] },
+        { "time": "02:05", "type": "scenario-2-principles", "text": ["Dilemas éticos", "Módulo 2", "Escenario 2 - El error y el silencio", "Principios aplicados:", "Transparencia y Rendición de Cuentas: Se violan al no revelar el error. La ocultación impide una evaluación adecuada del impacto y la implementación de acciones correctivas.", "Beneficencia y No Maleficencia: Aunque el daño no fuera grave, el error comprometió el principio de no hacer daño.", "Prudencia y Justicia: La falta de una segunda verificación y la decisión de ocultar el error demuestran una falta de prudencia y violan la justicia, ya que se podría repetir el error con otros pacientes."] },
+        { "time": "02:18", "type": "scenario-3-situation", "text": ["Dilemas éticos", "Módulo 2", "Escenario 3 - Omisión de un estudio previo", "Situación:", "Administración de radiofármacos en una paciente embarazada no diagnosticada", "Dilema ético: Una mujer recibe una gammagrafía ósea con Tecnecio-99m y posteriormente descubre que estaba embarazada. ¿Debe el Físico Médico informar al equipo Médico tratante del riesgo para la paciente y el posible daño al feto?"] },
+        { "time": "02:42", "type": "scenario-3-principles", "text": ["Dilemas éticos", "Módulo 2", "Escenario 3 - Omisión de un estudio previo", "Principios aplicados: Se debe informar inmediatamente al equipo médico tratante, aplicando el principio de honestidad y transparencia y rendición de cuentas, evaluando la dosis fetal absorbida y ofreciendo asesoramiento sobre los posibles riesgos teratogénicos."] },
+        { "time": "02:51", "type": "ethical-training-title", "text": ["Curso", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "La importancia de la formación en ética", "Módulo 2", "La Importancia de la formación en Ética"] },
+        { "time": "02:57", "type": "ethical-training-build-1", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos"] },
+        { "time": "03:01", "type": "ethical-training-build-2", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos", "Enseñanza Específica y Práctica"] },
+        { "time": "03:05", "type": "ethical-training-build-3", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos", "Enseñanza Específica y Práctica", "Formación Continua"] },
+        { "time": "03:09", "type": "ethical-training-build-4", "text": ["La Importancia de la formación en Ética", "Responsabilidad de Todos", "Enseñanza Específica y Práctica", "Formación Continua", "Un Marco de Aprendizaje"] },
+        { "time": "03:18", "type": "ethical-training-conclusion", "text": ["La importancia de la formación en ética", "Módulo 2", "La formación en ética nos empodera para pasar de simplemente saber qué hacer a comprender por qué y cómo se debe hacer de la manera más justa y humana posible."] },
+        { "time": "03:26", "type": "institutional-outro", "text": ["Curso", "Guía de adaptación al entorno clínico - UNAL - Maestría en Física Médica", "UNIVERSIDAD NACIONAL DE COLOMBIA"] }
+      ],
+      "editorialContent": { "heading": "Actividad de verificación", "summary": "El ejercicio comprueba la comprensión de los principios éticos y la respuesta responsable frente a errores.", "keyIdea": "Aplicar los principios a decisiones concretas del entorno clínico." },
+      "status": "visually-reviewed-full-playback"
+    }
+  ]
+}

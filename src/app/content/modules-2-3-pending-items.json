@@ -1,0 +1,44 @@
+{
+  "scope": [2, 3],
+  "purpose": "Elementos que debe suministrar o confirmar el usuario después de incorporar el texto visible de los videos.",
+  "images": [
+    { "module": 2, "lesson": 1, "file": "assets/images/Modulo1/M2-01-introduccion-etica.png", "description": "Introducción a los retos éticos" },
+    { "module": 2, "lesson": 2, "file": "assets/images/Modulo1/M2-02-etica-cuidado-salud.png", "description": "Principios éticos en el cuidado de la salud" },
+    { "module": 2, "lesson": 3, "file": "assets/images/Modulo1/M2-03-responsabilidades-roles.png", "description": "Responsabilidades y roles del Físico Médico" },
+    { "module": 2, "lesson": 4, "file": "assets/images/Modulo1/M2-04-conducta-profesional.png", "description": "Conducta profesional" },
+    { "module": 2, "lesson": 5, "file": "assets/images/Modulo1/M2-05-etica-investigacion.png", "description": "Ética en la investigación" },
+    { "module": 2, "lesson": 6, "file": "assets/images/Modulo1/M2-06-etica-educacion.png", "description": "Ética en la educación" },
+    { "module": 2, "lesson": 7, "file": "assets/images/Modulo1/M2-07-dilemas-eticos.png", "description": "Dilemas éticos" },
+    { "module": 2, "lesson": 8, "file": "assets/images/Modulo1/M2-08-ejercicio.png", "description": "Ejercicio del módulo 2" },
+    { "module": 3, "lesson": 1, "file": "assets/images/Modulo3/M3-01-generalidades.png", "description": "Conceptos de exposición radiológica" },
+    { "module": 3, "lesson": 2, "file": "assets/images/Modulo3/M3-02-organismos-internacionales.png", "description": "Organismos internacionales" },
+    { "module": 3, "lesson": 3, "file": "assets/images/Modulo3/M3-03-marco-legal-colombiano.png", "description": "Línea de tiempo del marco legal colombiano" },
+    { "module": 3, "lesson": 4, "file": "assets/images/Modulo3/M3-04-principios-proteccion-radiologica.png", "description": "Principios de protección radiológica" },
+    { "module": 3, "lesson": 5, "file": "assets/images/Modulo3/M3-05-restricciones-dosis.png", "description": "Tabla de límites y restricciones de dosis" },
+    { "module": 3, "lesson": 6, "file": "assets/images/Modulo3/M3-06-radiacion-externa.png", "description": "Blindajes según el tipo de radiación" },
+    { "module": 3, "lesson": 7, "file": "assets/images/Modulo3/M3-07-radiacion-interna.png", "description": "Vías de incorporación y monitorización interna" },
+    { "module": 3, "lesson": 8, "file": "assets/images/Modulo3/M3-08-materiales-radioproteccion.png", "description": "Materiales y equipos de radioprotección" }
+  ],
+  "confirmations": [
+    {
+      "module": 2,
+      "lesson": 8,
+      "item": "Confirmar si el ejercicio conservará el cuestionario interactivo actual o si también debe presentarse como lectura continua en el e-book."
+    },
+    {
+      "module": 3,
+      "lesson": 3,
+      "item": "Revisar periódicamente la vigencia del marco legal colombiano antes de publicar o exportar el contenido definitivo."
+    },
+    {
+      "module": 3,
+      "lesson": 5,
+      "item": "Confirmar que los límites de dosis se mantengan alineados con la normativa que se adopte en la versión final del curso."
+    }
+  ],
+  "editorialPolicy": {
+    "audio": "No se transcribe.",
+    "images": "No se extraen de YouTube; serán suministradas por el usuario.",
+    "visibleText": "Se incorpora al JSON de origen y al contenido de la página."
+  }
+}

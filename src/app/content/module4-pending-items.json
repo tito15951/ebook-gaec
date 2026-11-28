@@ -1,0 +1,35 @@
+{
+  "module": 4,
+  "title": "Fundamentos de oncología",
+  "images": [
+    "assets/images/Modulo4/M4-01-introduccion.png",
+    "assets/images/Modulo4/M4-02-historia-cancer.png",
+    "assets/images/Modulo4/M4-03-epidemiologia.png",
+    "assets/images/Modulo4/M4-04-patologia.png",
+    "assets/images/Modulo4/M4-05-diagnostico.png",
+    "assets/images/Modulo4/M4-06-tratamiento.png",
+    "assets/images/Modulo4/M4-07-tratamiento-por-subsitio.png",
+    "assets/images/Modulo4/M4-07-01-snc.png",
+    "assets/images/Modulo4/M4-07-02-cabeza-cuello.png",
+    "assets/images/Modulo4/M4-07-03-pulmon.png",
+    "assets/images/Modulo4/M4-07-04-mama.png",
+    "assets/images/Modulo4/M4-07-05-gastrointestinales.png",
+    "assets/images/Modulo4/M4-07-06-cuello-uterino.png",
+    "assets/images/Modulo4/M4-07-07-endometrio.png",
+    "assets/images/Modulo4/M4-07-08-prostata.png",
+    "assets/images/Modulo4/M4-07-09-sarcomas.png",
+    "assets/images/Modulo4/M4-08-urgencias-oncologicas.png"
+  ],
+  "confirmations": [
+    "Confirmar si el recurso de Canva del submódulo Tratamiento del cáncer por subsitio se conservará además de los nueve videos.",
+    "Confirmar periódicamente que las cifras epidemiológicas de Globocan 2022 sigan siendo las que se desean publicar.",
+    "Los algoritmos terapéuticos deben ser revisados clínicamente antes de publicar la versión definitiva, porque las guías pueden cambiar.",
+    "Confirmar contra las diapositivas originales los rótulos de tamaño muy pequeño de los algoritmos de SNC, cabeza y cuello, recto y sarcomas; el video permite leer la ruta general, pero algunos modificadores y notas al pie no tienen resolución suficiente.",
+    "Confirmar si los cuestionarios actuales deben conservarse como actividades interactivas o convertirse también en lectura continua."
+  ],
+  "editorialPolicy": {
+    "audio": "No se transcribe.",
+    "images": "No se extraen de YouTube; serán suministradas por el usuario.",
+    "hierarchy": "Se conserva Tratamiento del cáncer por subsitio como submódulo con nueve lecciones internas."
+  }
+}

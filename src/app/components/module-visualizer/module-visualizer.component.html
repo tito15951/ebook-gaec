@@ -1,0 +1,88 @@
+<section class="container module-container">
+    <h1 class="module-title" *ngIf="!module?.mainModule" [style.color]="module?.color">{{module?.name}}</h1>
+    <img *ngIf="module?.image" [src]="module?.image" alt="{{module?.name}}" class="module-image">
+    <section *ngIf="module?.mainModule" class="intro-notice">
+        <h3 class="intro-notice-title">Antes de iniciar</h3>
+        <p>
+            Para iniciar el E-book, el estudiante debe ver el siguiente video, en donde se explica el funcionamiento de
+            la página y la forma en que deberá avanzar por los capítulos y subcapítulos.
+        </p>
+
+        <div *ngIf="module?.videoUrl" class="youtube-frame">
+            <div id="youtube-player"></div>
+        </div>
+    </section>
+    <br><br>
+    <div *ngIf="module?.isCertificate">
+        <div *ngIf="showDownloadButton()">
+            <label>¡Felicitaciones por completar el E-book de Introducción al Entorno Clínico! Reconocemos tu dedicación y
+            compromiso durante este proceso de aprendizaje. Para obtener tu certificado, presiona el siguiente botón y
+            descárgalo.</label>
+            <br><br>
+            
+            <app-certificate [module]="module"></app-certificate>
+        </div>
+        <div *ngIf="!showDownloadButton()">
+            <label>Para poder descargar el certificado, debes haber completado todos los capítulos del E-book.</label>
+        </div>
+    </div>
+    <div *ngIf="safeHtml && !module?.isCertificate" [innerHtml]="safeHtml" class="module-description"></div>
+    <div *ngIf="!module?.mainModule" class="grid-modules">
+        <div *ngFor="let submodule of module?.childrens" class="item" [routerLink]="'/detalles/' + submodule.id"
+            [ngClass]="{'disabled-button': !moduleService.isPreviusSubmoduleFinished(submodule.id), 'pulse-suave': moduleService.isPreviusSubmoduleFinished(submodule.id)}">
+            <div class="container-box" [style.border-color]="submodule.color">
+                <h2 class="submodule-title" [style.color]="submodule.color">{{submodule.name}}</h2>
+                <img *ngIf="submodule?.image" [src]="submodule?.image" alt="{{submodule.name}}" class="submodule-image">
+            </div>
+
+        </div>
+
+        <!--
+        
+        
+        <div *ngFor="let submodule of module?.childrens" class="submodules-section">
+            
+            <h2 class="submodule-title" [style.color]="submodule.color">{{submodule.name}}</h2>
+            <img *ngIf="submodule?.image" [src]="submodule?.image" alt="{{submodule.name}}" class="submodule-image">
+            <div *ngIf="submodule.text" [innerHtml]="sanitizeText(submodule?.text || '')" class="submodule-text"></div>
+            <a 
+                [style.background-color]="submodule.color"
+                *ngIf="submodule.type !== 'text'"
+                [routerLink]="'/detalles/' + submodule.id"
+                class="submodule-link img-zoom"
+                [ngClass]="{'disabled': !moduleService.isPreviusSubmoduleFinished(submodule.id) }"
+            >Ir al subcapítulo</a>
+            <i
+                *ngIf="!moduleService.isPreviusSubmoduleFinished(submodule.id)"
+                class="fa-solid fa-circle-info info-enabled"
+                matTooltip="El capítulo anterior debe de estar finalizado"
+            ></i>
+        </div>-->
+    </div>
+
+    <div class="progress-container" *ngIf="module?.mainModule">
+        <label>Progreso:</label>
+        <div class="spinner-container">
+            <mat-progress-spinner [mode]="'determinate'" [value]="moduleService.getProgress()" diameter="100"
+                strokeWidth="10" color="primary">
+            </mat-progress-spinner>
+            <div class="spinner-text">{{moduleService.getProgress()}}%</div>
+        </div>
+
+    </div>
+
+
+    <div *ngIf="module?.mainModule" class="modules-section">
+        <div *ngFor="let module of getModulesToShow()" class="modules-container img-zoom">
+            <img *ngIf="module.imageSummary" [src]="module.imageSummary" class="module-summary-image">
+            <label class="module-summary-title"><strong>Capítulo {{module.id - 1}} |</strong> <br>{{module.name}}</label>
+            <a [routerLink]="'/capitulo/'+module.id" class="module-link">Ir a capítulo</a>
+        </div>
+    </div>
+
+    <div class="next-module-container" *ngIf="moduleService.isFinishedModule(module?.id || 0) && !module?.mainModule">
+        <a *ngIf="module?.redirect" [routerLink]="module?.redirect" class="next-module-link"
+            [style.background-color]="module?.color">Siguiente capítulo</a>
+    </div>
+
+</section>

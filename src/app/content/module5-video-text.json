@@ -1,0 +1,185 @@
+{
+  "moduleId": 5,
+  "moduleTitle": "Radioterapia",
+  "sourceType": "youtube-visible-slide-text",
+  "extractionPolicy": "Texto visible revisado durante los 8 videos; no incluye transcripción de audio ni imágenes extraídas.",
+  "reviewStatus": "visually-reviewed-full-playback-all-8-videos",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Organización y ambiente",
+      "videoUrl": "https://www.youtube.com/embed/sbD9F7GgCNo",
+      "visibleSlides": [
+        { "slide": 1, "type": "opening-question", "text": ["¿Qué competencias, responsabilidades y conocimientos básicos requiere un Físico Médico Clínico para integrarse de manera segura y eficiente a un servicio de radioterapia?", "Capítulo 5 | Entorno Clínico en Radioterapia"] },
+        { "slide": 2, "type": "index", "text": ["01 Organización y ambiente", "02 Protección y seguridad radiológica", "03 Dosimetría en radioterapia externa", "04 Equipos de imagenología", "05 Braquiterapia", "06 Gestión de la calidad", "07 Especificaciones y adquisición de equipos", "08 Dilema ético"] },
+        { "slide": 3, "type": "section-title", "text": ["Organización y ambiente", "01"] },
+        { "slide": 4, "type": "clinical-organization", "text": ["Cada paciente sigue un proceso cuidadosamente organizado, desde la simulación hasta el tratamiento. Conocer ese flujo permite comprender cómo se articulan las funciones del equipo clínico.", "Los servicios de radioterapia operan bajo protocolos estrictos para garantizar seguridad y calidad. Familiarizarse con estas rutinas ayuda al estudiante a integrarse sin interferir en los procesos clínicos.", "El entorno clínico reúne a radioncólogos, físicos médicos, tecnólogos, dosimetristas y personal de enfermería. Reconocer sus roles y aprender a comunicarse con ellos es clave para desenvolverse adecuadamente."] },
+        { "slide": 5, "type": "radiotherapy-illustration", "text": ["¿Qué es la radioterapia?, OIEA, 2024, https://www.iaea.org/es/newscenter/news/que-es-la-radioterapia"] },
+        { "slide": 6, "type": "external-beam-workflow", "text": ["Decisión de tratar", "Responsable", "No", "De vuelta al médico remitente", "Indicaciones para radioterapia", "Sí", "Directiva de tratamiento", "Protocolos de tratamiento", "Posicionamiento e inmovilización", "Adquisición de datos anatómicos CT/RM", "Contorneo", "Modelo anatómico: Volumen objetivo / Delineación de tejido normal", "Técnica: Definición del haz/fuente", "Cálculo de dosis", "Evaluación del plan", "Plan aprobado", "No", "Optimización", "Sí", "Protocolos de adquisición", "Restricciones de dosis para tejido normal y volumen objetivo", "Verificación y administración del tratamiento"] },
+        { "slide": 7, "type": "clinical-training-levels", "text": ["III El residente realiza la tarea supervisado durante sus labores rutinarias", "IV El residente es evaluado realizando la tarea bajo supervisión", "V El residente y el supervisor revisan la tarea. El residente realiza la tarea supervisado.", "VI El residente es evaluado realizando la tarea sin supervisión.", "VII El residente realiza la tarea sin supervisión como parte de sus labores clínicas.", "https://www.iaea.org/publications/8222/clinical-training-of-medical-physicists-specializing-in-radiation-oncology"] },
+        { "slide": 8, "type": "medical-physicist-role", "text": ["Clinical Training of Medical Physicists Specializing in Radiation Oncology", "El Físico Médico Clínico en radioterapia es necesario porque garantiza que el tratamiento con radiación ionizante sea seguro, preciso y efectivo. Su papel es asegurar que la dosis indicada llegue correctamente al tumor, protegiendo al máximo los tejidos sanos. Además, participa en la planificación del tratamiento, dosimetría, control de calidad, calibración, comisionamiento de equipos y seguridad radiológica.", "Por eso, el físico médico es una pieza clave del equipo de radioterapia y fundamental para brindar tratamientos confiables y seguros.", "IAEA, Clinical Training of Medical Physicists Specializing in Radiation Oncology, TRAINING COURSE SERIES No. 37. Vienna, Austria: IAEA, 2021."] },
+        { "slide": 9, "type": "responsibilities-a-b", "text": ["(a) Diseño de instalaciones, especificación técnica, aceptación, puesta en servicio y mantenimiento del equipo", "1. Participar en el diseño del blindaje en salas de radioterapia y braquiterapia.", "2. Conocer las especificaciones técnicas del equipo.", "3. Realizar la aceptación y puesta en servicio de unidades de tratamiento, imagen, braquiterapia y planificación.", "4. Asesorar en el desmantelamiento del equipo (renovación, traslado y dado de baja).", "(b) Seguridad radiológica y protección de pacientes, personal y público en general", "1. Desarrollar programas de seguridad radiológica.", "2. Investigar incidentes y accidentes radiológicos.", "3. Verificar la integridad y el uso seguro de equipos y accesorios de radioterapia."] },
+        { "slide": 10, "type": "responsibilities-c-d", "text": ["(c) Dosimetría de la radiación al paciente", "1. Adquisición de los parámetros dosimétricos (PDDs, perfiles, output factors, actividades de las fuentes, etc) para los TPSs (Treatment Planning Systems) de radioterapia y braquiterapia.", "2. Realizar planeaciones dosimétricas.", "3. En conjunto con el médico, establecer la planeación dosimétrica mas conveniente para el paciente.", "4. Llevar a cabo verificaciones específicas de las dosis planeadas y/o dosimetrías in vivo.", "(d) Optimización de los aspectos físicos de los procedimientos médicos", "1. Optimizar planificación, adquisición de imágenes y administración del tratamiento.", "2. Desarrollar programas de gestión de calidad en imagen, cálculo de dosis y realización del tratamiento.", "International Atomic Energy Agency, Roles and Responsibilities, and Education and Training Requirements for Clinically Qualified Medical Physicists, IAEA Human Health Series No. 25. Vienna, Austria: IAEA, 2013."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-01-01-portada-indice.png", "description": "Pregunta introductoria, índice del capítulo y portada de Organización y ambiente." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-01-02-organizacion-clinica.png", "description": "Organización del servicio, protocolos y equipo multidisciplinario." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-01-03-radioterapia.png", "description": "Ilustración de radioterapia externa y efecto de la radiación en el tumor." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-01-04-flujo-tratamiento.png", "description": "Diagrama completo del flujo de radioterapia externa desde la decisión hasta la administración." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-01-05-formacion-clinica.png", "description": "Secuencia de niveles de formación y supervisión clínica." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-01-06-responsabilidades-fisico.png", "description": "Rol y responsabilidades del Físico Médico Clínico en radioterapia." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:03:20-00:04:30", "slide": 7, "fragment": "Los niveles I y II y fragmentos inferiores de los niveles IV-VI quedan parcialmente fuera del encuadre; se transcribieron solo los niveles que pudieron leerse completos." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 10
+    },
+    {
+      "order": 2,
+      "title": "Protección y seguridad radiológica",
+      "videoUrl": "https://www.youtube.com/embed/7hmW3NjfGIg",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Protección y seguridad radiológica en radioterapia", "02"] },
+        { "slide": 2, "type": "responsibility", "text": ["La protección radiológica es el conjunto de medidas y normas establecidas por los organismos competentes para la utilización segura de las radiaciones ionizantes.", "Esta es una responsabilidad fundamental y no delegable del Físico Médico.", "Somos los garantes de la seguridad radiológica del paciente, personal ocupacional, público y medio ambiente."] },
+        { "slide": 3, "type": "principles-shielding-emergencies", "text": ["Principios fundamentales: Justificación, optimización (ALARA) y limitación de dosis.", "Reglamentos locales y procedimientos: Capacidad de crear, adaptar e implementar los reglamentos locales y los procedimientos operativos que garanticen un trabajo seguro.", "Diseño de búnkeres: Capacidad de calcular los blindajes necesarios para salas de teleterapia y braquiterapia, considerando factores como la carga de trabajo (W), el uso (U) y la ocupación (T).", "Seguridad y emergencias: Incluye la gestión segura de las fuentes (teleterapia y braquiterapia) y, crucialmente, tener planes de contingencia. ¿Qué hacer si una fuente de braquiterapia se atasca? ¿Qué hacer si el LINAC irradia sin control?"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-02-01-portada.png", "description": "Portada Protección y seguridad radiológica en radioterapia, con ilustración del físico médico." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-02-02-responsabilidad.png", "description": "Diapositiva sobre la responsabilidad del Físico Médico y la seguridad del paciente, personal, público y ambiente." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-02-03-principios-blindaje-emergencias.png", "description": "Diapositiva con principios, procedimientos, diseño de búnkeres y seguridad y emergencias." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    },
+    {
+      "order": 3,
+      "title": "Dosimetría en radioterapia externa",
+      "videoUrl": "https://www.youtube.com/embed/eU5vAJ9kayI",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Dosimetría en radioterapia externa", "03"] },
+        { "slide": 2, "type": "importance", "text": ["La dosimetría es la base de un tratamiento seguro y preciso.", "Si la dosimetría (la medición de la dosis) es incorrecta, todo el tratamiento es incorrecto.", "La precisión es nuestro estándar de oro."] },
+        { "slide": 3, "type": "absolute-relative-dosimetry", "text": ["Dosimetría absoluta: Debes ser capaz de realizar la calibración del haz del LINAC según un protocolo formal (como el IAEA TRS-398 o el AAPM TG-51), estableciendo la dosis absorbida en agua (Gy/UM) bajo condiciones de referencia.", "Dosimetría relativa: Es la caracterización del haz (PDD, perfiles, factores de campo) usando un maniquí de agua. Estos datos son el \"input\" fundamental para el Sistema de Planificación (TPS)."] },
+        { "slide": 4, "type": "detectors-in-vivo", "text": ["Detectores: Conocer tu \"caja de herramientas\". Entender el funcionamiento, ventajas, desventajas y correcciones de cámaras de ionización (cilíndricas, plano-paralelas), diodos, películas, geles, etc.", "Dosimetría in-vivo: La verificación final. Medir la dosis directamente en el paciente (o a su salida) para confirmar que el plan calculado se corresponde con la realidad."] },
+        { "slide": 5, "type": "treatment-planning", "text": ["PLANIFICACIÓN DE TRATAMIENTOS", "Aquí es donde la física, la tecnología y la clínica convergen. El Físico Médico Clínico es el responsable de asegurar que el plan de tratamiento cumpla los objetivos clínicos de forma precisa y segura."] },
+        { "slide": 6, "type": "algorithms-tps-qc", "text": ["Algoritmos de Cálculo: Entender cómo piensa el TPS. Desde los modelos simples (basados en corrección de heterogeneidad) hasta los más avanzados (Tipo B: Convolution/Superposition, Tipo C: Monte Carlo). Conocer sus limitaciones es clave (p. ej., cálculo en pulmón o cerca de metales).", "QC del TPS: \"Garbage In, Garbage Out\". El FM debe verificar que los datos del haz (Capítulo 3) están correctamente introducidos en el TPS y que el algoritmo calcula la dosis correctamente en situaciones conocidas."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-03-01-portada.png", "description": "Portada Dosimetría en radioterapia externa con LINAC y físico médico." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-03-02-importancia-dosimetria.png", "description": "Diapositiva sobre la dosimetría como base de un tratamiento seguro y preciso." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-03-03-absoluta-relativa.png", "description": "Esquemas de dosimetría absoluta y relativa en maniquí de agua." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-03-04-detectores-in-vivo.png", "description": "Detectores y ejemplo de dosimetría in vivo." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-03-05-planificacion.png", "description": "Planificación de tratamientos con estaciones clínicas." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-03-06-algoritmos-qc-tps.png", "description": "Algoritmos de cálculo y control de calidad del TPS." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 6
+    },
+    {
+      "order": 4,
+      "title": "Equipos de imagenología",
+      "videoUrl": "https://www.youtube.com/embed/GdvFDJKyBzE",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Equipos de imagenología", "04"] },
+        { "slide": 2, "type": "why-images", "text": ["¿Por qué usamos imágenes en radioterapia?", "En radioterapia, las imágenes permiten tratar con precisión.", "No solo sirven para \"ver\" al paciente, sino para:", "Ubicar el tumor", "Calcular la dosis", "Verificar que el tratamiento se entregue correctamente", "Cada decisión clínica y dosimétrica se basa en la información geométrica y física que proporcionan las imágenes. Un error en esta etapa inicial puede propagarse a lo largo de todo el tratamiento y afectar directamente al resultado clínico."] },
+        { "slide": 3, "type": "simulation-positioning", "text": ["incluyendo:", "el isocentro", "orientación corporal", "inmovilización", "Es crucial garantizar que la adquisición de la imagen sea de alta calidad y que la posición del paciente pueda reproducirse de manera consistente en todas las sesiones."] },
+        { "slide": 4, "type": "contouring-fusion", "text": ["Tumor", "Sobre las imágenes se contornean:", "Volúmenes objetivo (tumor)", "Órganos de riesgo (estructuras sanas)", "Un contorneo correcto permite:", "Tratar el tumor", "Proteger tejidos sanos", "El Físico Médico Clínico participa asegurando que las imágenes utilizadas para el contorneo tengan la calidad adecuada y que las fusiones de imágenes, como CT con RM o PET, sean geométricamente consistentes.", "Una fusión incorrecta puede producir una subdosificación del tumor o una sobredosificación de órganos críticos."] },
+        { "slide": 5, "type": "igrt", "text": ["Verificación y guía del tratamiento (IGRT)", "Radioterapia Guiada por Imágenes", "El sistema cuenta con 3 brazos robóticos: el brazo de la Fuente de kV (kVS), el brazo del Detector de kV (kVD) y el brazo del Detector de MV (MVD), responsables de posicionar los componentes de imágenes de kV y MV.", "SISTEMA DE ADQUISICIÓN DE IMÁGENES"] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-04-01-portada.png", "description": "Portada Equipos de imagenología." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-04-02-uso-imagenes.png", "description": "Uso de imágenes para localizar tumor, calcular dosis y verificar la entrega." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-04-03-simulacion-posicionamiento.png", "description": "Isocentro, orientación corporal e inmovilización durante la simulación." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-04-04-contorneo-fusion.png", "description": "Contorneo de volúmenes objetivo y órganos de riesgo y fusión de imágenes." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-04-05-igrt.png", "description": "Sistema de adquisición kV/MV para verificación y guía IGRT." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:45-01:20", "slide": "3-4", "fragment": "El encabezado superior de la diapositiva de simulación y parte de las dos líneas inferiores de la diapositiva de contorneo quedan recortados por el encuadre/barra del reproductor; se conservó únicamente el texto legible y la formulación ya presente que coincidía con los fragmentos visibles." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 5
+    },
+    {
+      "order": 5,
+      "title": "Braquiterapia",
+      "videoUrl": "https://www.youtube.com/embed/xqJxphIocVY",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Braquiterapia", "05"] },
+        { "slide": 2, "type": "definition", "text": ["Del griego brachys («corto» o «cerca») y therapeia («curación»)", "Se refiere a la técnica de radioterapia que consiste en administrar radiación a corta distancia, ya que las fuentes radiactivas se colocan directamente dentro o cerca del tumor.", "https://www.embracestudy.dk/UserUpload/PublicDocuments/EMBRACE%20II%20Protocol.pdf"] },
+        { "slide": 3, "type": "radioactive-seeds", "text": ["Se implantan pastillas radiactivas diminutas (aproximadamente del tamaño de un grano de arroz) dentro del tumor o al lado de él.", "La pastilla, ubicada dentro del tumor o al lado de él, emite radiación que debilita y elimina células cancerosas lo que a la larga frena la multiplicación y el crecimiento del tumor.", "¿Qué es la radioterapia?, OIEA, 2024, https://www.iaea.org/es/newscenter/news/que-es-la-radioterapia"] },
+        { "slide": 4, "type": "anatomic-sites", "text": ["Cabeza y cuello", "Piel", "Próstata", "Mama", "Cérvix", "https://www.cancer.gov/espanol/tipos/cabeza-cuello/hoja-informativa-cabeza-cuello"] },
+        { "slide": 5, "type": "calibration-planning", "text": ["Una subespecialidad con una física muy distinta, altas dosis y altos gradientes. Requiere un enfoque de seguridad y precisión extremos.", "Calibración de Fuentes: Similar a la dosimetría absoluta en teleterapia. El Físico Médico debe poder verificar la tasa de kerma en aire (Air Kerma Strength) de las fuentes (p. ej., Ir-192) usando una cámara pozo, con trazabilidad a un laboratorio estándar.", "Formalismo de Planificación: Dominio del formalismo (p. ej., AAPM TG-43) y su implementación en el TPS."] },
+        { "slide": 6, "type": "image-guidance-equipment-qc", "text": ["Braquiterapia Guiada por Imagen (IGABT): La práctica moderna. Especialmente en ginecología (siguiendo recomendaciones de GEC-ESTRO), próstata o piel, usando TC, RM o US para definir volúmenes y optimizar la dosis.", "PQC de Equipos: QC de los equipos de post-carga (Afterloaders), asegurando la precisión posicional de la fuente y la temporización."] },
+        { "slide": 7, "type": "classification", "text": ["Braquiterapia intracavitaria (o endocavitaria): La fuente se coloca en un dispositivo (aplicador) que se introduce en una cavidad corporal natural (o quirúrgica). Se utiliza en: Cáncer de cuello uterino, útero, vagina, recto o bronquios.", "Braquiterapia intersticial: La fuente radiactiva (semillas, agujas o catéteres) se coloca directamente dentro del tejido tumoral o cerca de él. Se utiliza en: Cáncer de próstata, mama, cabeza y cuello, y sarcomas de partes blandas.", "Braquiterapia de superficie o contacto: Se utiliza para lesiones superficiales, como ciertos cánceres de piel o tumores oculares (braquiterapia ocular). La fuente se coloca directamente sobre la superficie a tratar."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-01-portada.png", "description": "Portada Braquiterapia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-02-definicion.png", "description": "Definición y ejemplos de planificación de braquiterapia." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-03-pastillas-radiactivas.png", "description": "Pastillas radiactivas y esquema del implante en el tumor." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-04-sitios-anatomicos.png", "description": "Aplicaciones en cabeza y cuello, piel, próstata, mama y cérvix." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-05-calibracion-planificacion.png", "description": "Calibración de fuentes y formalismo de planificación." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-06-igabt-pqc.png", "description": "Braquiterapia guiada por imagen y control de equipos de postcarga." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-05-07-clasificacion.png", "description": "Braquiterapia intracavitaria, intersticial y de superficie o contacto." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 7
+    },
+    {
+      "order": 6,
+      "title": "Gestión de la calidad",
+      "videoUrl": "https://www.youtube.com/embed/xdNLVOrG51Q",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Gestión de la calidad", "06"] },
+        { "slide": 2, "type": "quality-management-qa-qc", "text": ["Gestión de Calidad", "Abarca todas las políticas, estructuras, procedimientos y recursos necesarios para garantizar que la dosis de radiación prescrita se administre de manera segura, precisa y reproducible al volumen objetivo, mientras se protege el tejido sano circundante.", "Aseguramiento de la Calidad", "El conjunto de acciones planificadas y sistemáticas necesarias para proporcionar confianza en RT cumpliendo los requisitos de calidad.", "Control de Calidad", "Las técnicas operativas y actividades utilizadas para cumplir los requisitos de calidad (ej. mediciones diarias de la máquina)."] },
+        { "slide": 3, "type": "sgc-components-title", "text": ["Componentes importantes de un Sistema de Gestión de Calidad (SGC)"] },
+        { "slide": 4, "type": "references-title", "text": ["Referencias documentales y organizaciones clave"] }
+      ],
+      "unverifiedExistingText": ["Personal competente, equipo controlado y documentación actualizada.", "Referencias OIEA/IAEA, AAPM, ISO 9001, ESTRO e ICRU."],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-06-01-portada.png", "description": "Portada Gestión de la calidad." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-06-02-gestion-qa-qc.png", "description": "Definición de gestión, aseguramiento y control de calidad." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-06-03-componentes-sgc.png", "description": "Diapositiva Componentes importantes de un Sistema de Gestión de Calidad." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-06-04-referencias.png", "description": "Diapositiva Referencias documentales y organizaciones clave." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:30-01:03", "slide": "3-4", "fragment": "Solo se ven los títulos 'Componentes importantes de un Sistema de Gestión de Calidad (SGC)' y 'Referencias documentales y organizaciones clave'; el área restante aparece en blanco o fuera de encuadre. Los elementos previamente existentes se conservaron aparte como no confirmados." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 4
+    },
+    {
+      "order": 7,
+      "title": "Especificaciones y adquisición de equipos",
+      "videoUrl": "https://www.youtube.com/embed/YcnOq0BUv2o",
+      "visibleSlides": [
+        { "slide": 1, "type": "linac-key-specifications", "text": ["Especificaciones técnicas clave del LINAC", "Energía y haces de radiación", "Sistemas de colimación y tasa de dosis", "Radioterapia Guiada por Imagen (IGRT)", "Geometría y mecánica", "Haz de electrones", "Colimador primario", "Haz de rayos x más intenso en el centro", "Filtro aplanador", "Cámara monitora", "Ranuras para cuñas y bloques", "Blanco de rayos X", "Carrusel", "Lámina dispersora", "Colimador secundario", "Haz de rayos X aplanado"] },
+        { "slide": 2, "type": "linac-operation-components", "text": ["Funcionamiento del LINAC: Entender cada componente: desde el cañón de electrones, el sistema de RF (Klystron/Magnetrón), la guía de ondas, el sistema de deflexión, el blanco, los colimadores (MLC) y el sistema de imagen a bordo (IGRT: kV, MV, CBCT).", "COMPONENTES EXTERNOS", "Cañón de electrones", "Sistema de vacío", "Modulador", "Pulsos", "Estativo", "Brazo", "Estructura aceleradora", "Sistema de desviación", "Puerta de control", "Klystron", "S. de refrigeración", "Circulador", "Sistema AFC", "S. de Presión", "Guía de ondas", "AFC - Control automático de frecuencia", "Mesa de tratamiento"] },
+        { "slide": 3, "type": "acquisition-factors", "text": ["Factores clave en la adquisición", "La adquisición va más allá del coste inicial y debe considerar la sostenibilidad y la integración.", "Necesidades clínicas y tecnológicas (prerrequisitos)", "Infraestructura y obra civil", "Mantenimiento, soporte y costo total", "El proceso formal de adquisición generalmente se realiza mediante licitación pública, donde las especificaciones técnicas se detallan en un Pliego de Prescripciones Técnicas para asegurar la transparencia y"] }
+      ],
+      "unverifiedExistingText": ["El fragmento final se había registrado previamente como: 'la mejor relación costo-beneficio'."],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-07-01-especificaciones-linac.png", "description": "Especificaciones clave y esquema del cabezal del LINAC." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-07-02-componentes-linac.png", "description": "Funcionamiento y diagrama de componentes internos y externos del LINAC." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-07-03-factores-adquisicion.png", "description": "Necesidades, infraestructura, mantenimiento y proceso formal de adquisición." }
+      ],
+      "illegibleText": [{ "approximateTime": "00:28-00:45", "slide": 3, "fragment": "La continuación de la última frase después de 'para asegurar la transparencia y' queda oculta por la barra del reproductor. La redacción anterior se conservó como no confirmada." }],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    },
+    {
+      "order": 8,
+      "title": "Dilemas éticos",
+      "videoUrl": "https://www.youtube.com/embed/PqdTF31C8oE",
+      "visibleSlides": [
+        { "slide": 1, "type": "section-title", "text": ["Dilema ético", "08"] },
+        { "slide": 2, "type": "scenario", "text": ["Escenario - El error y el silencio", "Situación:", "Error en planeación de BT HDR", "Dilema ético: El deber de honestidad y transparencia (divulgación abierta del error) choca con el miedo personal a las consecuencias y el daño a su reputación profesional", "https://www.mayoclinic.org/tests-procedures/brachytherapy/about/pac-20185159"] },
+        { "slide": 3, "type": "applied-principles", "text": ["Escenario - El error y el silencio", "Principios aplicados:", "Transparencia y Rendición de Cuentas: Se violan al no revelar el error. La ocultación impide una evaluación adecuada del impacto y la implementación de acciones correctivas.", "Beneficencia y No Maleficencia: Aunque el daño no fuera grave, el error comprometió el principio de no hacer daño.", "Prudencia y Justicia: La falta de una segunda verificación y la decisión de ocultar el error demuestran una falta de prudencia y violan la justicia, ya que se podría repetir el error con otros pacientes."] }
+      ],
+      "images": [
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-08-01-portada.png", "description": "Portada Dilema ético." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-08-02-error-silencio.png", "description": "Escenario del error en planeación de braquiterapia HDR." },
+        { "status": "pending-user-upload", "suggestedFile": "assets/images/Modulo5/M5-08-03-principios-aplicados.png", "description": "Principios éticos aplicados al escenario del error y el silencio." }
+      ],
+      "illegibleText": [],
+      "status": "visually-reviewed-full-playback",
+      "visualStateCount": 3
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.slider-title {
+  font-size: 1.8rem;
+  color: var(--background-color, #29A7D7);
+  text-align: center;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.spinner {
+  border: 16px solid #f3f3f3;
+  border-top: 16px solid var(--background-color, #29A7D7);
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.7);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.carousel-image {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: center;
+}
+
+.youtube-frame {
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  background: #000;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+:host ::ng-deep .youtube-frame #youtube-player,
+:host ::ng-deep .youtube-frame iframe {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-button {
+  background-color: var(--background-color, #29A7D7);
+  color: #fff;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 1.5rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-button:hover {
+  background-color: var(--background-color, #29A7D7);
+}
+
+.left {
+  position: absolute;
+  left: -10px;
+}
+
+.right {
+  position: absolute;
+  right: -10px;
+}
+
+.finish-button-container {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.btn-finish {
+  padding: 0.5rem 1rem;
+  background-color: var(--background-color, #29A7D7);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.btn-finish:hover {
+  background-color: #218bb5;
+}
+
+@media (max-width: 600px) {
+  .spinner {
+    width: 72px;
+    height: 72px;
+    border-width: 10px;
+  }
+
+  .btn-finish {
+    width: 100%;
+  }
+}
